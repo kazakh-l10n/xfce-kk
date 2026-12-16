@@ -1,0 +1,217 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-cpufreq-plugin package.
+# 
+# Translators:
+# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010,2013-2014
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2025-07-18 11:06+0200\n"
+"PO-Revision-Date: 2013-07-03 18:53+0000\n"
+"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010,2013-2014\n"
+"Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-panel-plugins/language/kk/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: kk\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:115
+msgid "Select font..."
+msgstr "Қаріпті таңдау..."
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:116
+msgid "Select font family and size to use for the labels."
+msgstr "Белгілер үшін қолданылатын қаріптер жиынтығын және өлшемін таңдаңыз."
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:121
+msgid "Right-click to revert to the default font."
+msgstr "Әдепкі қаріпке қайтару үшін оң жақпен шертіңіз."
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:133
+msgid "Select font"
+msgstr "Қаріпті таңдаңыз"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:190
+msgid "Right-click to revert to the default color"
+msgstr "Әдепкі түске қайтару үшін оң жақпен шертіңіз"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:307
+msgid "Configure CPU Frequency Monitor"
+msgstr "Процессор жиілігін бақылаушысын баптау"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:310
+#: panel-plugin/xfce4-cpufreq-overview.cc:242
+msgid "_Close"
+msgstr "_Жабу"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:330
+msgid "<b>Monitor</b>"
+msgstr "<b>Бақылау</b>"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:347
+msgid "_Update interval:"
+msgstr "Жаңарту _аралығы:"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:366
+msgid "<b>Panel</b>"
+msgstr "<b>Панель</b>"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:387
+msgid "_Font:"
+msgstr "Қ_аріп:"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:408
+msgid "_Font color:"
+msgstr "Қаріп _түсі:"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:418
+msgid "Select font color"
+msgstr "Қаріп түсін таңдау"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:432
+msgid "_Display CPU:"
+msgstr "_Процессорды көрсету:"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:448
+msgid "min"
+msgstr "мин"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:449
+msgid "avg"
+msgstr "орташа"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:450
+msgid "max"
+msgstr "макс"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:484
+msgid "Unit:"
+msgstr "Бірлігі:"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:494
+msgid "Auto"
+msgstr "Авто"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:495
+msgid "GHz"
+msgstr "ГГц"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:496
+msgid "MHz"
+msgstr "МГц"
+
+#. check buttons for display widgets in panel
+#: panel-plugin/xfce4-cpufreq-configure.cc:521
+msgid "_Keep compact"
+msgstr "_Ықшам етіп ұстау"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:528
+msgid "Show text in a single _line"
+msgstr "Мәтінді бір _жолда көрсету"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:535
+msgid "Show CPU _icon"
+msgstr "Процессор _таңбашасын көрсету"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:542
+msgid "Adjust CPU icon color according to frequency"
+msgstr "Процессор таңбашасының түсін жиілікке сәйкес реттеу"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:549
+msgid "Show CPU fre_quency"
+msgstr "Процессор _жиілігін көрсету"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:556
+msgid "Show CPU _governor"
+msgstr "Процессор _режимін көрсету"
+
+#: panel-plugin/xfce4-cpufreq-linux.cc:69
+msgid ""
+"Your system does not support cpufreq.\n"
+"The plugin only shows the current cpu frequency"
+msgstr "Жүйеңіз cpufreq қолдамайды.\nПлагин тек ағымдағы процессор жиілігін көрсетеді"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:79
+msgid "Scaling driver:"
+msgstr "Масштабтау драйвері:"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:90
+msgid "No scaling driver available"
+msgstr "Масштабтау драйвері қолжетерсіз"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:104
+msgid "Available frequencies:"
+msgstr "Қолжетерлік жиіліктер:"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:162
+msgid "Available governors:"
+msgstr "Қолжетерлік режимдер:"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:189
+msgid "Current governor:"
+msgstr "Ағымдағы режим:"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:239
+msgid "CPU Information"
+msgstr "Процессор ақпараты"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:246
+msgid "An overview of all the CPUs in the system"
+msgstr "Жүйедегі барлық процессорды шолу"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:111
+msgid "current min"
+msgstr "ағымдағы мин"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:164
+msgid "current avg"
+msgstr "ағымдағы орташа"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:207
+msgid "current max"
+msgstr "ағымдағы макс"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:572
+msgid "No CPU information available."
+msgstr "Процессор туралы ақпарат қолжетімсіз."
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:580
+#, c-format
+msgid "%zu cpu available"
+msgid_plural "%zu cpus available"
+msgstr[0] "%zu процессор бар"
+msgstr[1] "%zu процессор бар"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:588
+msgid "Frequency: "
+msgstr "Жиілік: "
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:595
+msgid "Governor: "
+msgstr "Басқарушы: "
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:1006 panel-plugin/cpufreq.desktop.in:5
+msgid "Show CPU frequencies and governor"
+msgstr "Процессор жиілігін мен басқарушысын көрсету"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:1030
+msgid ""
+"Your system is not configured correctly to support CPU frequency scaling!"
+msgstr "Жүйеңіз процессор жиілігін өзгертуді қолдау үшін дұрыс бапталмаған!"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:1036
+msgid "Your system is not supported yet!"
+msgstr "Жүйеңізге әлі қолдау көрсетілмейді!"
+
+#: panel-plugin/xfce4-cpufreq-utils.cc:80
+msgid ""
+"The CPU displayed by the XFCE cpufreq plugin has been reset to a default "
+"value"
+msgstr "XFCE cpufreq плагині көрсететін процессор мәні әдепкі мәнге тасталды"
+
+#: panel-plugin/cpufreq.desktop.in:4
+msgid "CPU Frequency Monitor"
+msgstr "Процессор жиілігін бақылаушы"

@@ -1,0 +1,4301 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.orage package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Xfce Bot <transifex@xfce.org>, 2024
+# Nick Schermer <nick@xfce.org>, 2025
+# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce-apps.orage\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-07 00:56+0100\n"
+"PO-Revision-Date: 2022-02-01 14:01+0000\n"
+"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
+"Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: kk\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#. date only appointment
+#: src/event-list.c:183
+msgid "All day"
+msgstr "Толық күн"
+
+#: src/event-list.c:607 src/event-list.c:1456
+msgid "Time"
+msgstr "Уақыты"
+
+#: src/event-list.c:789
+msgid "No rows have been selected."
+msgstr "Жолдар таңдалмаған."
+
+#: src/event-list.c:790
+msgid "Click a row to select it and after that you can copy it."
+msgstr "Жолды таңдау үшін оны шертіңіз, содан кейін оны көшіре аласыз."
+
+#: src/event-list.c:1014
+msgid "You will permanently remove all selected appointments."
+msgstr "Барлық таңдалған кездесулерді толығымен өшіресіз."
+
+#: src/event-list.c:1015 src/orage-appointment-window.c:982
+#: src/orage-appointment-window.c:1645 src/parameters.c:644
+msgid "Do you want to continue?"
+msgstr "Жалғастыруды қалайсыз ба?"
+
+#: src/event-list.c:1016 src/orage-appointment-window.c:1646
+#: src/parameters.c:645
+msgid "No, cancel the removal"
+msgstr "Жоқ, өшіруден бас тарту"
+
+#: src/event-list.c:1017
+msgid "Yes, remove them"
+msgstr "Иә, оларды өшіру"
+
+#: src/event-list.c:1077 src/orage-appointment-window.c:1744
+#: src/orage-appointment-window.c:1759 src/orage-month-view.c:181
+#: src/orage-week-window.c:565
+msgid "Pick the date"
+msgstr "Күнді таңдау"
+
+#: src/event-list.c:1079 src/event-list.c:1233
+#: src/orage-appointment-window.c:1746 src/orage-appointment-window.c:1761
+#: src/orage-week-window.c:494 src/orage-week-window.c:567 src/tray_icon.c:386
+msgid "Today"
+msgstr "Бүгін"
+
+#. ********* File menu *********
+#. File menu
+#. File menu stuff
+#. ********* File menu *********
+#. File menu
+#: src/event-list.c:1134 src/interface.c:865
+#: src/orage-appointment-window.c:2877 src/orage-week-window.c:388
+#: src/orage-window-classic.c:281 src/orage-window-next.c:129
+msgid "_File"
+msgstr "_Файл"
+
+#: src/event-list.c:1140 src/orage-appointment-window.c:2895
+msgid "D_uplicate"
+msgstr "_Көшірмесін жасау"
+
+#. ********* View menu *********
+#. View menu
+#: src/event-list.c:1157 src/orage-week-window.c:398
+#: src/orage-window-classic.c:310 src/orage-window-next.c:141
+msgid "_View"
+msgstr "Тү_рі"
+
+#. ********* Go menu   *********
+#: src/event-list.c:1176 src/orage-week-window.c:412
+msgid "_Go"
+msgstr "Ө_ту"
+
+#: src/event-list.c:1222 src/orage-week-window.c:485
+#: src/orage-window-next.c:130
+msgid "New"
+msgstr "Жаңа"
+
+#: src/event-list.c:1224 src/orage-appointment-window.c:3526
+msgid "Duplicate"
+msgstr "Қосарландыру"
+
+#: src/event-list.c:1226 src/orage-appointment-window.c:3531
+msgid "Delete"
+msgstr "Өшіру"
+
+#: src/event-list.c:1231
+msgid "Back"
+msgstr "Артқа"
+
+#: src/event-list.c:1235
+msgid "Forward"
+msgstr "Алға"
+
+#: src/event-list.c:1240 src/orage-week-window.c:503
+#: src/orage-window-next.c:132
+msgid "Refresh"
+msgstr "Жаңарту"
+
+#: src/event-list.c:1242
+msgid "Find"
+msgstr "Табу"
+
+#: src/event-list.c:1247 src/interface.c:883 src/orage-week-window.c:508
+#: src/orage-window-next.c:135
+msgid "Close"
+msgstr "Жабу"
+
+#: src/event-list.c:1249
+msgid "Dayview"
+msgstr "Күндік көрініс"
+
+#: src/event-list.c:1279 src/orage-appointment-window.c:3561
+#: src/orage-import.c:64
+msgid "Event"
+msgstr "Оқиға"
+
+#: src/event-list.c:1284
+msgid "Extra days to show:"
+msgstr "Көрсетілетін қосымша күндер:"
+
+#: src/event-list.c:1298
+msgid "only first repeating"
+msgstr "тек бірінші қайталану"
+
+#: src/event-list.c:1307
+msgid ""
+"Show only the <b>first occurrence</b> of repeating events.\n"
+"By default, all occurrences are shown.\n"
+"\n"
+"<b>Note:</b>\n"
+"- Urgencies are still shown for all events.\n"
+"- Repeating events may appear earlier in the list because only the first occurrence is displayed."
+msgstr ""
+"Қайталанатын оқиғалардың тек <b>алғашқы кездесуін</b> көрсету.\n"
+"Үнсіз келісім бойынша барлық кездесулер көрсетіледі.\n"
+"\n"
+"<b>Ескертпе:</b>\n"
+"- Маңыздылықтар бәрібір барлық оқиғалар үшін көрсетіледі.\n"
+"- Тек алғашқы кездесу көрсетілгендіктен, қайталанатын оқиғалар тізімде ертерек көрінуі мүмкін."
+
+#: src/event-list.c:1319
+msgid "also old"
+msgstr "сондай-ақ ескілері"
+
+#: src/event-list.c:1325
+msgid ""
+"Show old events in the list.\n"
+"\n"
+"This option is only available when <b>Only first repeating</b> is enabled to avoid very long lists.\n"
+"\n"
+"<b>Note:</b> The extra days setting still controls how many future appointments are shown."
+msgstr ""
+"Тізімде ескі оқиғаларды көрсету.\n"
+"\n"
+"Бұл опция тізімдер тым ұзақ болмауы үшін тек <b>Тек алғашқы қайталанатын</b> іске қосылғанда ғана қолжетімді.\n"
+"\n"
+"<b>Ескертпе:</b> Қосымша күндер баптауы бұрынғыша қанша болашақ кездесу көрсетілетінін басқарады."
+
+#: src/event-list.c:1353 src/orage-appointment-window.c:3571
+#: src/orage-import.c:67
+msgid "Todo"
+msgstr "Тапсырма"
+
+#: src/event-list.c:1367 src/orage-appointment-window.c:3580
+#: src/orage-import.c:70
+msgid "Journal"
+msgstr "Журнал"
+
+#: src/event-list.c:1370
+msgid "Journal entries starting from:"
+msgstr "Журнал жазбалары келесі уақыттан бастап:"
+
+#: src/event-list.c:1395
+msgid "Search"
+msgstr "Іздеу"
+
+#: src/event-list.c:1398
+msgid "Search text "
+msgstr "Мәтінді іздеу "
+
+#: src/event-list.c:1464
+msgid "Flags"
+msgstr "Жалаушалар"
+
+#. title
+#: src/event-list.c:1472 src/orage-appointment-window.c:3593
+#: src/orage-window-classic.c:487 src/orage-window-classic.c:504
+#: src/orage-window-next.c:895 src/orage-window-next.c:913
+msgid "Title"
+msgstr "Атауы"
+
+#: src/event-list.c:1499
+msgid ""
+"Double click line to edit it.\n"
+"\n"
+"<b>Flags in order:</b>\n"
+"1. Alarm:\n"
+"   n = no alarm, A = alarm is set, P = persistent alarm is set\n"
+"2. Recurrence:\n"
+"   n = no recurrence, H = hourly, D = daily, W = weekly, M = monthly, Y = yearly\n"
+"3. Type:\n"
+"   f = free, B = busy\n"
+"4. Located in file:\n"
+"   O = Orage, A = archive, F = foreign\n"
+"5. Appointment type:\n"
+"   E = event, T = todo, J = journal"
+msgstr ""
+"Түзету үшін жолды қос шертіңіз.\n"
+"\n"
+"<b>Жалаушалар реті:</b>\n"
+"1. Дабыл:\n"
+"   n = дабылсыз, A = дабыл орнатылған, P = тұрақты дабыл орнатылған\n"
+"2. Қайталану:\n"
+"   n = қайталанбайды, H = сағат сайын, D = күн сайын, W = апта сайын, M = ай сайын, Y = жыл сайын\n"
+"3. Түрі:\n"
+"   f = бос, B = бос емес\n"
+"4. Файлда орналасқан:\n"
+"   O = Orage, A = архив, F = сыртқы\n"
+"5. Кездесу түрі:\n"
+"   E = оқиға, T = тапсырма, J = журнал"
+
+#: src/ical-code.c:863
+msgid "Orage default alarm"
+msgstr "Orage әдепкі дабылы"
+
+#. to avoid timing problems when updating entry
+#. Create file chooser
+#: src/interface.c:269 src/orage-appointment-window.c:932 src/parameters.c:390
+msgid "Select a file..."
+msgstr "Файлды таңдаңыз..."
+
+#: src/interface.c:276
+msgid "Calendar files"
+msgstr "Күнтізбе файлдары"
+
+#: src/interface.c:282 src/orage-appointment-window.c:947
+msgid "All Files"
+msgstr "Барлық файлдар"
+
+#: src/interface.c:654
+msgid "Current foreign files"
+msgstr "Ағымдағы сыртқы файлдар"
+
+#: src/interface.c:677
+msgid "READ ONLY"
+msgstr "ТЕК ОҚУ"
+
+#: src/interface.c:679
+msgid "READ WRITE"
+msgstr "ОҚУ МЕН ЖАЗУ"
+
+#: src/interface.c:684 src/orage-appointment-window.c:2331
+msgid "_Remove"
+msgstr "Ө_шіру"
+
+#: src/interface.c:703
+msgid "***** No foreign files *****"
+msgstr "***** Сыртқы файлдар жоқ *****"
+
+#: src/interface.c:718
+msgid "Foreign file add failed"
+msgstr "Сыртқы файлды қосу сәтсіз аяқталды"
+
+#: src/interface.c:725
+msgid "Orage can only handle 10 foreign files. Limit reached"
+msgstr "Orage тек 10 сыртқы файлды өңдей алады. Шектеуге жетті"
+
+#: src/interface.c:735
+msgid "Filename is empty."
+msgstr "Файл аты бос."
+
+#: src/interface.c:745
+msgid "Name is empty."
+msgstr "Аты бос."
+
+#: src/interface.c:755
+msgid "File does not exist."
+msgstr "Файл жоқ."
+
+#: src/interface.c:766
+msgid "Same filename already exists in Orage."
+msgstr "Orage ішінде дәл осындай файл аты бар."
+
+#: src/interface.c:776
+msgid "Same name already exists in Orage."
+msgstr "Orage ішінде осындай ат бар."
+
+#: src/interface.c:1029
+msgid "Import/export"
+msgstr "Импорт/экспорт"
+
+#: src/interface.c:1036
+msgid "Import"
+msgstr "Импорт"
+
+#: src/interface.c:1044
+msgid "Read from file:"
+msgstr "Файлдан оқу:"
+
+#: src/interface.c:1054 src/interface.c:1103 src/interface.c:1287
+#: src/interface.c:1388 src/interface.c:1477
+#: src/orage-appointment-window.c:3948 src/parameters.c:395
+#: src/parameters.c:763 src/reminder.c:689
+msgid "_Open"
+msgstr "А_шу"
+
+#: src/interface.c:1061 src/interface.c:1110 src/interface.c:1294
+#: src/interface.c:1395 src/orage-appointment-window.c:4121
+msgid "_Save"
+msgstr "_Сақтау"
+
+#: src/interface.c:1075
+msgid ""
+"Separate filenames with commas.\n"
+"\n"
+"<b>Note:</b> Commas are not allowed in Orage filenames."
+msgstr ""
+"Файл атауларын үтірмен бөліңіз.\n"
+"\n"
+"<b>Ескертпе:</b> Orage файл атауларында үтірлерге рұқсат етілмейді."
+
+#: src/interface.c:1082
+msgid "Export"
+msgstr "Экспорт"
+
+#: src/interface.c:1090
+msgid "Write to file:"
+msgstr "Файлға жазу:"
+
+#: src/interface.c:1125 src/interface.c:1143
+msgid "Select"
+msgstr "Таңдау"
+
+#: src/interface.c:1130
+msgid "All appointments"
+msgstr "Барлық кездесулер"
+
+#: src/interface.c:1149
+msgid "Named appointments:"
+msgstr "Аталған кездесулер:"
+
+#: src/interface.c:1168
+msgid ""
+"Only events from the main calendar file are exported.\n"
+"\n"
+"<b>Note:</b> Archived and foreign events are not included."
+msgstr ""
+"Тек негізгі күнтізбе файлындағы оқиғалар ғана экспортталады.\n"
+"\n"
+"<b>Ескертпе:</b> Архивтелген және сыртқы оқиғалар қамтылмайды."
+
+#: src/interface.c:1173
+msgid ""
+"Only events from the main calendar file are exported.\n"
+"\n"
+"<b>Note:</b> Foreign events are not included."
+msgstr ""
+"Тек негізгі күнтізбе файлындағы оқиғалар ғана экспортталады.\n"
+"\n"
+"<b>Ескертпе:</b> Сыртқы оқиғалар қамтылмайды."
+
+#: src/interface.c:1178
+msgid "You can easily drag these from event-list window."
+msgstr "Оларды оқиғалар тізімі терезесінен оңай сүйреп апаруға болады."
+
+#: src/interface.c:1180
+msgid "Orage appointment UIDs separated by commas."
+msgstr "Үтірмен ажыратылған Orage кездесулерінің UID-тері."
+
+#: src/interface.c:1186
+msgid "Archive"
+msgstr "Архив"
+
+#: src/interface.c:1195 src/interface.c:1217
+#: src/orage-appointment-window.c:4100
+msgid "_Execute"
+msgstr "_Орындау"
+
+#: src/interface.c:1201
+#, c-format
+msgid "Archive now (threshold: %d months)"
+msgstr "Қазір архивтеу (шегі: %d ай)"
+
+#: src/interface.c:1212
+msgid "You can change archive threshold in parameters."
+msgstr "Архив шегін параметрлер арқылы өзгертуге болады."
+
+#: src/interface.c:1224
+msgid "Revert archive now"
+msgstr "Архивті қазір қайтару"
+
+#: src/interface.c:1232
+msgid ""
+"<b>Restore all archived events</b> into the main Orage file and remove the archive file.\n"
+"\n"
+"This is useful, for example, when exporting or moving Orage appointments to another system."
+msgstr ""
+"<b>Барлық архивтелген оқиғаларды</b> негізгі Orage файлына қалпына келтіру және архив файлын өшіру.\n"
+"\n"
+"Бұл, мысалы, Orage кездесулерін басқа жүйеге экспорттау немесе жылжыту кезінде пайдалы."
+
+#: src/interface.c:1246
+msgid "Orage files"
+msgstr "Orage файлдары"
+
+#: src/interface.c:1253
+msgid "Orage main calendar file"
+msgstr "Orage негізгі күнтізбе файлы"
+
+#: src/interface.c:1262 src/interface.c:1364
+msgid "Current file:"
+msgstr "Ағымдағы файл:"
+
+#: src/interface.c:1275 src/interface.c:1377
+msgid "New file:"
+msgstr "Жаңа файл:"
+
+#: src/interface.c:1305 src/interface.c:1406
+msgid "Action options:"
+msgstr "Әрекет опциялары:"
+
+#: src/interface.c:1309 src/interface.c:1410
+msgid "Rename"
+msgstr "Атын ауыстыру"
+
+#: src/interface.c:1317
+msgid ""
+"<b>Internal Orage file rename only.</b>\n"
+"\n"
+"External filesystem is not modified. The new file must already exist."
+msgstr ""
+"<b>Тек ішкі Orage файлының атын өзгерту.</b>\n"
+"\n"
+"Сыртқы файлдық жүйе өзгертілмейді. Жаңа файл әлдеқашан бар болуы керек."
+
+#: src/interface.c:1323 src/interface.c:1418
+msgid "Copy"
+msgstr "Көшіру"
+
+#: src/interface.c:1330
+msgid "Current file is copied and stays unmodified in the old place."
+msgstr "Ағымдағы файл көшіріледі және ескі орнында өзгеріссіз қалады."
+
+#: src/interface.c:1334 src/interface.c:1426
+msgid "Move"
+msgstr "Жылжыту"
+
+#: src/interface.c:1341
+msgid "Current file is moved and vanishes from the old place."
+msgstr "Ағымдағы файл жылжытылады және ескі орнынан жойылады."
+
+#: src/interface.c:1355
+msgid "Archive file"
+msgstr "Архив файлы"
+
+#: src/interface.c:1452
+msgid "Foreign files"
+msgstr "Сыртқы файлдар"
+
+#: src/interface.c:1459
+msgid "Add new foreign file"
+msgstr "Жаңа сыртқы файлды қосу"
+
+#: src/interface.c:1467
+msgid "Foreign file:"
+msgstr "Сыртқы файл:"
+
+#: src/interface.c:1484 src/orage-appointment-window.c:2404
+#: src/parameters.c:1392
+msgid "_Add"
+msgstr "Қ_осу"
+
+#: src/interface.c:1499
+msgid "Visible name:"
+msgstr "Көрінетін аты:"
+
+#: src/interface.c:1509
+msgid "Read only"
+msgstr "Тек оқу"
+
+#: src/interface.c:1519
+msgid ""
+"<b>Enable read-only mode</b> if you want to ensure that Orage never modifies this file.\n"
+"\n"
+"<b>Warning:</b> modifying foreign files may make them incompatible with the original application."
+msgstr ""
+"Егер Orage бұл файлды ешқашан өзгертпеуін қаласаңыз, <b>тек оқуға арналған режимді іске қосыңыз</b>.\n"
+"\n"
+"<b>Ескерту:</b> сыртқы файлдарды өзгерту оларды бастапқы қолданбамен үйлесімсіз етіп жіберуі мүмкін."
+
+#: src/interface.c:1524
+msgid "This internal name is displayed to user instead of file name."
+msgstr "Бұл ішкі атау файл атының орнына пайдаланушыға көрсетіледі."
+
+#: src/interface.c:1538
+msgid "Exchange data - Orage"
+msgstr "Деректер алмасу - Orage"
+
+#: src/main.c:52 src/orage-appointment-window.c:709
+#: org.xfce.orage.appdata.xml.in:7
+msgid "Orage"
+msgstr "Orage"
+
+#: src/orage-about.c:44 org.xfce.orage.appdata.xml.in:8
+msgid "Orage is a time-managing application for the Xfce desktop environment"
+msgstr ""
+"Orage — Xfce жұмыс үстелі ортасына арналған уақытты басқару қолданбасы"
+
+#: src/orage-about.c:51
+msgid "translator-credits"
+msgstr "Baurzhan Muftakhidinov <baurthefirst@gmail.com>"
+
+#: src/orage-application.c:169
+msgid "Released under the terms of the GNU General Public License."
+msgstr "GNU General Public License шарттарымен шығарылған."
+
+#: src/orage-application.c:171
+#, c-format
+msgid "Compiled against GTK+-%d.%d.%d, using GTK+-%d.%d.%d."
+msgstr "GTK+-%d.%d.%d нұсқасымен жиналған, GTK+-%d.%d.%d қолданылуда."
+
+#: src/orage-application.c:176
+#, c-format
+msgid "Compiled against libxfce4ui-%d.%d.%d, using libxfce4ui-%d.%d.%d."
+msgstr ""
+"libxfce4ui-%d.%d.%d нұсқасымен жиналған, libxfce4ui-%d.%d.%d қолданылуда."
+
+#: src/orage-application.c:181
+#, c-format
+msgid "Compiled against libical-%d.%d.%d."
+msgstr "libical-%d.%d.%d нұсқасымен жиналған."
+
+#: src/orage-application.c:186
+#, c-format
+msgid "Compiled against libnotify-%d.%d.%d."
+msgstr "libnotify-%d.%d.%d нұсқасымен жиналған."
+
+#: src/orage-application.c:189
+msgid "Not using libnotify."
+msgstr "libnotify қолданылмайды."
+
+#: src/orage-application.c:194
+msgid "Using automatic archiving."
+msgstr "Автоматты архивтеу қолданылуда."
+
+#: src/orage-application.c:196
+msgid "Not using archiving."
+msgstr "Архивтеу қолданылмайды."
+
+#: src/orage-application.c:200
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Ақаулықтар жөнінде хабарлаңыз: <%s>."
+
+#: src/orage-application.c:783
+msgid "Open today's tasks"
+msgstr "Бүгінгі тапсырмаларды ашу"
+
+#: src/orage-application.c:792
+msgid "Add new appointment"
+msgstr "Жаңа кездесуді қосу"
+
+#: src/orage-application.c:801
+msgid "Show preferences form"
+msgstr "Баптаулар формасын көрсету"
+
+#: src/orage-application.c:810
+msgid "Make Orage visible/unvisible"
+msgstr "Orage-ді көрінетін/көрінбейтін қылу"
+
+#: src/orage-application.c:819
+msgid "Add a foreign file"
+msgstr "Сыртқы файлды қосу"
+
+#: src/orage-application.c:828
+msgid "Remove a foreign file"
+msgstr "Сыртқы файлды өшіру"
+
+#: src/orage-application.c:837
+msgid "Import appointments from file to Orage"
+msgstr "Кездесулерді файлдан Orage-ге импорттау"
+
+#: src/orage-application.c:846
+msgid "Export appointments from Orage to file"
+msgstr "Кездесулерді Orage-ден файлға экспорттау"
+
+#: src/orage-application.c:855
+msgid "Select logging backend (glib|orage)"
+msgstr "Журналдау бэкендін таңдау (glib|orage)"
+
+#: src/orage-application.c:864
+msgid "Show version of Orage"
+msgstr "Orage нұсқасын көрсету"
+
+#. if (gtk_toggle_button_get_active(
+#. GTK_TOGGLE_BUTTON(apptw->Type_journal_rb)))
+#. end time
+#: src/orage-appointment-window.c:525 src/orage-appointment-window.c:565
+#: src/orage-appointment-window.c:3627 src/orage-window-classic.c:507
+#: src/orage-window-next.c:916
+msgid "End"
+msgstr "Соңы"
+
+#: src/orage-appointment-window.c:545 src/orage-window-classic.c:490
+#: src/orage-window-next.c:898
+msgid "Due"
+msgstr "Мерзімі"
+
+#: src/orage-appointment-window.c:940
+msgid "Sound Files"
+msgstr "Дыбыс файлдары"
+
+#: src/orage-appointment-window.c:981
+msgid "The appointment information has been modified."
+msgstr "Кездесу туралы ақпарат өзгертілді."
+
+#: src/orage-appointment-window.c:983
+msgid "No, do not leave"
+msgstr "Жоқ, кетпеу"
+
+#: src/orage-appointment-window.c:984
+msgid "Yes, ignore modifications and leave"
+msgstr "Иә, өзгерістерді елемеу және шығу"
+
+#: src/orage-appointment-window.c:1013
+msgid "The end of this appointment is earlier than the beginning."
+msgstr "Бұл кездесудің аяқталуы басталуынан ертерек."
+
+#: src/orage-appointment-window.c:1426 src/orage-appointment-window.c:2193
+msgid "Not set"
+msgstr "Орнатылмаған"
+
+#: src/orage-appointment-window.c:1471
+msgid "Add new appointment to this file."
+msgstr "Бұл файлға жаңа кездесуді қосу."
+
+#: src/orage-appointment-window.c:1472 src/orage-appointment-window.c:1533
+msgid "Orage default file"
+msgstr "Orage әдепкі файлы"
+
+#: src/orage-appointment-window.c:1578
+msgid "Appointment addition failed."
+msgstr "Кездесу қосу сәтсіз аяқталды."
+
+#: src/orage-appointment-window.c:1579
+msgid ""
+"Error happened when adding appointment. Look more details from the log file."
+msgstr ""
+"Кездесу қосу кезінде қате орын алды. Толығырақ ақпаратты журнал файлынан "
+"қараңыз."
+
+#: src/orage-appointment-window.c:1591
+msgid "Appointment update failed."
+msgstr "Кездесуді жаңарту сәтсіз аяқталды."
+
+#: src/orage-appointment-window.c:1592
+msgid ""
+"Look more details from the log file. (Perhaps file was updated external from"
+" Orage?)"
+msgstr ""
+"Толығырақ ақпаратты журнал файлынан қараңыз. (Файл Orage-ден тыс жерде "
+"жаңартылған болуы мүмкін бе?)"
+
+#: src/orage-appointment-window.c:1644
+msgid "This appointment will be permanently removed."
+msgstr "Бұл кездесу біржола өшіріледі."
+
+#: src/orage-appointment-window.c:1647
+msgid "Yes, remove it"
+msgstr "Иә, оны өшіру"
+
+#: src/orage-appointment-window.c:2140
+msgid "This appointment does not exist."
+msgstr "Бұл кездесу жоқ."
+
+#: src/orage-appointment-window.c:2141
+msgid "It was probably removed, please refresh your screen."
+msgstr "Ол өшірілген болуы мүмкін, экранды жаңартыңыз."
+
+#: src/orage-appointment-window.c:2358
+msgid "Current categories"
+msgstr "Ағымдағы санаттар"
+
+#: src/orage-appointment-window.c:2380
+msgid "Add new category with color"
+msgstr "Түсі бар жаңа санатты қосу"
+
+#: src/orage-appointment-window.c:2389
+msgid "Category:"
+msgstr "Санат:"
+
+#: src/orage-appointment-window.c:2432
+msgid "Colors of categories - Orage"
+msgstr "Санаттар түстері - Orage"
+
+#: src/orage-appointment-window.c:2479
+msgid "*** COPY ***"
+msgstr "*** КӨШІРМЕ ***"
+
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3855
+msgid "Before Start"
+msgstr "Басталғанға дейін"
+
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3855
+msgid "Before End"
+msgstr "Аяқталғанға дейін"
+
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3856
+msgid "After Start"
+msgstr "Басталғаннан кейін"
+
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3856
+msgid "After End"
+msgstr "Аяқталғаннан кейін"
+
+#. window title
+#: src/orage-appointment-window.c:2850
+msgid "New appointment - Orage"
+msgstr "Жаңа кездесу - Orage"
+
+#: src/orage-appointment-window.c:2883
+msgid "Sav_e and close"
+msgstr "Сақ_тау және жабу"
+
+#: src/orage-appointment-window.c:3199
+msgid "first"
+msgstr "бірінші"
+
+#: src/orage-appointment-window.c:3199
+msgid "second"
+msgstr "секунд"
+
+#: src/orage-appointment-window.c:3199
+msgid "third"
+msgstr "үшінші"
+
+#: src/orage-appointment-window.c:3199
+msgid "fourth"
+msgstr "төртінші"
+
+#: src/orage-appointment-window.c:3199
+msgid "last"
+msgstr "соңғы"
+
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
+msgid "Monday"
+msgstr "Дүйсенбі"
+
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
+msgid "Tuesday"
+msgstr "Сейсенбі"
+
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
+msgid "Wednesday"
+msgstr "Сәрсенбі"
+
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
+msgid "Thursday"
+msgstr "Бейсенбі"
+
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
+msgid "Friday"
+msgstr "Жұма"
+
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
+msgid "Saturday"
+msgstr "Сенбі"
+
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
+msgid "Sunday"
+msgstr "Жексенбі"
+
+#: src/orage-appointment-window.c:3223 src/orage-appointment-window.c:3256
+#: src/orage-appointment-window.c:3363 src/orage-appointment-window.c:3397
+msgid "Every"
+msgstr "Әр"
+
+#: src/orage-appointment-window.c:3228
+msgid "day(s)"
+msgstr "күн(дер)"
+
+#: src/orage-appointment-window.c:3245
+msgid "Mon"
+msgstr "Дс"
+
+#: src/orage-appointment-window.c:3245
+msgid "Tue"
+msgstr "Сс"
+
+#: src/orage-appointment-window.c:3245
+msgid "Wed"
+msgstr "Ср"
+
+#: src/orage-appointment-window.c:3245
+msgid "Thu"
+msgstr "Бс"
+
+#: src/orage-appointment-window.c:3245
+msgid "Fri"
+msgstr "Жм"
+
+#: src/orage-appointment-window.c:3245
+msgid "Sat"
+msgstr "Сн"
+
+#: src/orage-appointment-window.c:3245
+msgid "Sun"
+msgstr "Күн"
+
+#: src/orage-appointment-window.c:3263
+msgid "week(s) on:"
+msgstr "апта(лар):"
+
+#: src/orage-appointment-window.c:3299
+msgid "From the beginning of the month:"
+msgstr "Айдың басынан бастап:"
+
+#: src/orage-appointment-window.c:3312
+msgid "From the end of the month:"
+msgstr "Айдың соңынан бастап:"
+
+#: src/orage-appointment-window.c:3325
+msgid "Every:"
+msgstr "Әр:"
+
+#: src/orage-appointment-window.c:3353
+msgid "January"
+msgstr "Қаңтар"
+
+#: src/orage-appointment-window.c:3353
+msgid "February"
+msgstr "Ақпан"
+
+#: src/orage-appointment-window.c:3353
+msgid "March"
+msgstr "Наурыз"
+
+#: src/orage-appointment-window.c:3353
+msgid "April"
+msgstr "Сәуір"
+
+#: src/orage-appointment-window.c:3353
+msgid "May"
+msgstr "Мамыр"
+
+#: src/orage-appointment-window.c:3354
+msgid "June"
+msgstr "Маусым"
+
+#: src/orage-appointment-window.c:3354
+msgid "July"
+msgstr "Шілде"
+
+#: src/orage-appointment-window.c:3354
+msgid "August"
+msgstr "Тамыз"
+
+#: src/orage-appointment-window.c:3354
+msgid "September"
+msgstr "Қыркүйек"
+
+#: src/orage-appointment-window.c:3354
+msgid "October"
+msgstr "Қазан"
+
+#: src/orage-appointment-window.c:3355
+msgid "November"
+msgstr "Қараша"
+
+#: src/orage-appointment-window.c:3355
+msgid "December"
+msgstr "Желтоқсан"
+
+#. TRANSLATORS: this string is part of date line, for example
+#. * "second Thursday of August". In some languages ​​it is not necessary to
+#. use
+#. * the string "of", it can be replaced with an empty string.
+#: src/orage-appointment-window.c:3371
+msgid "of"
+msgstr "ішінен"
+
+#: src/orage-appointment-window.c:3402
+msgid "hour(s)"
+msgstr "сағат(тар)"
+
+#: src/orage-appointment-window.c:3438
+msgid "Repeat forever"
+msgstr "Әрқашан қайталау"
+
+#: src/orage-appointment-window.c:3443
+msgid "Repeat"
+msgstr "Қайталау"
+
+#: src/orage-appointment-window.c:3451 src/orage-appointment-window.c:3976
+msgid "times"
+msgstr "рет"
+
+#: src/orage-appointment-window.c:3457
+msgid "Repeat until"
+msgstr "Мынаған дейін қайталау"
+
+#. start time
+#: src/orage-appointment-window.c:3475 src/orage-appointment-window.c:3612
+#: src/orage-week-window.c:967 src/orage-window-classic.c:489
+#: src/orage-window-classic.c:506 src/orage-window-next.c:897
+#: src/orage-window-next.c:915
+msgid "Start"
+msgstr "Бастау"
+
+#. completed (only for TODO)
+#: src/orage-appointment-window.c:3480 src/orage-appointment-window.c:3680
+msgid "Completed"
+msgstr "Аяқталған"
+
+#: src/orage-appointment-window.c:3484
+msgid ""
+"<b>Recurrence is based on the start time.</b>\n"
+"The TODO repeats at regular intervals regardless of when it was last completed."
+msgstr ""
+"<b>Қайталану бастау уақытына негізделген.</b>\n"
+"Тапсырма оның соңғы рет қашан аяқталғанына қарамастан, тұрақты аралықпен қайталанады."
+
+#: src/orage-appointment-window.c:3488
+msgid ""
+"<b>Recurrence is based on the completion time.</b>\n"
+"The TODO repeats after the interval counted from the last completion time.\n"
+"\n"
+"<b>Note:</b> the TODO history cannot be determined because the recurrence base changes after each completion."
+msgstr ""
+"<b>Қайталану аяқтау уақытына негізделген.</b>\n"
+"Тапсырма соңғы аяқтау уақытынан бастап есептелген аралықтан кейін қайталанады.\n"
+"\n"
+"<b>Ескертпе:</b> тапсырма тарихын анықтау мүмкін емес, себебі қайталану негізі әрбір аяқтаудан кейін өзгеріп отырады."
+
+#: src/orage-appointment-window.c:3517
+msgid "Save"
+msgstr "Сақтау"
+
+#: src/orage-appointment-window.c:3519
+msgid "Save and close"
+msgstr "Сақтау және жабу"
+
+#: src/orage-appointment-window.c:3524
+msgid "Revert"
+msgstr "Қайтару"
+
+#: src/orage-appointment-window.c:3549
+msgid "Free"
+msgstr "Бос"
+
+#: src/orage-appointment-window.c:3549
+msgid "Busy"
+msgstr "Бос емес"
+
+#: src/orage-appointment-window.c:3553
+msgid "General"
+msgstr "Жалпы"
+
+#. type
+#: src/orage-appointment-window.c:3559
+msgid "Type"
+msgstr "Түрі"
+
+#: src/orage-appointment-window.c:3567
+msgid ""
+"<b>Event</b> that happens at a specific time.\n"
+"For example: meeting, birthday, or TV show."
+msgstr ""
+"Белгілі бір уақытта болатын <b>оқиға</b>.\n"
+"Мысалы: жиналыс, туған күн немесе телешоу."
+
+#: src/orage-appointment-window.c:3576
+msgid ""
+"<b>Task or reminder</b> that should be completed sometime.\n"
+"For example: wash your car or test a new version of Orage."
+msgstr ""
+"Қандай да бір уақытта аяқталуы тиіс <b>тапсырма немесе еске салғыш</b>.\n"
+"Мысалы: көлікті жуу немесе Orage-дің жаңа нұсқасын сынақтан өткізу."
+
+#: src/orage-appointment-window.c:3586
+msgid ""
+"<b>Journal entry</b> used to record something that happened.\n"
+"For example: your mother called or the first snow arrived."
+msgstr ""
+"Болған жайтты жазу үшін қолданылатын <b>журнал жазбасы</b>.\n"
+"Мылы: анаңыз қоңырау шалды немесе бірінші қар жауды."
+
+#. location
+#: src/orage-appointment-window.c:3599 src/orage-window-classic.c:453
+#: src/orage-window-next.c:863 src/timezone_selection.c:230
+#: src/timezone_selection.c:235
+msgid "Location"
+msgstr "Орналасуы"
+
+#: src/orage-appointment-window.c:3607
+msgid "All day event"
+msgstr "Күні бойғы оқиға"
+
+#: src/orage-appointment-window.c:3630
+msgid "Set"
+msgstr "Орнату"
+
+#: src/orage-appointment-window.c:3654
+msgid "Duration"
+msgstr "Уақыты"
+
+#: src/orage-appointment-window.c:3658 src/orage-appointment-window.c:3873
+#: src/reminder.c:660
+msgid "days"
+msgstr "күн"
+
+#: src/orage-appointment-window.c:3660 src/orage-appointment-window.c:3875
+#: src/reminder.c:662
+msgid "hours"
+msgstr "сағат"
+
+#: src/orage-appointment-window.c:3662 src/orage-appointment-window.c:3877
+#: src/reminder.c:664
+msgid "mins"
+msgstr "мин"
+
+#. Availability (only for EVENT)
+#: src/orage-appointment-window.c:3673
+msgid "Availability"
+msgstr "Қол жетерлік"
+
+#: src/orage-appointment-window.c:3683 src/orage-window-classic.c:491
+#: src/orage-window-next.c:899
+msgid "Done"
+msgstr "Аяқталды"
+
+#. categories
+#: src/orage-appointment-window.c:3707
+msgid "Categories"
+msgstr "Санаттар"
+
+#: src/orage-appointment-window.c:3726
+msgid ""
+"This is special category, which can be used to color this appointment in "
+"list views."
+msgstr ""
+"Бұл тізім көріністерінде осы кездесуді бояу үшін пайдалануға болатын арнайы "
+"категория."
+
+#: src/orage-appointment-window.c:3727
+msgid "_Colour"
+msgstr "_Түс"
+
+#: src/orage-appointment-window.c:3732
+msgid "Update colors for categories."
+msgstr "Санаттар түстерін жаңарту."
+
+#. priority
+#: src/orage-appointment-window.c:3738
+msgid "Priority"
+msgstr "Приоритеті"
+
+#: src/orage-appointment-window.c:3742
+msgid ""
+"<b>Priority 8 or higher</b> hides the appointment from list windows.\n"
+"\n"
+"This reduces clutter but may make the appointment harder to find.\n"
+"<b>Alarms still trigger normally.</b>\n"
+"The default limit of 8 can be changed using an undocumented parameter."
+msgstr ""
+"<b>Басымдығы 8 немесе одан жоғарырақ</b> кездесуді тізім терезелерінен жасырады.\n"
+"\n"
+"Бұл шашыраңқылықты азайтады, бірақ кездесуді табуды қиындатуы мүмкін.\n"
+"<b>Триггерлер бұрынғыша қалыпты жұмыс істейді.</b>\n"
+"Бастапқы 8 шегін құжатталмаған параметр арқылы өзгертуге болады."
+
+#. note
+#: src/orage-appointment-window.c:3754 src/orage-window-classic.c:466
+#: src/orage-window-next.c:873
+msgid "Note"
+msgstr "Қысқажазба"
+
+#: src/orage-appointment-window.c:3774
+msgid ""
+"<b>Shorthand commands (take effect immediately)</b>\n"
+"<b>&lt;D&gt;</b> inserts current date in local format\n"
+"<b>&lt;T&gt;</b> inserts current time\n"
+"<b>&lt;DT&gt;</b> inserts date and time\n"
+"\n"
+"<b>Delayed commands (processed later)</b>\n"
+"<b>&lt;&amp;Ynnnn&gt;</b> is replaced with current year minus nnnn\n"
+"Useful for example in birthday reminders (e.g. age calculation)."
+msgstr ""
+"<b>Қысқа командалар (тікелей іске асады)</b>\n"
+"<b>&lt;D&gt;</b> ағымдағы күнді жергілікті пішімде кірістіреді\n"
+"<b>&lt;T&gt;</b> ағымдағы уақытты кірістіреді\n"
+"<b>&lt;DT&gt;</b> күнді және уақытты кірістіреді\n"
+"\n"
+"<b>Кейінге қалдырылған командалар (кейінірек өңделеді)</b>\n"
+"<b>&lt;&amp;Ynnnn&gt;</b> ағымдағы жылдан nnnn-ді азайтқан мәнмен алмастырылады\n"
+"Мысалы, туған күн еске салғыштарында (жасты есептеу) пайдалы."
+
+#: src/orage-appointment-window.c:3864
+msgid "Alarm"
+msgstr "Оятқыш"
+
+#. **** ALARM TIME ****
+#: src/orage-appointment-window.c:3870
+msgid "Alarm time"
+msgstr "Дабыл уақыты"
+
+#: src/orage-appointment-window.c:3895
+msgid ""
+"<b>Alarm timing options</b>\n"
+"You can trigger alarms:\n"
+"- before an event starts\n"
+"- before a TODO ends\n"
+"- after a TODO starts"
+msgstr ""
+"<b>Дабыл уақытының опциялары</b>\n"
+"Дабылдарды келесі жағдайларда іске қосуға болады:\n"
+"- оқиға басталуына дейін\n"
+"- тапсырма аяқталуына дейін\n"
+"- тапсырма басталғаннан кейін"
+
+#: src/orage-appointment-window.c:3904
+msgid "Persistent alarm"
+msgstr "Тұрақты дабыл"
+
+#: src/orage-appointment-window.c:3909
+msgid ""
+"Select this if you want Orage to remind you even if it has not been active "
+"when the alarm happened."
+msgstr ""
+"Егер Orage дабыл болған кезде белсенді болмаса да, оның сізге ескерткенін "
+"қаласаңыз, осыны таңдаңыз."
+
+#: src/orage-appointment-window.c:3918
+msgid "Sound"
+msgstr "Дыбыстар"
+
+#: src/orage-appointment-window.c:3922 src/orage-appointment-window.c:4064
+msgid "Use"
+msgstr "Қолдану"
+
+#: src/orage-appointment-window.c:3927
+msgid "Select this if you want audible alarm."
+msgstr "Дыбыстық дабылды қаласаңыз, бұны таңдаңыз."
+
+#: src/orage-appointment-window.c:3932
+msgid "Sound command is not set."
+msgstr "Дыбыс командасы орнатылмаған."
+
+#: src/orage-appointment-window.c:3961
+msgid "Repeat alarm sound"
+msgstr "Дабыл дыбысын қайталау"
+
+#: src/orage-appointment-window.c:3992
+msgid "sec interval"
+msgstr "сек аралығы"
+
+#. **** Display Alarm ****
+#: src/orage-appointment-window.c:4001
+msgid "Visual"
+msgstr "Визуалды"
+
+#: src/orage-appointment-window.c:4005
+msgid "Use Orage window"
+msgstr "Orage терезесін қолдану"
+
+#: src/orage-appointment-window.c:4007
+msgid "Select this if you want Orage window alarm."
+msgstr "Orage терезе дабылын қаласаңыз, бұны таңдаңыз."
+
+#: src/orage-appointment-window.c:4019
+msgid "Use notification"
+msgstr "Хабарландыруды қолдану"
+
+#: src/orage-appointment-window.c:4021
+msgid "Select this if you want notification alarm."
+msgstr "Хабарландыру дабылын қаласаңыз, бұны таңдаңыз."
+
+#: src/orage-appointment-window.c:4029
+msgid "Set timeout"
+msgstr "Таймаут орнату"
+
+#: src/orage-appointment-window.c:4031
+msgid "Select this if you want notification to expire automatically."
+msgstr ""
+"Хабарландырудың автоматты түрде мерзімі бітуін қаласаңыз, бұны таңдаңыз."
+
+#: src/orage-appointment-window.c:4042
+msgid "0 = system default expiration time"
+msgstr "0 = жүйенің әдепкі мерзімі аяқталу уақыты"
+
+#: src/orage-appointment-window.c:4050
+msgid "seconds"
+msgstr "секунд"
+
+#. **** Procedure Alarm ****
+#: src/orage-appointment-window.c:4060
+msgid "Procedure"
+msgstr "Процедура"
+
+#: src/orage-appointment-window.c:4066
+msgid "Select this if you want procedure or script alarm."
+msgstr "Процедуралық немесе скрипттік дабылды қаласаңыз, бұны таңдаңыз."
+
+#: src/orage-appointment-window.c:4078
+msgid ""
+"<b>Shell command processing</b>\n"
+"This string is passed directly to the shell, so you must handle all escaping yourself.\n"
+"\n"
+"The following placeholders are replaced at runtime:\n"
+"- &lt;&amp;T&gt;  appointment title\n"
+"- &lt;&amp;D&gt;  appointment description\n"
+"- &lt;&amp;AT&gt; alarm time\n"
+"- &lt;&amp;ST&gt; appointment start time\n"
+"- &lt;&amp;ET&gt; appointment end time"
+msgstr ""
+"<b>Қоршам командасын өңдеу</b>\n"
+"Бұл жол тікелей қоршамға жіберіледі, сондықтан барлық экрандауды өзіңіз өңдеуіңіз керек.\n"
+"\n"
+"Келесі орынбасарлар орындау ортасында алмастырылады:\n"
+"- &lt;&amp;T&gt;  кездесу атауы\n"
+"- &lt;&amp;D&gt;  кездесу сипаттамасы\n"
+"- &lt;&amp;AT&gt; дабыл уақыты\n"
+"- &lt;&amp;ST&gt; кездесудің бастау уақыты\n"
+"- &lt;&amp;ET&gt; кездесудің соңы уақыты"
+
+#: src/orage-appointment-window.c:4102
+msgid "Test this alarm by raising it now."
+msgstr "Бұл дабылды қазір көтеру арқылы сынақтан өткізіңіз."
+
+#: src/orage-appointment-window.c:4115
+msgid "<b>Default alarm</b>"
+msgstr "<b>Әдепкі дабыл</b>"
+
+#: src/orage-appointment-window.c:4130
+msgid "Store current settings as default alarm."
+msgstr "Ағымдағы баптауларды үнсіз келісім бойынша дабыл ретінде сақтау."
+
+#: src/orage-appointment-window.c:4132
+msgid "_Revert"
+msgstr "Қайта_ру"
+
+#: src/orage-appointment-window.c:4141
+msgid "Set current settings from default alarm."
+msgstr "Ағымдағы баптауларды үнсіз келісім бойынша дабылдан орнату."
+
+#: src/orage-appointment-window.c:4206
+msgid "None"
+msgstr "Ешнәрсе"
+
+#: src/orage-appointment-window.c:4206
+msgid "Daily"
+msgstr "Күнде"
+
+#: src/orage-appointment-window.c:4206
+msgid "Weekly"
+msgstr "Апта сайын"
+
+#: src/orage-appointment-window.c:4207
+msgid "Monthly"
+msgstr "Ай сайын"
+
+#: src/orage-appointment-window.c:4207
+msgid "Yearly"
+msgstr "Жыл сайын"
+
+#: src/orage-appointment-window.c:4207
+msgid "Hourly"
+msgstr "Сағат сайын"
+
+#: src/orage-appointment-window.c:4222
+msgid "Recurrence"
+msgstr "Қайталануы"
+
+#. ****************************** Frequency *******************************
+#: src/orage-appointment-window.c:4229
+msgid "Frequency"
+msgstr "Жиілігі"
+
+#. ****************************** Limit ***********************************
+#: src/orage-appointment-window.c:4270
+msgid "Limit"
+msgstr "Шегі"
+
+#. ****************************** TODO base (only for TODOs) **************
+#: src/orage-appointment-window.c:4276
+msgid "TODO base"
+msgstr "Істер тізімінің негізі"
+
+#. exceptions
+#: src/orage-appointment-window.c:4283
+msgid "Exceptions"
+msgstr "Ерекше жағдайлар"
+
+#: src/orage-appointment-window.c:4309
+msgid ""
+"<b>Exception dates</b>\n"
+"Add exception dates by clicking days in the calendar below.\n"
+"An exception can be either exclusion (-) or inclusion (+), depending on selection.\n"
+"Remove by clicking the date."
+msgstr ""
+"<b>Ерекшелік күндері</b>\n"
+"Төмендегі күнтізбедегі күндерді шерту арқылы ерекшелік күндерін қосыңыз.\n"
+"Ерекшелік таңдауға байланысты не алып тастау (-), не қамту (+) болуы мүмкін.\n"
+"Күнді шерту арқылы өшіріңіз."
+
+#: src/orage-appointment-window.c:4324
+msgid "Add excluded date (-)"
+msgstr "Алып тасталған күнді қосу (-)"
+
+#: src/orage-appointment-window.c:4326
+msgid "Excluded days are full days where this appointment is not happening."
+msgstr "Алып тасталған күндер — бұл кездесу орын алмайтын толық күндер."
+
+#: src/orage-appointment-window.c:4333
+msgid "Add included time (+)"
+msgstr "Қосылған уақытты қосу (+)"
+
+#: src/orage-appointment-window.c:4335
+msgid ""
+"Included times have same timezone than start time, but they may have "
+"different time."
+msgstr ""
+"Қамтылған уақыттар бастау уақытымен бірдей уақыт белдеуіне ие, бірақ олардың"
+" уақыты басқаша болуы мүмкін."
+
+#. calendars showing the action days
+#: src/orage-appointment-window.c:4354
+msgid "Action dates"
+msgstr "Әрекет күндері"
+
+#: src/orage-import.c:74
+msgid "Unsupported event type"
+msgstr "Қолдауы жоқ оқиға түрі"
+
+#: src/orage-import.c:106
+msgid "<b>Summary</b>"
+msgstr "<b>Қорытынды</b>"
+
+#: src/orage-import.c:117
+msgid "<b>Type</b>"
+msgstr "<b>Түрі</b>"
+
+#: src/orage-import.c:132
+msgid "<b>Location</b>"
+msgstr "<b>Орналасуы</b>"
+
+#: src/orage-import.c:147
+msgid "<b>URL</b>"
+msgstr "<b>URL</b>"
+
+#: src/orage-import.c:166
+msgid "<b>All-day</b>"
+msgstr "<b>Күні бойы</b>"
+
+#: src/orage-import.c:181
+msgid "<b>From</b>"
+msgstr "<b>Бастап</b>"
+
+#: src/orage-import.c:196
+msgid "<b>To</b>"
+msgstr "<b>Дейін</b>"
+
+#: src/orage-import.c:210
+msgid "<b>Recurring</b>"
+msgstr "<b>Қайталанатын</b>"
+
+#: src/orage-import.c:213
+msgid "Yes"
+msgstr "Иә"
+
+#: src/orage-import.c:213
+msgid "No"
+msgstr "Жоқ"
+
+#: src/orage-import.c:259
+msgid "Import calendar file"
+msgstr "Күнтізбе файлын импорттау"
+
+#: src/orage-import.c:261
+msgid "_Import"
+msgstr "_Импорттау"
+
+#: src/orage-import.c:270
+msgid "_Cancel"
+msgstr "_Бас тарту"
+
+#. TRANSLATORS: "%B %Y" is used to display the month and year in the
+#. * calendar month view page, in "month year" format (for example,
+#. * "January 2025"). To use the "year month" format (e.g., "2025 January"),
+#. * use "%Y %B" instead.
+#: src/orage-month-view.c:272
+msgid "%B %Y"
+msgstr "%B %Y"
+
+#. Setup title row.
+#: src/orage-month-view.c:541 src/orage-window-next.c:1121
+msgid "Week"
+msgstr "Апта"
+
+#: src/orage-sync-edit-dialog.c:132
+msgid "Description:"
+msgstr "Сипаттамасы:"
+
+#: src/orage-sync-edit-dialog.c:134
+msgid "Command:"
+msgstr "Команда:"
+
+#: src/orage-sync-edit-dialog.c:136
+msgid "Period:"
+msgstr "Кезең:"
+
+#: src/orage-sync-edit-dialog.c:138
+msgid "minutes"
+msgstr "минут"
+
+#: src/orage-sync-edit-dialog.c:141
+msgid "The name or description of this synchronization task."
+msgstr "Бұл синхрондау тапсырмасының аты немесе сипаттамасы."
+
+#: src/orage-sync-edit-dialog.c:144
+msgid "Command for synchronization."
+msgstr "Синхрондауға арналған команда."
+
+#: src/orage-sync-edit-dialog.c:147
+msgid "Synchronization period in minutes."
+msgstr "Минутпен берілген синхрондау периоды."
+
+#: src/orage-sync-edit-dialog.c:166 src/parameters.c:1435 src/reminder.c:696
+msgid "_Close"
+msgstr "_Жабу"
+
+#. Translate to calendar:week_start:0 if you want Sunday to be the first
+#. * day of the week to calendar:week_start:1 if you want Monday to be the
+#. * first day of the week, and so on.
+#: src/orage-time-utils.c:264
+msgid "calendar:week_start:0"
+msgstr "calendar:week_start:1"
+
+#: src/orage-week-window.c:490
+msgid "Back one week"
+msgstr "Бір аптаға артқа"
+
+#: src/orage-week-window.c:492
+msgid "Back one day"
+msgstr "Бір күнге артқа"
+
+#: src/orage-week-window.c:496
+msgid "Forward one day"
+msgstr "Бір күнге алға"
+
+#: src/orage-week-window.c:498
+msgid "Forward one week"
+msgstr "Бір аптаға алға"
+
+#: src/orage-week-window.c:695
+msgid "Unknown"
+msgstr "Белгісіз"
+
+#: src/orage-week-window.c:975
+msgid "Number of days to show"
+msgstr "Көрсетілетін күндер саны"
+
+#: src/orage-week-window.c:1280
+msgid "Orage - day view"
+msgstr "Orage - күндік көрініс"
+
+#: src/orage-window-classic.c:294 src/orage-window-next.c:134
+msgid "_Exchange data"
+msgstr "_Мәліметтермен алмасу"
+
+#. Edit menu
+#: src/orage-window-classic.c:304 src/orage-window-next.c:138
+msgid "_Edit"
+msgstr "Түз_ету"
+
+#: src/orage-window-classic.c:313 src/orage-window-next.c:142
+msgid "View selected _date"
+msgstr "Таңдалған _күнді қарау"
+
+#: src/orage-window-classic.c:316 src/orage-window-next.c:143
+msgid "View selected _week"
+msgstr "Таңдалған _аптаны қарау"
+
+#: src/orage-window-classic.c:321 src/orage-window-next.c:144
+msgid "Select _Today"
+msgstr "_Бүгінді таңдау"
+
+#. Help menu
+#. the rest
+#: src/orage-window-classic.c:324 src/orage-window-next.c:146
+#: src/orage-window-next.c:147 src/parameters.c:1432
+msgid "_Help"
+msgstr "Кө_мек"
+
+#: src/orage-window-classic.c:386 src/orage-window-next.c:792
+#: src/reminder.c:1028
+msgid "No title defined"
+msgstr "Тақырыбы анықталмаған"
+
+#: src/orage-window-classic.c:476 src/orage-window-next.c:881
+msgid "Never"
+msgstr "Ешқашан"
+
+#: src/orage-window-classic.c:587
+msgid "<b>To do:</b>"
+msgstr "<b>Жоспарлар:</b>"
+
+#: src/orage-window-classic.c:624
+#, c-format
+msgid "<b>Events for %s:</b>"
+msgstr "<b>%s үшін оқиғалар:</b>"
+
+#: src/orage-window-classic.c:635
+#, c-format
+msgid "<b>Events for %s - %s:</b>"
+msgstr "<b>%s - %s үшін оқиғалар:</b>"
+
+#: src/orage-window-next.c:130
+msgid "Create a new appointment"
+msgstr "Жаңа кездесуді жасау"
+
+#: src/orage-window-next.c:132
+msgid "Reload external files"
+msgstr "Сыртқы файлдарды қайта жүктеу"
+
+#: src/orage-window-next.c:134
+msgid "Import/export data"
+msgstr "Мәліметтерді импорттау/экспорттау"
+
+#: src/orage-window-next.c:135
+msgid "Close window"
+msgstr "Терезені жабу"
+
+#: src/orage-window-next.c:136
+msgid "_Quit"
+msgstr "_Шығу"
+
+#: src/orage-window-next.c:136
+msgid "Quit program"
+msgstr "Бағдарламадан шығу"
+
+#: src/orage-window-next.c:139
+msgid "_Preferences"
+msgstr "_Баптаулар"
+
+#: src/orage-window-next.c:139 plugin/org.xfce.orage-settings.desktop.in:4
+msgid "Orage preferences"
+msgstr "Orage баптаулары"
+
+#: src/orage-window-next.c:142
+msgid "View selected date"
+msgstr "Таңдалған күнді қарау"
+
+#: src/orage-window-next.c:144
+msgid "Go to today"
+msgstr "Бүгінге өту"
+
+#: src/orage-window-next.c:147
+msgid "Display Orage user manual"
+msgstr "Orage пайдаланушы нұсқаулығын көрсету"
+
+#: src/orage-window-next.c:148
+msgid "_About"
+msgstr "Осы т_уралы"
+
+#: src/orage-window-next.c:148
+msgid "Display information about Orage"
+msgstr "Orage туралы ақпаратты көрсету"
+
+#: src/orage-window-next.c:375
+msgid "New event"
+msgstr "Жаңа оқиға"
+
+#: src/orage-window-next.c:450
+#, c-format
+msgid "Events for %s:"
+msgstr "%s үшін оқиғалар:"
+
+#: src/orage-window-next.c:456
+#, c-format
+msgid "Events for %s - %s:"
+msgstr "%s - %s үшін оқиғалар:"
+
+#: src/orage-window-next.c:665
+msgid "To do:"
+msgstr "Жасау керек:"
+
+#: src/orage-window-next.c:1085
+msgid "Previous"
+msgstr "Алдыңғы"
+
+#: src/orage-window-next.c:1105
+msgid "Next"
+msgstr "Келесі"
+
+#: src/orage-window-next.c:1119
+msgid "Day"
+msgstr "Күн"
+
+#: src/orage-window-next.c:1124
+msgid "Month"
+msgstr "Ай"
+
+#: src/orage-window-next.c:1127
+msgid "Year"
+msgstr "Жыл"
+
+#: src/parameters.c:643
+msgid "Remove selected synchronization task."
+msgstr "Таңдалған синхрондау тапсырмасын өшіру."
+
+#: src/parameters.c:646
+msgid "Yes, remove"
+msgstr "Иә, өшіру"
+
+#: src/parameters.c:684
+msgid "Main settings"
+msgstr "Негізгі баптаулар"
+
+#: src/parameters.c:690
+msgid "Timezone"
+msgstr "Уақыт белдеуі"
+
+#: src/parameters.c:712
+msgid "You should always define your local timezone."
+msgstr "Жергілікті уақыт белдеуін әрқашан анықтауыңыз керек."
+
+#: src/parameters.c:720
+msgid "Archive threshold (months)"
+msgstr "Архивтеу шегі (айлар)"
+
+#: src/parameters.c:733
+msgid "(0 = no archiving)"
+msgstr "(0 = архивтеу жоқ)"
+
+#: src/parameters.c:737
+msgid "Archiving is used to save time and space when handling events."
+msgstr ""
+"Архивтеу оқиғаларды өңдеу кезінде уақыт пен орынды үнемдеу үшін қолданылады."
+
+#: src/parameters.c:745
+msgid "Sound command"
+msgstr "Дыбыс командасы"
+
+#: src/parameters.c:773
+msgid "This command is given to shell to make sound in alarms."
+msgstr "Бұл команда дабылдарда дыбыс шығару үшін қоршамға беріледі."
+
+#: src/parameters.c:805
+msgid "Calendar window"
+msgstr "Күнтізбе терезесі"
+
+#: src/parameters.c:812
+msgid "Calendar visual details"
+msgstr "Күнтізбенің визуалды мәліметтері"
+
+#: src/parameters.c:819
+msgid "Use new user interface"
+msgstr "Жаңа пайдаланушы интерфейсін қолдану"
+
+#: src/parameters.c:821
+msgid "Enable the new interface layout (requires restart)."
+msgstr "Интерфейстің жаңа жаймасын іске қосу (қайта іске қосуды талап етеді)."
+
+#: src/parameters.c:826
+msgid "Show borders"
+msgstr "Қоршамасын көрсету"
+
+#: src/parameters.c:835
+msgid "Show menu"
+msgstr "Мәзірді көрсету"
+
+#: src/parameters.c:840
+msgid "Show day names"
+msgstr "Күн аттарын көрсету"
+
+#: src/parameters.c:849
+msgid "Show week numbers"
+msgstr "Апта нөмірлерін көрсету"
+
+#: src/parameters.c:854
+msgid "Show month and year"
+msgstr "Ай мен жылды көрсету"
+
+#: src/parameters.c:878
+msgid "Calendar info boxes"
+msgstr "Күнтізбе ақпараттық блоктары"
+
+#: src/parameters.c:885
+msgid "Show todo list"
+msgstr "Жасалатын істер тізімін көрсету"
+
+#: src/parameters.c:892
+msgid ""
+"Number of days to show in the event window. Set to 0 to disable the display,"
+" 1 to show only the selected day, or a higher value to include additional "
+"days."
+msgstr ""
+
+#: src/parameters.c:896
+msgid "Number of days to show in event window"
+msgstr "Оқиғалар терезесінде көрсетілетін күндер саны"
+
+#: src/parameters.c:918
+msgid "Calendar visibility"
+msgstr "Күнтізбенің көрінуі"
+
+#: src/parameters.c:924
+msgid "Show on all desktops"
+msgstr "Барлық жұмыс үстелдерінде көрсету"
+
+#: src/parameters.c:929
+msgid "Keep on top"
+msgstr "Үстінде ұстау"
+
+#: src/parameters.c:937
+msgid "Show in taskbar"
+msgstr "Тапсырмалар панелінде көрсету"
+
+#: src/parameters.c:942
+msgid "Show in pager"
+msgstr "Пейджерде көрсету"
+
+#: src/parameters.c:950
+msgid "Show in systray"
+msgstr "Жүйелік трейде көрсету"
+
+#: src/parameters.c:978
+msgid "Calendar start"
+msgstr "Күнтізбенің іске қосылуы"
+
+#: src/parameters.c:984
+msgid "Show"
+msgstr "Көрсету"
+
+#: src/parameters.c:1000
+msgid "Hide"
+msgstr "Жасыру"
+
+#: src/parameters.c:1017
+msgid "Minimized"
+msgstr "Қайырылған"
+
+#: src/parameters.c:1043
+msgid "On calendar window open"
+msgstr "Күнтізбе терезесі ашылғанда"
+
+#: src/parameters.c:1049
+msgid "Select today's date"
+msgstr "Бүгінгі күнді таңдау"
+
+#: src/parameters.c:1066
+msgid "Select previously selected date"
+msgstr "Алдыңғы таңдалған күнді таңдау"
+
+#: src/parameters.c:1090
+msgid "Calendar day double click shows"
+msgstr "Күнтізбе күніне екі рет шерту көрсетеді"
+
+#: src/parameters.c:1096
+msgid "Days view"
+msgstr "Күндер көрінісі"
+
+#: src/parameters.c:1112
+msgid "Event list"
+msgstr "Оқиғалар тізімі"
+
+#: src/parameters.c:1145
+msgid "Extra settings"
+msgstr "Қосымша баптаулар"
+
+#: src/parameters.c:1152
+msgid "Event list window"
+msgstr "Оқиғалар тізімі терезесі"
+
+#: src/parameters.c:1159
+msgid "Number of extra days to show in event list"
+msgstr "Оқиғалар тізімінде көрсетілетін қосымша күндер саны"
+
+#: src/parameters.c:1169
+msgid ""
+"This is just the default value, you can change it in the actual eventlist "
+"window."
+msgstr "Бұл тек әдепкі мән, оны оқиғалар тізімі терезесінде өзгертуге болады."
+
+#: src/parameters.c:1177
+msgid "Show only first repeating event"
+msgstr "Тек бірінші қайталанатын оқиғаны көрсету"
+
+#: src/parameters.c:1194
+msgid "Day view window default first day"
+msgstr "Күндік көрініс терезесінің әдепкі бірінші күні"
+
+#: src/parameters.c:1201
+msgid "First day of week"
+msgstr "Аптаның бірінші күні"
+
+#: src/parameters.c:1218
+msgid "Selected day"
+msgstr "Таңдалған күн"
+
+#: src/parameters.c:1241 src/parameters.c:1248
+msgid "Use wakeup timer"
+msgstr "Ояну таймерін қолдану"
+
+#: src/parameters.c:1256
+msgid ""
+"Use this timer if Orage has problems waking up properly after suspend or "
+"hibernate. (For example tray icon not refreshed or alarms not firing.)"
+msgstr ""
+"Егер Orage ұйықтату немесе гибернация режимінен кейін дұрыс оянбаса, осы "
+"таймерді қолданыңыз. (Мысалы, трей таңбашасы жаңартылмаса немесе дабылдар "
+"іске қосылмаса.)"
+
+#: src/parameters.c:1266
+msgid "Foreign file default visual alarm"
+msgstr "Сыртқы файлдың әдепкі визуалды дабылы"
+
+#: src/parameters.c:1273
+msgid "Orage window"
+msgstr "Orage терезесі"
+
+#: src/parameters.c:1290
+msgid "Notify notification"
+msgstr "Хабарлау хабарламасы"
+
+#: src/parameters.c:1313
+msgid "Always quit when asked to close"
+msgstr "Жабу сұралғанда әрқашан шығу"
+
+#: src/parameters.c:1320
+msgid "Always quit"
+msgstr "Әрқашан шығу"
+
+#: src/parameters.c:1327
+msgid ""
+"By default Orage stays open in the background when asked to close. This "
+"option changes Orage to quit and never stay in background when it is asked "
+"to close."
+msgstr ""
+"Әдепкі бойынша жабу сұралғанда Orage фонда ашық қалады. Бұл опция жабу "
+"сұралғанда Orage-ді шығатын және фонда ешқашан қалмайтын етіп өзгертеді."
+
+#: src/parameters.c:1380
+msgid "Synchronization settings"
+msgstr "Синхрондау баптаулары"
+
+#: src/parameters.c:1386
+msgid "Synchronization sources"
+msgstr "Синхрондау көздері"
+
+#: src/parameters.c:1412 org.xfce.orage.desktop.in:26
+msgid "Orage Preferences"
+msgstr "Orage баптаулары"
+
+#: src/reminder.c:475
+msgid "Reminder"
+msgstr "Еске салғыш"
+
+#: src/reminder.c:498
+msgid "Open"
+msgstr "Ашу"
+
+#: src/reminder.c:503
+msgid "Silence"
+msgstr "Үнсіздік"
+
+#: src/reminder.c:621
+msgid "Reminder - Orage"
+msgstr "Еске салғыш - Orage"
+
+#: src/reminder.c:704
+msgid "_Stop"
+msgstr "_Тоқтату"
+
+#: src/reminder.c:712
+msgid "Postpone"
+msgstr "Кейінге қалдыру"
+
+#: src/reminder.c:714
+msgid "Remind me again after the specified time."
+msgstr "Көрсетілген уақыттан кейін маған қайта еске салу."
+
+#: src/reminder.c:998
+msgid "Next active alarms:"
+msgstr "Келесі белсенді дабылдар:"
+
+#: src/reminder.c:1040
+#, c-format
+msgid "<span weight=\"bold\">%1$02d d %2$02d h %3$02d min to:</span> %4$s"
+msgstr "<span weight=\"bold\">%1$02d к %2$02d сағ %3$02d мин қалды:</span> %4$s"
+
+#: src/reminder.c:1057
+msgid "No active alarms found"
+msgstr "Белсенді дабылдар табылмады"
+
+#: src/timezone_names.c:31
+msgid "Africa"
+msgstr "Африка"
+
+#: src/timezone_names.c:32
+msgid "Africa/Abidjan"
+msgstr "Африка/Абиджан"
+
+#: src/timezone_names.c:33
+msgid "Africa/Accra"
+msgstr "Африка/Аккра"
+
+#: src/timezone_names.c:34
+msgid "Africa/Addis_Ababa"
+msgstr "Африка/Аддис-Абеба"
+
+#: src/timezone_names.c:35
+msgid "Africa/Algiers"
+msgstr "Африка/Алжир"
+
+#: src/timezone_names.c:36
+msgid "Africa/Asmara"
+msgstr "Африка/Асмара"
+
+#: src/timezone_names.c:37
+msgid "Africa/Asmera"
+msgstr "Африка/Асмара"
+
+#: src/timezone_names.c:38
+msgid "Africa/Bamako"
+msgstr "Африка/Бамако"
+
+#: src/timezone_names.c:39
+msgid "Africa/Bangui"
+msgstr "Африка/Банги"
+
+#: src/timezone_names.c:40
+msgid "Africa/Banjul"
+msgstr "Африка/Банжул"
+
+#: src/timezone_names.c:41
+msgid "Africa/Bissau"
+msgstr "Африка/Бисау"
+
+#: src/timezone_names.c:42
+msgid "Africa/Blantyre"
+msgstr "Африка/Блантир"
+
+#: src/timezone_names.c:43
+msgid "Africa/Brazzaville"
+msgstr "Африка/Браззавиль"
+
+#: src/timezone_names.c:44
+msgid "Africa/Bujumbura"
+msgstr "Африка/Бужумбура"
+
+#: src/timezone_names.c:45
+msgid "Africa/Cairo"
+msgstr "Африка/Каир"
+
+#: src/timezone_names.c:46
+msgid "Africa/Casablanca"
+msgstr "Африка/Касабланка"
+
+#: src/timezone_names.c:47
+msgid "Africa/Ceuta"
+msgstr "Африка/Сеута"
+
+#: src/timezone_names.c:48
+msgid "Africa/Conakry"
+msgstr "Африка/Конакри"
+
+#: src/timezone_names.c:49
+msgid "Africa/Dakar"
+msgstr "Африка/Дакар"
+
+#: src/timezone_names.c:50
+msgid "Africa/Dar_es_Salaam"
+msgstr "Африка/Дар-эс-Салам"
+
+#: src/timezone_names.c:51
+msgid "Africa/Djibouti"
+msgstr "Африка/Джибути"
+
+#: src/timezone_names.c:52
+msgid "Africa/Douala"
+msgstr "Африка/Дуала"
+
+#: src/timezone_names.c:53
+msgid "Africa/El_Aaiun"
+msgstr "Африка/Эль-Ааиун"
+
+#: src/timezone_names.c:54
+msgid "Africa/Freetown"
+msgstr "Африка/Фритаун"
+
+#: src/timezone_names.c:55
+msgid "Africa/Gaborone"
+msgstr "Африка/Габороне"
+
+#: src/timezone_names.c:56
+msgid "Africa/Harare"
+msgstr "Африка/Хараре"
+
+#: src/timezone_names.c:57
+msgid "Africa/Juba"
+msgstr "Африка/Джуба"
+
+#: src/timezone_names.c:58
+msgid "Africa/Johannesburg"
+msgstr "Африка/Йоханнесбург"
+
+#: src/timezone_names.c:59
+msgid "Africa/Kampala"
+msgstr "Африка/Кампала"
+
+#: src/timezone_names.c:60
+msgid "Africa/Khartoum"
+msgstr "Африка/Хартум"
+
+#: src/timezone_names.c:61
+msgid "Africa/Kigali"
+msgstr "Африка/Кигали"
+
+#: src/timezone_names.c:62
+msgid "Africa/Kinshasa"
+msgstr "Африка/Киншаса"
+
+#: src/timezone_names.c:63
+msgid "Africa/Lagos"
+msgstr "Африка/Лагос"
+
+#: src/timezone_names.c:64
+msgid "Africa/Libreville"
+msgstr "Африка/Либревиль"
+
+#: src/timezone_names.c:65
+msgid "Africa/Lome"
+msgstr "Африка/Ломе"
+
+#: src/timezone_names.c:66
+msgid "Africa/Luanda"
+msgstr "Африка/Луанда"
+
+#: src/timezone_names.c:67
+msgid "Africa/Lubumbashi"
+msgstr "Африка/Лубумбаши"
+
+#: src/timezone_names.c:68
+msgid "Africa/Lusaka"
+msgstr "Африка/Лусака"
+
+#: src/timezone_names.c:69
+msgid "Africa/Malabo"
+msgstr "Африка/Малабо"
+
+#: src/timezone_names.c:70
+msgid "Africa/Maputo"
+msgstr "Африка/Мапуто"
+
+#: src/timezone_names.c:71
+msgid "Africa/Maseru"
+msgstr "Африка/Масеру"
+
+#: src/timezone_names.c:72
+msgid "Africa/Mbabane"
+msgstr "Африка/Мбабане"
+
+#: src/timezone_names.c:73
+msgid "Africa/Mogadishu"
+msgstr "Африка/Могадишу"
+
+#: src/timezone_names.c:74
+msgid "Africa/Monrovia"
+msgstr "Африка/Монровия"
+
+#: src/timezone_names.c:75
+msgid "Africa/Nairobi"
+msgstr "Африка/Найроби"
+
+#: src/timezone_names.c:76
+msgid "Africa/Ndjamena"
+msgstr "Африка/Нджамена"
+
+#: src/timezone_names.c:77
+msgid "Africa/Niamey"
+msgstr "Африка/Ниамей"
+
+#: src/timezone_names.c:78
+msgid "Africa/Nouakchott"
+msgstr "Африка/Нуакшотт"
+
+#: src/timezone_names.c:79
+msgid "Africa/Ouagadougou"
+msgstr "Африка/Уагадугу"
+
+#: src/timezone_names.c:80
+msgid "Africa/Porto-Novo"
+msgstr "Африка/Порто-Ново"
+
+#: src/timezone_names.c:81
+msgid "Africa/Sao_Tome"
+msgstr "Африка/Сао-Томе"
+
+#: src/timezone_names.c:82
+msgid "Africa/Timbuktu"
+msgstr "Африка/Тимбукту"
+
+#: src/timezone_names.c:83
+msgid "Africa/Tripoli"
+msgstr "Африка/Триполи"
+
+#: src/timezone_names.c:84
+msgid "Africa/Tunis"
+msgstr "Африка/Тунис"
+
+#: src/timezone_names.c:85
+msgid "Africa/Windhoek"
+msgstr "Африка/Виндхук"
+
+#: src/timezone_names.c:86
+msgid "America"
+msgstr "Америка"
+
+#: src/timezone_names.c:87
+msgid "America/Adak"
+msgstr "Америка/Адак"
+
+#: src/timezone_names.c:88
+msgid "America/Anchorage"
+msgstr "Америка/Анкоридж"
+
+#: src/timezone_names.c:89
+msgid "America/Anguilla"
+msgstr "Америка/Ангилья"
+
+#: src/timezone_names.c:90
+msgid "America/Antigua"
+msgstr "Америка/Антигуа"
+
+#: src/timezone_names.c:91
+msgid "America/Araguaina"
+msgstr "Америка/Арагуайна"
+
+#: src/timezone_names.c:92
+msgid "America/Argentina/Buenos_Aires"
+msgstr "Америка/Аргентина/Буэнос-Айрес"
+
+#: src/timezone_names.c:93
+msgid "America/Argentina/Catamarca"
+msgstr "Америка/Аргентина/Катамарка"
+
+#: src/timezone_names.c:94
+msgid "America/Argentina/ComodRivadavia"
+msgstr "Америка/Аргентина/Комодоро-Ривадавия"
+
+#: src/timezone_names.c:95
+msgid "America/Argentina/Cordoba"
+msgstr "Америка/Аргентина/Кордоба"
+
+#: src/timezone_names.c:96
+msgid "America/Argentina/Jujuy"
+msgstr "Америка/Аргентина/Жужуй"
+
+#: src/timezone_names.c:97
+msgid "America/Argentina/La_Rioja"
+msgstr "Америка/Аргентина/Ла-Риоха"
+
+#: src/timezone_names.c:98
+msgid "America/Argentina/Mendoza"
+msgstr "Америка/Аргентина/Мендоза"
+
+#: src/timezone_names.c:99
+msgid "America/Argentina/Rio_Gallegos"
+msgstr "Америка/Аргентина/Рио-Гальегос"
+
+#: src/timezone_names.c:100
+msgid "America/Argentina/Salta"
+msgstr "Америка/Аргентина/Сальта"
+
+#: src/timezone_names.c:101
+msgid "America/Argentina/San_Juan"
+msgstr "Америка/Аргентина/Сан-Хуан"
+
+#: src/timezone_names.c:102
+msgid "America/Argentina/San_Luis"
+msgstr "Америка/Аргентина/Сан-Луис"
+
+#: src/timezone_names.c:103
+msgid "America/Argentina/Tucuman"
+msgstr "Америка/Аргентина/Тукуман"
+
+#: src/timezone_names.c:104
+msgid "America/Argentina/Ushuaia"
+msgstr "Америка/Аргентина/Ушуая"
+
+#: src/timezone_names.c:105
+msgid "America/Aruba"
+msgstr "Америка/Аруба"
+
+#: src/timezone_names.c:106
+msgid "America/Asuncion"
+msgstr "Америка/Асунсьон"
+
+#: src/timezone_names.c:107
+msgid "America/Atikokan"
+msgstr "Америка/Атикокан"
+
+#: src/timezone_names.c:108
+msgid "America/Atka"
+msgstr "Америка/Атка"
+
+#: src/timezone_names.c:109
+msgid "America/Bahia"
+msgstr "Америка/Баия"
+
+#: src/timezone_names.c:110
+msgid "America/Bahia_Banderas"
+msgstr "Америка/Баия_Бандерас"
+
+#: src/timezone_names.c:111
+msgid "America/Barbados"
+msgstr "Америка/Барбадос"
+
+#: src/timezone_names.c:112
+msgid "America/Belem"
+msgstr "Америка/Белем"
+
+#: src/timezone_names.c:113
+msgid "America/Belize"
+msgstr "Америка/Белиз"
+
+#: src/timezone_names.c:114
+msgid "America/Blanc-Sablon"
+msgstr "Америка/Бланк-Саблон"
+
+#: src/timezone_names.c:115
+msgid "America/Boa_Vista"
+msgstr "Америка/Боа-Виста"
+
+#: src/timezone_names.c:116
+msgid "America/Bogota"
+msgstr "Америка/Богота"
+
+#: src/timezone_names.c:117
+msgid "America/Boise"
+msgstr "Америка/Бойсе"
+
+#: src/timezone_names.c:118
+msgid "America/Buenos_Aires"
+msgstr "Америка/Буэнос-Айрес"
+
+#: src/timezone_names.c:119
+msgid "America/Cambridge_Bay"
+msgstr "Америка/Кембридж-Бей"
+
+#: src/timezone_names.c:120
+msgid "America/Campo_Grande"
+msgstr "Америка/Кампу_Гранди"
+
+#: src/timezone_names.c:121
+msgid "America/Cancun"
+msgstr "Америка/Канкун"
+
+#: src/timezone_names.c:122
+msgid "America/Caracas"
+msgstr "Америка/Каракас"
+
+#: src/timezone_names.c:123
+msgid "America/Catamarca"
+msgstr "Америка/Катамарка"
+
+#: src/timezone_names.c:124
+msgid "America/Cayenne"
+msgstr "Америка/Кайенне"
+
+#: src/timezone_names.c:125
+msgid "America/Cayman"
+msgstr "Америка/Кайман"
+
+#: src/timezone_names.c:126
+msgid "America/Chicago"
+msgstr "Америка/Чикаго"
+
+#: src/timezone_names.c:127
+msgid "America/Chihuahua"
+msgstr "Америка/Чихуахуа"
+
+#: src/timezone_names.c:128
+msgid "America/Coral_Harbour"
+msgstr "Америка/Корал_Харбор"
+
+#: src/timezone_names.c:129
+msgid "America/Cordoba"
+msgstr "Америка/Кордоба"
+
+#: src/timezone_names.c:130
+msgid "America/Costa_Rica"
+msgstr "Америка/Коста-Рика"
+
+#: src/timezone_names.c:131
+msgid "America/Creston"
+msgstr "Америка/Крестон"
+
+#: src/timezone_names.c:132
+msgid "America/Cuiaba"
+msgstr "Америка/Куяба"
+
+#: src/timezone_names.c:133
+msgid "America/Curacao"
+msgstr "Америка/Кюрасао"
+
+#: src/timezone_names.c:134
+msgid "America/Danmarkshavn"
+msgstr "Америка/Денмарксхавн"
+
+#: src/timezone_names.c:135
+msgid "America/Dawson"
+msgstr "Америка/Доусон"
+
+#: src/timezone_names.c:136
+msgid "America/Dawson_Creek"
+msgstr "Америка/Доусон-Крик"
+
+#: src/timezone_names.c:137
+msgid "America/Denver"
+msgstr "Америка/Денвер"
+
+#: src/timezone_names.c:138
+msgid "America/Detroit"
+msgstr "Америка/Детройт"
+
+#: src/timezone_names.c:139
+msgid "America/Dominica"
+msgstr "Америка/Доминика"
+
+#: src/timezone_names.c:140
+msgid "America/Edmonton"
+msgstr "Америка/Эдмонтон"
+
+#: src/timezone_names.c:141
+msgid "America/Ensenada"
+msgstr "Америка/Энсенада"
+
+#: src/timezone_names.c:142
+msgid "America/Eirunepe"
+msgstr "Америка/Эйрунепе"
+
+#: src/timezone_names.c:143
+msgid "America/El_Salvador"
+msgstr "Америка/Эл Сальвадор"
+
+#: src/timezone_names.c:144
+msgid "America/Fortaleza"
+msgstr "Америка/Форталеза"
+
+#: src/timezone_names.c:145
+msgid "America/Fort_Wayne"
+msgstr "Америка/Форт_Уэйн"
+
+#: src/timezone_names.c:146
+msgid "America/Glace_Bay"
+msgstr "Америка/Глейс-Бей"
+
+#: src/timezone_names.c:147
+msgid "America/Godthab"
+msgstr "Америка/Готтаб"
+
+#: src/timezone_names.c:148
+msgid "America/Goose_Bay"
+msgstr "Америка/Гус-Бей"
+
+#: src/timezone_names.c:149
+msgid "America/Grand_Turk"
+msgstr "Америка/Гранд-Турк"
+
+#: src/timezone_names.c:150
+msgid "America/Grenada"
+msgstr "Америка/Гренада"
+
+#: src/timezone_names.c:151
+msgid "America/Guadeloupe"
+msgstr "Америка/Гваделупе"
+
+#: src/timezone_names.c:152
+msgid "America/Guatemala"
+msgstr "Америка/Гватемала"
+
+#: src/timezone_names.c:153
+msgid "America/Guayaquil"
+msgstr "Америка/Гуаякиль"
+
+#: src/timezone_names.c:154
+msgid "America/Guyana"
+msgstr "Америка/Гайана"
+
+#: src/timezone_names.c:155
+msgid "America/Halifax"
+msgstr "Америка/Галифакс"
+
+#: src/timezone_names.c:156
+msgid "America/Havana"
+msgstr "Америка/Гавана"
+
+#: src/timezone_names.c:157
+msgid "America/Hermosillo"
+msgstr "Америка/Гермосилло"
+
+#: src/timezone_names.c:158
+msgid "America/Indiana/Indianapolis"
+msgstr "Америка/Индиана/Индианаполис"
+
+#: src/timezone_names.c:159
+msgid "America/Indiana/Knox"
+msgstr "Америка/Индиана/Нокс"
+
+#: src/timezone_names.c:160
+msgid "America/Indiana/Marengo"
+msgstr "Америка/Индиана/Маренго"
+
+#: src/timezone_names.c:161
+msgid "America/Indiana/Petersburg"
+msgstr "Америка/Индиана/Питерсберг"
+
+#: src/timezone_names.c:162
+msgid "America/Indiana/Tell_City"
+msgstr "Америка/Индиана/Телл_Сити"
+
+#: src/timezone_names.c:163
+msgid "America/Indiana/Vevay"
+msgstr "Америка/Индиана/Вивей"
+
+#: src/timezone_names.c:164
+msgid "America/Indiana/Vincennes"
+msgstr "Америка/Индиана/Венсен"
+
+#: src/timezone_names.c:165
+msgid "America/Indiana/Winamac"
+msgstr "Америка/Индиана/Уинамак"
+
+#: src/timezone_names.c:166
+msgid "America/Indianapolis"
+msgstr "Америка/Индианаполис"
+
+#: src/timezone_names.c:167
+msgid "America/Inuvik"
+msgstr "Америка/Инувик"
+
+#: src/timezone_names.c:168
+msgid "America/Iqaluit"
+msgstr "Америка/Икалуит"
+
+#: src/timezone_names.c:169
+msgid "America/Jamaica"
+msgstr "Америка/Ямайка"
+
+#: src/timezone_names.c:170
+msgid "America/Jujuy"
+msgstr "Америка/Жужуй"
+
+#: src/timezone_names.c:171
+msgid "America/Juneau"
+msgstr "Америка/Джуно"
+
+#: src/timezone_names.c:172
+msgid "America/Kentucky/Louisville"
+msgstr "Америка//Кентуки/Луивилл"
+
+#: src/timezone_names.c:173
+msgid "America/Kentucky/Monticello"
+msgstr "Америка/Кентуки/Монтицелло"
+
+#: src/timezone_names.c:174
+msgid "America/Knox_IN"
+msgstr "Америка/Нокс_IN"
+
+#: src/timezone_names.c:175
+msgid "America/Kralendijk"
+msgstr "Америка/Кралендейк"
+
+#: src/timezone_names.c:176
+msgid "America/La_Paz"
+msgstr "Америка/Ла-Пас"
+
+#: src/timezone_names.c:177
+msgid "America/Lima"
+msgstr "Америка/Лима"
+
+#: src/timezone_names.c:178
+msgid "America/Los_Angeles"
+msgstr "Америка/Лос-Анджелес"
+
+#: src/timezone_names.c:179
+msgid "America/Louisville"
+msgstr "Америка/Луисвилл"
+
+#: src/timezone_names.c:180
+msgid "America/Lower_Princes"
+msgstr "Америка/Лоуэр_Принсес"
+
+#: src/timezone_names.c:181
+msgid "America/Maceio"
+msgstr "Америка/Масейо"
+
+#: src/timezone_names.c:182
+msgid "America/Managua"
+msgstr "Америка/Манагуа"
+
+#: src/timezone_names.c:183
+msgid "America/Manaus"
+msgstr "Америка/Манаус"
+
+#: src/timezone_names.c:184
+msgid "America/Marigot"
+msgstr "Америка/Мариго"
+
+#: src/timezone_names.c:185
+msgid "America/Martinique"
+msgstr "Америка/Мартиника"
+
+#: src/timezone_names.c:186
+msgid "America/Matamoros"
+msgstr "Америка/Матаморос"
+
+#: src/timezone_names.c:187
+msgid "America/Mazatlan"
+msgstr "Америка/Мазатлан"
+
+#: src/timezone_names.c:188
+msgid "America/Mendoza"
+msgstr "Америка/Мендоза"
+
+#: src/timezone_names.c:189
+msgid "America/Menominee"
+msgstr "Америка/Меномини"
+
+#: src/timezone_names.c:190
+msgid "America/Merida"
+msgstr "Америка/Мерида"
+
+#: src/timezone_names.c:191
+msgid "America/Metlakatla"
+msgstr "Америка/Метлакатла"
+
+#: src/timezone_names.c:192
+msgid "America/Mexico_City"
+msgstr "Америка/Мехико-сити"
+
+#: src/timezone_names.c:193
+msgid "America/Miquelon"
+msgstr "Америка/Микелон"
+
+#: src/timezone_names.c:194
+msgid "America/Moncton"
+msgstr "Америка/Монктон"
+
+#: src/timezone_names.c:195
+msgid "America/Monterrey"
+msgstr "Америка/Монтеррей"
+
+#: src/timezone_names.c:196
+msgid "America/Montevideo"
+msgstr "Америка/Монтевидео"
+
+#: src/timezone_names.c:197
+msgid "America/Montreal"
+msgstr "Америка/Монреаль"
+
+#: src/timezone_names.c:198
+msgid "America/Montserrat"
+msgstr "Америка/Монтсеррат"
+
+#: src/timezone_names.c:199
+msgid "America/Nassau"
+msgstr "Америка/Нассау"
+
+#: src/timezone_names.c:200
+msgid "America/New_York"
+msgstr "Америка/Нью-Йорк"
+
+#: src/timezone_names.c:201
+msgid "America/Nipigon"
+msgstr "Америка/Нипигон"
+
+#: src/timezone_names.c:202
+msgid "America/Nome"
+msgstr "Америка/Ном"
+
+#: src/timezone_names.c:203
+msgid "America/North_Dakota/Beulah"
+msgstr "Америка/Солтүстік_Дакота/Бьюла"
+
+#: src/timezone_names.c:204
+msgid "America/North_Dakota/Center"
+msgstr "Америка/Солтүстік_Дакота/Сентер"
+
+#: src/timezone_names.c:205
+msgid "America/North_Dakota/New_Salem"
+msgstr "Америка/Солтүстік_Дакота/Нью_Сейлем"
+
+#: src/timezone_names.c:206
+msgid "America/Noronha"
+msgstr "Америка/Норонха"
+
+#: src/timezone_names.c:207
+msgid "America/Ojinaga"
+msgstr "Америка/Охинага"
+
+#: src/timezone_names.c:208
+msgid "America/Panama"
+msgstr "Америка/Панама"
+
+#: src/timezone_names.c:209
+msgid "America/Pangnirtung"
+msgstr "Америка/Пангниртанг"
+
+#: src/timezone_names.c:210
+msgid "America/Paramaribo"
+msgstr "Америка/Парамарибо"
+
+#: src/timezone_names.c:211
+msgid "America/Phoenix"
+msgstr "Америка/Феникс"
+
+#: src/timezone_names.c:212
+msgid "America/Port-au-Prince"
+msgstr "Америка/Порт-о-Пренс"
+
+#: src/timezone_names.c:213
+msgid "America/Port_of_Spain"
+msgstr "Америка/Порт-оф-Спейн"
+
+#: src/timezone_names.c:214
+msgid "America/Porto_Acre"
+msgstr "Америка/Порту_Акри"
+
+#: src/timezone_names.c:215
+msgid "America/Porto_Velho"
+msgstr "Америка/Порто-Велью"
+
+#: src/timezone_names.c:216
+msgid "America/Puerto_Rico"
+msgstr "Америка/Пуэрто-Рико"
+
+#: src/timezone_names.c:217
+msgid "America/Rainy_River"
+msgstr "Америка/Рэйни-Ривер"
+
+#: src/timezone_names.c:218
+msgid "America/Rankin_Inlet"
+msgstr "Америка/Рэнкин-Инлет"
+
+#: src/timezone_names.c:219
+msgid "America/Recife"
+msgstr "Америка/Ресифи"
+
+#: src/timezone_names.c:220
+msgid "America/Regina"
+msgstr "Америка/Регина"
+
+#: src/timezone_names.c:221
+msgid "America/Resolute"
+msgstr "Америка/Резольют"
+
+#: src/timezone_names.c:222
+msgid "America/Rio_Branco"
+msgstr "Америка/Рио-Бранко"
+
+#: src/timezone_names.c:223
+msgid "America/Rosario"
+msgstr "Америка/Розарио"
+
+#: src/timezone_names.c:224
+msgid "America/Santa_Isabel"
+msgstr "Америка/Санта_Исабель"
+
+#: src/timezone_names.c:225
+msgid "America/Santarem"
+msgstr "Америка/Сантарен"
+
+#: src/timezone_names.c:226
+msgid "America/Santiago"
+msgstr "Америка/Сантьяго"
+
+#: src/timezone_names.c:227
+msgid "America/Santo_Domingo"
+msgstr "Америка/Санто-Доминго"
+
+#: src/timezone_names.c:228
+msgid "America/Sao_Paulo"
+msgstr "Америка/Сан-Паулу"
+
+#: src/timezone_names.c:229
+msgid "America/Scoresbysund"
+msgstr "Америка/Скорсбисунд"
+
+#: src/timezone_names.c:230
+msgid "America/Shiprock"
+msgstr "Америка/Шипрок"
+
+#: src/timezone_names.c:231
+msgid "America/Sitka"
+msgstr "Америка/Ситка"
+
+#: src/timezone_names.c:232
+msgid "America/St_Barthelemy"
+msgstr "Америка/Сен_Бартелеми"
+
+#: src/timezone_names.c:233
+msgid "America/St_Johns"
+msgstr "Америка/Сент-Джонс"
+
+#: src/timezone_names.c:234
+msgid "America/St_Kitts"
+msgstr "Америка/Сент-Китс"
+
+#: src/timezone_names.c:235
+msgid "America/St_Lucia"
+msgstr "Америка/Сент-Люсия"
+
+#: src/timezone_names.c:236
+msgid "America/St_Thomas"
+msgstr "Америка/Сент-Томас"
+
+#: src/timezone_names.c:237
+msgid "America/St_Vincent"
+msgstr "Америка/Сент-Винсент"
+
+#: src/timezone_names.c:238
+msgid "America/Swift_Current"
+msgstr "Америка/Свифт-Каррент"
+
+#: src/timezone_names.c:239
+msgid "America/Tegucigalpa"
+msgstr "Америка/Тегусигальпа"
+
+#: src/timezone_names.c:240
+msgid "America/Thule"
+msgstr "Америка/Туле"
+
+#: src/timezone_names.c:241
+msgid "America/Thunder_Bay"
+msgstr "Америка/Сандер-Бей"
+
+#: src/timezone_names.c:242
+msgid "America/Tijuana"
+msgstr "Америка/Тиюана"
+
+#: src/timezone_names.c:243
+msgid "America/Toronto"
+msgstr "Америка/Торонто"
+
+#: src/timezone_names.c:244
+msgid "America/Tortola"
+msgstr "Америка/Тортола"
+
+#: src/timezone_names.c:245
+msgid "America/Vancouver"
+msgstr "Америка/Ванкувер"
+
+#: src/timezone_names.c:246
+msgid "America/Virgin"
+msgstr "Америка/Виргин"
+
+#: src/timezone_names.c:247
+msgid "America/Whitehorse"
+msgstr "Америка/Вайтхорс"
+
+#: src/timezone_names.c:248
+msgid "America/Winnipeg"
+msgstr "Америка/Виннипег"
+
+#: src/timezone_names.c:249
+msgid "America/Yakutat"
+msgstr "Америка/Якутат"
+
+#: src/timezone_names.c:250
+msgid "America/Yellowknife"
+msgstr "Америка/Йеллоунайф"
+
+#: src/timezone_names.c:251
+msgid "Antarctica"
+msgstr "Антарктида"
+
+#: src/timezone_names.c:252
+msgid "Antarctica/Casey"
+msgstr "Антарктида/Кэйси"
+
+#: src/timezone_names.c:253
+msgid "Antarctica/Davis"
+msgstr "Антарктика/Дэвис"
+
+#: src/timezone_names.c:254
+msgid "Antarctica/DumontDUrville"
+msgstr "Антарктика/Дюмон-д'Юрвил"
+
+#: src/timezone_names.c:255
+msgid "Antarctica/Macquarie"
+msgstr "Антарктика/Маккуори"
+
+#: src/timezone_names.c:256
+msgid "Antarctica/Mawson"
+msgstr "Антарктика/Моусон"
+
+#: src/timezone_names.c:257
+msgid "Antarctica/McMurdo"
+msgstr "Антарктика/Мак-Мердо"
+
+#: src/timezone_names.c:258
+msgid "Antarctica/Palmer"
+msgstr "Антарктика/Палмер"
+
+#: src/timezone_names.c:259
+msgid "Antarctica/Rothera"
+msgstr "Антарктика/Ротера"
+
+#: src/timezone_names.c:260
+msgid "Antarctica/South_Pole"
+msgstr "Антарктика/Оңтүстік полюс"
+
+#: src/timezone_names.c:261
+msgid "Antarctica/Syowa"
+msgstr "Антарктика/Сева"
+
+#: src/timezone_names.c:262
+msgid "Antarctica/Vostok"
+msgstr "Антарктика/Восток"
+
+#: src/timezone_names.c:263
+msgid "Arctic"
+msgstr "Арктика"
+
+#: src/timezone_names.c:264
+msgid "Arctic/Longyearbyen"
+msgstr "Арктика/Лонгйербиен"
+
+#: src/timezone_names.c:265
+msgid "Asia"
+msgstr "Азия"
+
+#: src/timezone_names.c:266
+msgid "Asia/Aden"
+msgstr "Азия/Аден"
+
+#: src/timezone_names.c:267
+msgid "Asia/Almaty"
+msgstr "Азия/Алматы"
+
+#: src/timezone_names.c:268
+msgid "Asia/Amman"
+msgstr "Азия/Амман"
+
+#: src/timezone_names.c:269
+msgid "Asia/Anadyr"
+msgstr "Азия/Анадырь"
+
+#: src/timezone_names.c:270
+msgid "Asia/Aqtau"
+msgstr "Азия/Ақтау"
+
+#: src/timezone_names.c:271
+msgid "Asia/Aqtobe"
+msgstr "Азия/Ақтөбе"
+
+#: src/timezone_names.c:272
+msgid "Asia/Ashgabat"
+msgstr "Азия/Ашхабад"
+
+#: src/timezone_names.c:273
+msgid "Asia/Ashkhabad"
+msgstr "Азия/Ашхабад"
+
+#: src/timezone_names.c:274
+msgid "Asia/Baghdad"
+msgstr "Азия/Багдад"
+
+#: src/timezone_names.c:275
+msgid "Asia/Bahrain"
+msgstr "Азия/Бахрейн"
+
+#: src/timezone_names.c:276
+msgid "Asia/Baku"
+msgstr "Азия/Баку"
+
+#: src/timezone_names.c:277
+msgid "Asia/Bangkok"
+msgstr "Азия/Бангкок"
+
+#: src/timezone_names.c:278
+msgid "Asia/Beirut"
+msgstr "Азия/Бейрут"
+
+#: src/timezone_names.c:279
+msgid "Asia/Bishkek"
+msgstr "Азия/Бішкек"
+
+#: src/timezone_names.c:280
+msgid "Asia/Brunei"
+msgstr "Азия/Бруней"
+
+#: src/timezone_names.c:281
+msgid "Asia/Calcutta"
+msgstr "Азия/Калькутта"
+
+#: src/timezone_names.c:282
+msgid "Asia/Choibalsan"
+msgstr "Азия/Чойбалсан"
+
+#: src/timezone_names.c:283
+msgid "Asia/Chongqing"
+msgstr "Азия/Чунцин"
+
+#: src/timezone_names.c:284
+msgid "Asia/Chungking"
+msgstr "Азия/Чунцин"
+
+#: src/timezone_names.c:285
+msgid "Asia/Colombo"
+msgstr "Азия/Коломбо"
+
+#: src/timezone_names.c:286
+msgid "Asia/Dacca"
+msgstr "Азия/Дакка"
+
+#: src/timezone_names.c:287
+msgid "Asia/Damascus"
+msgstr "Азия/Дамаск"
+
+#: src/timezone_names.c:288
+msgid "Asia/Dhaka"
+msgstr "Азия/Дакка"
+
+#: src/timezone_names.c:289
+msgid "Asia/Dili"
+msgstr "Азия/Дили"
+
+#: src/timezone_names.c:290
+msgid "Asia/Dubai"
+msgstr "Азия/Дубай"
+
+#: src/timezone_names.c:291
+msgid "Asia/Dushanbe"
+msgstr "Азия/Душанбе"
+
+#: src/timezone_names.c:292
+msgid "Asia/Gaza"
+msgstr "Азия/Газа"
+
+#: src/timezone_names.c:293
+msgid "Asia/Harbin"
+msgstr "Азия/Харбин"
+
+#: src/timezone_names.c:294
+msgid "Asia/Hebron"
+msgstr "Азия/Хеврон"
+
+#: src/timezone_names.c:295
+msgid "Asia/Hong_Kong"
+msgstr "Азия/Сянган (Гонконг)"
+
+#: src/timezone_names.c:296
+msgid "Asia/Ho_Chi_Minh"
+msgstr "Азия/Хо_Ши_Мин"
+
+#: src/timezone_names.c:297
+msgid "Asia/Hovd"
+msgstr "Азия/Қобд"
+
+#: src/timezone_names.c:298
+msgid "Asia/Irkutsk"
+msgstr "Азия/Иркутск"
+
+#: src/timezone_names.c:299
+msgid "Asia/Istanbul"
+msgstr "Азия/Стамбул"
+
+#: src/timezone_names.c:300
+msgid "Asia/Jakarta"
+msgstr "Азия/Джакарта"
+
+#: src/timezone_names.c:301
+msgid "Asia/Jayapura"
+msgstr "Азия/Джаяпура"
+
+#: src/timezone_names.c:302
+msgid "Asia/Jerusalem"
+msgstr "Азия/Иерусалим"
+
+#: src/timezone_names.c:303
+msgid "Asia/Kabul"
+msgstr "Азия/Қабул"
+
+#: src/timezone_names.c:304
+msgid "Asia/Kamchatka"
+msgstr "Азия/Камчатка"
+
+#: src/timezone_names.c:305
+msgid "Asia/Karachi"
+msgstr "Азия/Карачи"
+
+#: src/timezone_names.c:306
+msgid "Asia/Kashgar"
+msgstr "Азия/Кашгар"
+
+#: src/timezone_names.c:307
+msgid "Asia/Kathmandu"
+msgstr "Азия/Катманду"
+
+#: src/timezone_names.c:308
+msgid "Asia/Katmandu"
+msgstr "Азия/Катманду"
+
+#: src/timezone_names.c:309
+msgid "Asia/Khandyga"
+msgstr "Азия/Хандыга"
+
+#: src/timezone_names.c:310
+msgid "Asia/Kolkata"
+msgstr "Азия/Калькутта"
+
+#: src/timezone_names.c:311
+msgid "Asia/Krasnoyarsk"
+msgstr "Азия/Красноярск"
+
+#: src/timezone_names.c:312
+msgid "Asia/Kuala_Lumpur"
+msgstr "Азия/Куала-Лумпур"
+
+#: src/timezone_names.c:313
+msgid "Asia/Kuching"
+msgstr "Азия/Кучинг"
+
+#: src/timezone_names.c:314
+msgid "Asia/Kuwait"
+msgstr "Азия/Кувейт"
+
+#: src/timezone_names.c:315
+msgid "Asia/Macao"
+msgstr "Азия/Аомын (Макао)"
+
+#: src/timezone_names.c:316
+msgid "Asia/Macau"
+msgstr "Азия/Макао"
+
+#: src/timezone_names.c:317
+msgid "Asia/Magadan"
+msgstr "Азия/Магадан"
+
+#: src/timezone_names.c:318
+msgid "Asia/Makassar"
+msgstr "Азия/Макасар"
+
+#: src/timezone_names.c:319
+msgid "Asia/Manila"
+msgstr "Азия/Манила"
+
+#: src/timezone_names.c:320
+msgid "Asia/Muscat"
+msgstr "Азия/Мускат"
+
+#: src/timezone_names.c:321
+msgid "Asia/Nicosia"
+msgstr "Азия/Никозия"
+
+#: src/timezone_names.c:322
+msgid "Asia/Novokuznetsk"
+msgstr "Азия/Новокузнецк"
+
+#: src/timezone_names.c:323
+msgid "Asia/Novosibirsk"
+msgstr "Азия/Новосибирск"
+
+#: src/timezone_names.c:324
+msgid "Asia/Omsk"
+msgstr "Азия/Омбы"
+
+#: src/timezone_names.c:325
+msgid "Asia/Oral"
+msgstr "Азия/Орал"
+
+#: src/timezone_names.c:326
+msgid "Asia/Phnom_Penh"
+msgstr "Азия/Пномпень"
+
+#: src/timezone_names.c:327
+msgid "Asia/Pontianak"
+msgstr "Азия/Понтианак"
+
+#: src/timezone_names.c:328
+msgid "Asia/Pyongyang"
+msgstr "Азия/Пхеньян"
+
+#: src/timezone_names.c:329
+msgid "Asia/Qatar"
+msgstr "Азия/Катар"
+
+#: src/timezone_names.c:330
+msgid "Asia/Qyzylorda"
+msgstr "Азия/Қызылорда"
+
+#: src/timezone_names.c:331
+msgid "Asia/Rangoon"
+msgstr "Азия/Рангун"
+
+#: src/timezone_names.c:332
+msgid "Asia/Riyadh"
+msgstr "Азия/Эр-Рияд"
+
+#: src/timezone_names.c:333
+msgid "Asia/Riyadh87"
+msgstr "Азия/Эр-Рияд87"
+
+#: src/timezone_names.c:334
+msgid "Asia/Riyadh88"
+msgstr "Азия/Эр-Рияд88"
+
+#: src/timezone_names.c:335
+msgid "Asia/Riyadh89"
+msgstr "Азия/Эр-Рияд89"
+
+#: src/timezone_names.c:336
+msgid "Asia/Saigon"
+msgstr "Азия/Хошимин"
+
+#: src/timezone_names.c:337
+msgid "Asia/Sakhalin"
+msgstr "Азия/Сахалин"
+
+#: src/timezone_names.c:338
+msgid "Asia/Samarkand"
+msgstr "Азия/Самаркант"
+
+#: src/timezone_names.c:339
+msgid "Asia/Seoul"
+msgstr "Азия/Сеул"
+
+#: src/timezone_names.c:340
+msgid "Asia/Shanghai"
+msgstr "Азия/Шанхай"
+
+#: src/timezone_names.c:341
+msgid "Asia/Singapore"
+msgstr "Азия/Сингапур"
+
+#: src/timezone_names.c:342
+msgid "Asia/Taipei"
+msgstr "Азия/Тайбей"
+
+#: src/timezone_names.c:343
+msgid "Asia/Tashkent"
+msgstr "Азия/Ташкент"
+
+#: src/timezone_names.c:344
+msgid "Asia/Tbilisi"
+msgstr "Азия/Тбилиси"
+
+#: src/timezone_names.c:345
+msgid "Asia/Tehran"
+msgstr "Азия/Теһран"
+
+#: src/timezone_names.c:346
+msgid "Asia/Tel_Aviv"
+msgstr "Азия/Тель-Авив"
+
+#: src/timezone_names.c:347
+msgid "Asia/Thimbu"
+msgstr "Азия/Тхимпху"
+
+#: src/timezone_names.c:348
+msgid "Asia/Thimphu"
+msgstr "Азия/Тхимпху"
+
+#: src/timezone_names.c:349
+msgid "Asia/Tokyo"
+msgstr "Азия/Токио"
+
+#: src/timezone_names.c:350
+msgid "Asia/Ujung_Pandang"
+msgstr "Азия/Уджунг-Панданг"
+
+#: src/timezone_names.c:351
+msgid "Asia/Ulaanbaatar"
+msgstr "Азия/Улан-Батор"
+
+#: src/timezone_names.c:352
+msgid "Asia/Ulan_Bator"
+msgstr "Азия/Улан-Батор"
+
+#: src/timezone_names.c:353
+msgid "Asia/Urumqi"
+msgstr "Азия/Ұрымжы"
+
+#: src/timezone_names.c:354
+msgid "Asia/Ust-Nera"
+msgstr "Азия/Усть-Нера"
+
+#: src/timezone_names.c:355
+msgid "Asia/Vientiane"
+msgstr "Азия/Вьентьян"
+
+#: src/timezone_names.c:356
+msgid "Asia/Vladivostok"
+msgstr "Азия/Владивосток"
+
+#: src/timezone_names.c:357
+msgid "Asia/Yakutsk"
+msgstr "Азия/Якутск"
+
+#: src/timezone_names.c:358
+msgid "Asia/Yekaterinburg"
+msgstr "Азия/Екатеринбург"
+
+#: src/timezone_names.c:359
+msgid "Asia/Yerevan"
+msgstr "Азия/Ереван"
+
+#: src/timezone_names.c:360
+msgid "Atlantic"
+msgstr "Атлант мұхиты"
+
+#: src/timezone_names.c:361
+msgid "Atlantic/Azores"
+msgstr "Атлант мұхиты/Азор"
+
+#: src/timezone_names.c:362
+msgid "Atlantic/Bermuda"
+msgstr "Атлант мұхиты/Бермуда"
+
+#: src/timezone_names.c:363
+msgid "Atlantic/Canary"
+msgstr "Атлант мұхиты/Канар"
+
+#: src/timezone_names.c:364
+msgid "Atlantic/Cape_Verde"
+msgstr "Атлант мұхиты/Кабо-Верде"
+
+#: src/timezone_names.c:365
+msgid "Atlantic/Faeroe"
+msgstr "Атлант мұхиты/Фаэро"
+
+#: src/timezone_names.c:366
+msgid "Atlantic/Faroe"
+msgstr "Атлантика/Фарер"
+
+#: src/timezone_names.c:367
+msgid "Atlantic/Jan_Mayen"
+msgstr "Атлант мұхиты/Ян-Майен"
+
+#: src/timezone_names.c:368
+msgid "Atlantic/Madeira"
+msgstr "Атлант мұхиты/Мадейра"
+
+#: src/timezone_names.c:369
+msgid "Atlantic/Reykjavik"
+msgstr "Атлант мұхиты/Рейкъявик"
+
+#: src/timezone_names.c:370
+msgid "Atlantic/South_Georgia"
+msgstr "Атлант мұхиты/Оңтүстік Георгия"
+
+#: src/timezone_names.c:371
+msgid "Atlantic/St_Helena"
+msgstr "Атлант мұхиты/Әулие Елена"
+
+#: src/timezone_names.c:372
+msgid "Atlantic/Stanley"
+msgstr "Атлант мұхиты/Стэнли"
+
+#: src/timezone_names.c:373
+msgid "Australia"
+msgstr "Австралия"
+
+#: src/timezone_names.c:374
+msgid "Australia/ACT"
+msgstr "Австралия/ACT"
+
+#: src/timezone_names.c:375
+msgid "Australia/Adelaide"
+msgstr "Аустралия/Аделаида"
+
+#: src/timezone_names.c:376
+msgid "Australia/Brisbane"
+msgstr "Аустралия/Брисбен"
+
+#: src/timezone_names.c:377
+msgid "Australia/Broken_Hill"
+msgstr "Аустралия/Брокен-Хилл"
+
+#: src/timezone_names.c:378
+msgid "Australia/Currie"
+msgstr "Австралия/Карри"
+
+#: src/timezone_names.c:379
+msgid "Australia/Darwin"
+msgstr "Аустралия/Дарвин"
+
+#: src/timezone_names.c:380
+msgid "Australia/Eucla"
+msgstr "Австралия/Юкла"
+
+#: src/timezone_names.c:381
+msgid "Australia/Hobart"
+msgstr "Аустралия/Хобарт"
+
+#: src/timezone_names.c:382
+msgid "Australia/Lindeman"
+msgstr "Аустралия/Линдеман"
+
+#: src/timezone_names.c:383
+msgid "Australia/Lord_Howe"
+msgstr "Аустралия/Лорд-Хау"
+
+#: src/timezone_names.c:384
+msgid "Australia/Melbourne"
+msgstr "Аустралия/Мельбурн"
+
+#: src/timezone_names.c:385
+msgid "Australia/Perth"
+msgstr "Аустралия/Перт"
+
+#: src/timezone_names.c:386
+msgid "Australia/Sydney"
+msgstr "Аустралия/Сидней"
+
+#: src/timezone_names.c:387
+msgid "Brazil"
+msgstr "Бразилия"
+
+#: src/timezone_names.c:388
+msgid "Brazil/Acre"
+msgstr "Бразилия/Акри"
+
+#: src/timezone_names.c:389
+msgid "Brazil/DeNoronha"
+msgstr "Бразилия/Де-Норонья"
+
+#: src/timezone_names.c:390
+msgid "Brazil/East"
+msgstr "Бразилия/Шығыс"
+
+#: src/timezone_names.c:391
+msgid "Brazil/West"
+msgstr "Бразилия/Батыс"
+
+#: src/timezone_names.c:392
+msgid "Canada"
+msgstr "Канада"
+
+#: src/timezone_names.c:393
+msgid "Canada/Atlantic"
+msgstr "Канада/Атлантика"
+
+#: src/timezone_names.c:394
+msgid "Canada/Central"
+msgstr "Канада/Орталық"
+
+#: src/timezone_names.c:395
+msgid "Canada/East-Saskatchewan"
+msgstr "Канада/Шығыс-Саскачеван"
+
+#: src/timezone_names.c:396
+msgid "Canada/Eastern"
+msgstr "Канада/Шығыс"
+
+#: src/timezone_names.c:397
+msgid "Canada/Mountain"
+msgstr "Канада/Таулы"
+
+#: src/timezone_names.c:398
+msgid "Canada/Newfoundland"
+msgstr "Канада/Ньюфаундленд"
+
+#: src/timezone_names.c:399
+msgid "Canada/Pacific"
+msgstr "Канада/Тынық мұхиты"
+
+#: src/timezone_names.c:400
+msgid "Canada/Saskatchewan"
+msgstr "Канада/Саскачеван"
+
+#: src/timezone_names.c:401
+msgid "Canada/Yukon"
+msgstr "Канада/Юкон"
+
+#: src/timezone_names.c:402
+msgid "Chile"
+msgstr "Чили"
+
+#: src/timezone_names.c:403
+msgid "Chile/Continental"
+msgstr "Чили/Континенталды"
+
+#: src/timezone_names.c:404
+msgid "Chile/EasterIsland"
+msgstr "Чили/Пасха аралы"
+
+#: src/timezone_names.c:405
+msgid "Etc"
+msgstr "Etc"
+
+#: src/timezone_names.c:406
+msgid "Etc/GMT"
+msgstr "Etc/GMT"
+
+#: src/timezone_names.c:407
+msgid "Etc/GMT+0"
+msgstr "Etc/GMT+0"
+
+#: src/timezone_names.c:408
+msgid "Etc/GMT+1"
+msgstr "Etc/GMT+1"
+
+#: src/timezone_names.c:409
+msgid "Etc/GMT+10"
+msgstr "Etc/GMT+10"
+
+#: src/timezone_names.c:410
+msgid "Etc/GMT+11"
+msgstr "Etc/GMT+11"
+
+#: src/timezone_names.c:411
+msgid "Etc/GMT+12"
+msgstr "Etc/GMT+12"
+
+#: src/timezone_names.c:412
+msgid "Etc/GMT+2"
+msgstr "Etc/GMT+2"
+
+#: src/timezone_names.c:413
+msgid "Etc/GMT+3"
+msgstr "Etc/GMT+3"
+
+#: src/timezone_names.c:414
+msgid "Etc/GMT+4"
+msgstr "Etc/GMT+4"
+
+#: src/timezone_names.c:415
+msgid "Etc/GMT+5"
+msgstr "Etc/GMT+5"
+
+#: src/timezone_names.c:416
+msgid "Etc/GMT+6"
+msgstr "Etc/GMT+6"
+
+#: src/timezone_names.c:417
+msgid "Etc/GMT+7"
+msgstr "Etc/GMT+7"
+
+#: src/timezone_names.c:418
+msgid "Etc/GMT+8"
+msgstr "Etc/GMT+8"
+
+#: src/timezone_names.c:419
+msgid "Etc/GMT+9"
+msgstr "Etc/GMT+9"
+
+#: src/timezone_names.c:420
+msgid "Etc/GMT-0"
+msgstr "Etc/GMT-0"
+
+#: src/timezone_names.c:421
+msgid "Etc/GMT-1"
+msgstr "Etc/GMT-1"
+
+#: src/timezone_names.c:422
+msgid "Etc/GMT-10"
+msgstr "Etc/GMT-10"
+
+#: src/timezone_names.c:423
+msgid "Etc/GMT-11"
+msgstr "Etc/GMT-11"
+
+#: src/timezone_names.c:424
+msgid "Etc/GMT-12"
+msgstr "Etc/GMT-12"
+
+#: src/timezone_names.c:425
+msgid "Etc/GMT-13"
+msgstr "Etc/GMT-13"
+
+#: src/timezone_names.c:426
+msgid "Etc/GMT-14"
+msgstr "Etc/GMT-14"
+
+#: src/timezone_names.c:427
+msgid "Etc/GMT-2"
+msgstr "Etc/GMT-2"
+
+#: src/timezone_names.c:428
+msgid "Etc/GMT-3"
+msgstr "Etc/GMT-3"
+
+#: src/timezone_names.c:429
+msgid "Etc/GMT-4"
+msgstr "Etc/GMT-4"
+
+#: src/timezone_names.c:430
+msgid "Etc/GMT-5"
+msgstr "Etc/GMT-5"
+
+#: src/timezone_names.c:431
+msgid "Etc/GMT-6"
+msgstr "Etc/GMT-6"
+
+#: src/timezone_names.c:432
+msgid "Etc/GMT-7"
+msgstr "Etc/GMT-7"
+
+#: src/timezone_names.c:433
+msgid "Etc/GMT-8"
+msgstr "Etc/GMT-8"
+
+#: src/timezone_names.c:434
+msgid "Etc/GMT-9"
+msgstr "Etc/GMT-9"
+
+#: src/timezone_names.c:435
+msgid "Etc/GMT0"
+msgstr "Etc/GMT0"
+
+#: src/timezone_names.c:436
+msgid "Etc/Greenwich"
+msgstr "Etc/Гринвич"
+
+#: src/timezone_names.c:437
+msgid "Etc/UCT"
+msgstr "Etc/UCT"
+
+#: src/timezone_names.c:438
+msgid "Etc/UTC"
+msgstr "Etc/UTC"
+
+#: src/timezone_names.c:439
+msgid "Etc/Universal"
+msgstr "Etc/Әмбебап"
+
+#: src/timezone_names.c:440
+msgid "Etc/Zulu"
+msgstr "Etc/Зулу"
+
+#: src/timezone_names.c:441
+msgid "Europe"
+msgstr "Еуропа"
+
+#: src/timezone_names.c:442
+msgid "Europe/Amsterdam"
+msgstr "Еуропа/Амстердам"
+
+#: src/timezone_names.c:443
+msgid "Europe/Andorra"
+msgstr "Еуропа/Андорра"
+
+#: src/timezone_names.c:444
+msgid "Europe/Athens"
+msgstr "Еуропа/Афин"
+
+#: src/timezone_names.c:445
+msgid "Europe/Belfast"
+msgstr "Еуропа/Белфаст"
+
+#: src/timezone_names.c:446
+msgid "Europe/Belgrade"
+msgstr "Еуропа/Белград"
+
+#: src/timezone_names.c:447
+msgid "Europe/Berlin"
+msgstr "Еуропа/Берлин"
+
+#: src/timezone_names.c:448
+msgid "Europe/Bratislava"
+msgstr "Еуропа/Братислава"
+
+#: src/timezone_names.c:449
+msgid "Europe/Brussels"
+msgstr "Еуропа/Брюссель"
+
+#: src/timezone_names.c:450
+msgid "Europe/Bucharest"
+msgstr "Еуропа/Бухарест"
+
+#: src/timezone_names.c:451
+msgid "Europe/Budapest"
+msgstr "Еуропа/Будапешт"
+
+#: src/timezone_names.c:452
+msgid "Europe/Busingen"
+msgstr "Еуропа/Бузинген"
+
+#: src/timezone_names.c:453
+msgid "Europe/Chisinau"
+msgstr "Еуропа/Кишинеу"
+
+#: src/timezone_names.c:454
+msgid "Europe/Copenhagen"
+msgstr "Еуропа/Копенгаген"
+
+#: src/timezone_names.c:455
+msgid "Europe/Dublin"
+msgstr "Еуропа/Дублин"
+
+#: src/timezone_names.c:456
+msgid "Europe/Gibraltar"
+msgstr "Еуропа/Гибралтар"
+
+#: src/timezone_names.c:457
+msgid "Europe/Guernsey"
+msgstr "Еуропа/Гернси"
+
+#: src/timezone_names.c:458
+msgid "Europe/Helsinki"
+msgstr "Еуропа/Хельсинки"
+
+#: src/timezone_names.c:459
+msgid "Europe/Isle_of_Man"
+msgstr "Еуропа/Ман_Аралы"
+
+#: src/timezone_names.c:460
+msgid "Europe/Istanbul"
+msgstr "Еуропа/Ыстанбол"
+
+#: src/timezone_names.c:461
+msgid "Europe/Jersey"
+msgstr "Еуропа/Джерси"
+
+#: src/timezone_names.c:462
+msgid "Europe/Kaliningrad"
+msgstr "Еуропа/Калининград"
+
+#: src/timezone_names.c:463
+msgid "Europe/Kiev"
+msgstr "Еуропа/Киев"
+
+#: src/timezone_names.c:464
+msgid "Europe/Lisbon"
+msgstr "Еуропа/Лиссабон"
+
+#: src/timezone_names.c:465
+msgid "Europe/Ljubljana"
+msgstr "Еуропа/Любляна"
+
+#: src/timezone_names.c:466
+msgid "Europe/London"
+msgstr "Еуропа/Лондон"
+
+#: src/timezone_names.c:467
+msgid "Europe/Luxembourg"
+msgstr "Еуропа/Люксембург"
+
+#: src/timezone_names.c:468
+msgid "Europe/Madrid"
+msgstr "Еуропа/Мадрид"
+
+#: src/timezone_names.c:469
+msgid "Europe/Malta"
+msgstr "Еуропа/Мальта"
+
+#: src/timezone_names.c:470
+msgid "Europe/Mariehamn"
+msgstr "Еуропа/Мариехамн"
+
+#: src/timezone_names.c:471
+msgid "Europe/Minsk"
+msgstr "Еуропа/Минск"
+
+#: src/timezone_names.c:472
+msgid "Europe/Monaco"
+msgstr "Еуропа/Монако"
+
+#: src/timezone_names.c:473
+msgid "Europe/Moscow"
+msgstr "Еуропа/Мәскеу"
+
+#: src/timezone_names.c:474
+msgid "Europe/Nicosia"
+msgstr "Еуропа/Никосия"
+
+#: src/timezone_names.c:475
+msgid "Europe/Oslo"
+msgstr "Еуропа/Осло"
+
+#: src/timezone_names.c:476
+msgid "Europe/Paris"
+msgstr "Еуропа/Париж"
+
+#: src/timezone_names.c:477
+msgid "Europe/Podgorica"
+msgstr "Еуропа/Подгорица"
+
+#: src/timezone_names.c:478
+msgid "Europe/Prague"
+msgstr "Еуропа/Прага"
+
+#: src/timezone_names.c:479
+msgid "Europe/Riga"
+msgstr "Еуропа/Рига"
+
+#: src/timezone_names.c:480
+msgid "Europe/Rome"
+msgstr "Еуропа/Рим"
+
+#: src/timezone_names.c:481
+msgid "Europe/Samara"
+msgstr "Еуропа/Самара"
+
+#: src/timezone_names.c:482
+msgid "Europe/San_Marino"
+msgstr "Еуропа/Сан-Марино"
+
+#: src/timezone_names.c:483
+msgid "Europe/Sarajevo"
+msgstr "Еуропа/Сараево"
+
+#: src/timezone_names.c:484
+msgid "Europe/Simferopol"
+msgstr "Еуропа/Симферополь"
+
+#: src/timezone_names.c:485
+msgid "Europe/Skopje"
+msgstr "Еуропа/Скопье"
+
+#: src/timezone_names.c:486
+msgid "Europe/Sofia"
+msgstr "Еуропа/София"
+
+#: src/timezone_names.c:487
+msgid "Europe/Stockholm"
+msgstr "Еуропа/Стокгольм"
+
+#: src/timezone_names.c:488
+msgid "Europe/Tallinn"
+msgstr "Еуропа/Таллинн"
+
+#: src/timezone_names.c:489
+msgid "Europe/Tirane"
+msgstr "Еуропа/Тирана"
+
+#: src/timezone_names.c:490
+msgid "Europe/Tiraspol"
+msgstr "Еуропа/Тирасполь"
+
+#: src/timezone_names.c:491
+msgid "Europe/Uzhgorod"
+msgstr "Еуропа/Ужгород"
+
+#: src/timezone_names.c:492
+msgid "Europe/Vaduz"
+msgstr "Еуропа/Вадуц"
+
+#: src/timezone_names.c:493
+msgid "Europe/Vatican"
+msgstr "Еуропа/Ватикан"
+
+#: src/timezone_names.c:494
+msgid "Europe/Vienna"
+msgstr "Еуропа/Вена"
+
+#: src/timezone_names.c:495
+msgid "Europe/Vilnius"
+msgstr "Еуропа/Вильнюс"
+
+#: src/timezone_names.c:496
+msgid "Europe/Volgograd"
+msgstr "Еуропа/Волгоград"
+
+#: src/timezone_names.c:497
+msgid "Europe/Warsaw"
+msgstr "Еуропа/Варшава"
+
+#: src/timezone_names.c:498
+msgid "Europe/Zagreb"
+msgstr "Еуропа/Загреб"
+
+#: src/timezone_names.c:499
+msgid "Europe/Zaporozhye"
+msgstr "Еуропа/Запорожье"
+
+#: src/timezone_names.c:500
+msgid "Europe/Zurich"
+msgstr "Еуропа/Цюрих"
+
+#: src/timezone_names.c:501
+msgid "Indian"
+msgstr "Үнді"
+
+#: src/timezone_names.c:502
+msgid "Indian/Antananarivo"
+msgstr "Үнді мұхиты/Антананариву"
+
+#: src/timezone_names.c:503
+msgid "Indian/Chagos"
+msgstr "Үнді мұхиты/Чагос"
+
+#: src/timezone_names.c:504
+msgid "Indian/Christmas"
+msgstr "Үнді мұхиты/Рождество аралы"
+
+#: src/timezone_names.c:505
+msgid "Indian/Cocos"
+msgstr "Үнді мұхиты/Кокос а-ры"
+
+#: src/timezone_names.c:506
+msgid "Indian/Comoro"
+msgstr "Үнді мұхиты/Комор а-ры"
+
+#: src/timezone_names.c:507
+msgid "Indian/Kerguelen"
+msgstr "Үнді мұхиты/Кергелен"
+
+#: src/timezone_names.c:508
+msgid "Indian/Mahe"
+msgstr "Үнді мұхиты/Махе"
+
+#: src/timezone_names.c:509
+msgid "Indian/Maldives"
+msgstr "Үнді мұхиты/Мальдив а-ры"
+
+#: src/timezone_names.c:510
+msgid "Indian/Mauritius"
+msgstr "Үнді мұхиты/Маврикий"
+
+#: src/timezone_names.c:511
+msgid "Indian/Mayotte"
+msgstr "Үнді мұхиты/Мариотт"
+
+#: src/timezone_names.c:512
+msgid "Indian/Reunion"
+msgstr "Үнді мұхит/Реюньон"
+
+#: src/timezone_names.c:513
+msgid "Mexico"
+msgstr "Мексика"
+
+#: src/timezone_names.c:514
+msgid "Mexico/BajaNorte"
+msgstr "Мексика/Солтүстік Баха"
+
+#: src/timezone_names.c:515
+msgid "Mexico/BajaSur"
+msgstr "Мексика/Оңтүстік Баха"
+
+#: src/timezone_names.c:516
+msgid "Mexico/General"
+msgstr "Мексика/Жалпы"
+
+#: src/timezone_names.c:517
+msgid "Mideast"
+msgstr "Таяу Шығыс"
+
+#: src/timezone_names.c:518
+msgid "Mideast/Riyadh87"
+msgstr "Таяу Шығыс/Эр-Рияд87"
+
+#: src/timezone_names.c:519
+msgid "Mideast/Riyadh88"
+msgstr "Таяу Шығыс/Эр-Рияд88"
+
+#: src/timezone_names.c:520
+msgid "Mideast/Riyadh89"
+msgstr "Таяу Шығыс/Эр-Рияд89"
+
+#: src/timezone_names.c:521
+msgid "Pacific"
+msgstr "Тынық мұхиты"
+
+#: src/timezone_names.c:522
+msgid "Pacific/Apia"
+msgstr "Тынық мұхит/Апиа"
+
+#: src/timezone_names.c:523
+msgid "Pacific/Auckland"
+msgstr "Тынық мұхит/Окленд"
+
+#: src/timezone_names.c:524
+msgid "Pacific/Chatham"
+msgstr "Тынық мұхит/Чатем"
+
+#: src/timezone_names.c:525
+msgid "Pacific/Chuuk"
+msgstr "Тынық мұхиты/Чуук"
+
+#: src/timezone_names.c:526
+msgid "Pacific/Easter"
+msgstr "Тынық мұхит/Пасха аралы"
+
+#: src/timezone_names.c:527
+msgid "Pacific/Efate"
+msgstr "Тынық мұхит/Эфате"
+
+#: src/timezone_names.c:528
+msgid "Pacific/Enderbury"
+msgstr "Тынық мұхит/Эндербури"
+
+#: src/timezone_names.c:529
+msgid "Pacific/Fakaofo"
+msgstr "Тынық мұхит/Факаофо"
+
+#: src/timezone_names.c:530
+msgid "Pacific/Fiji"
+msgstr "Тынық мұхит/Фиджи"
+
+#: src/timezone_names.c:531
+msgid "Pacific/Funafuti"
+msgstr "Тынық мұхит/Фунафути"
+
+#: src/timezone_names.c:532
+msgid "Pacific/Galapagos"
+msgstr "Тынық мұхит/Галапагос а-ры"
+
+#: src/timezone_names.c:533
+msgid "Pacific/Gambier"
+msgstr "Тынық мұхит/Гамбье"
+
+#: src/timezone_names.c:534
+msgid "Pacific/Guadalcanal"
+msgstr "Тынық мұхит/Гуадалканал"
+
+#: src/timezone_names.c:535
+msgid "Pacific/Guam"
+msgstr "Тынық мұхит/Гуам"
+
+#: src/timezone_names.c:536
+msgid "Pacific/Honolulu"
+msgstr "Тынық мұхит/Гонолулу"
+
+#: src/timezone_names.c:537
+msgid "Pacific/Johnston"
+msgstr "Тынық мұхит/Джонстон"
+
+#: src/timezone_names.c:538
+msgid "Pacific/Kiritimati"
+msgstr "Тынық мұхит/Киритимати"
+
+#: src/timezone_names.c:539
+msgid "Pacific/Kosrae"
+msgstr "Тынық мұхит/Косрае"
+
+#: src/timezone_names.c:540
+msgid "Pacific/Kwajalein"
+msgstr "Тынық мұхит/Кваялейн"
+
+#: src/timezone_names.c:541
+msgid "Pacific/Majuro"
+msgstr "Тынық мұхит/Маюро"
+
+#: src/timezone_names.c:542
+msgid "Pacific/Marquesas"
+msgstr "Тынық мұхит/Маркизас"
+
+#: src/timezone_names.c:543
+msgid "Pacific/Midway"
+msgstr "Тынық мұхит/Мидуэй"
+
+#: src/timezone_names.c:544
+msgid "Pacific/Nauru"
+msgstr "Тынық мұхит/Науру"
+
+#: src/timezone_names.c:545
+msgid "Pacific/Niue"
+msgstr "Тынық мұхит/Нуе"
+
+#: src/timezone_names.c:546
+msgid "Pacific/Norfolk"
+msgstr "Тынық мұхит/Норфолк"
+
+#: src/timezone_names.c:547
+msgid "Pacific/Noumea"
+msgstr "Тынық мұхит/Нумеа"
+
+#: src/timezone_names.c:548
+msgid "Pacific/Pago_Pago"
+msgstr "Тынық мұхит/Паго-Паго"
+
+#: src/timezone_names.c:549
+msgid "Pacific/Palau"
+msgstr "Тынық мұхит/Палау"
+
+#: src/timezone_names.c:550
+msgid "Pacific/Pitcairn"
+msgstr "Тынық мұхит/Питкарн"
+
+#: src/timezone_names.c:551
+msgid "Pacific/Pohnpei"
+msgstr "Тынық мұхиты/Понпеи"
+
+#: src/timezone_names.c:552
+msgid "Pacific/Ponape"
+msgstr "Тынық мұхит/Понапе"
+
+#: src/timezone_names.c:553
+msgid "Pacific/Port_Moresby"
+msgstr "Тынық мұхит/Порт-Морсби"
+
+#: src/timezone_names.c:554
+msgid "Pacific/Rarotonga"
+msgstr "Тынық мұхит/Раротонга"
+
+#: src/timezone_names.c:555
+msgid "Pacific/Saipan"
+msgstr "Тынық мұхит/Сайпан"
+
+#: src/timezone_names.c:556
+msgid "Pacific/Samoa"
+msgstr "Тынық мұхиты/Самоа"
+
+#: src/timezone_names.c:557
+msgid "Pacific/Tahiti"
+msgstr "Тынық мұхит/Таити"
+
+#: src/timezone_names.c:558
+msgid "Pacific/Tarawa"
+msgstr "Тынық мұхит/Тарава"
+
+#: src/timezone_names.c:559
+msgid "Pacific/Tongatapu"
+msgstr "Тынық мұхит/Тонгатапу"
+
+#: src/timezone_names.c:560
+msgid "Pacific/Truk"
+msgstr "Тынық мұхит/Трук"
+
+#: src/timezone_names.c:561
+msgid "Pacific/Wake"
+msgstr "Тынық мұхит/Уаке"
+
+#: src/timezone_names.c:562
+msgid "Pacific/Wallis"
+msgstr "Тынық мұхит/Уаллис"
+
+#: src/timezone_names.c:563
+msgid "Pacific/Yap"
+msgstr "Тынық мұхит/Яп"
+
+#: src/timezone_names.c:564
+msgid "SystemV"
+msgstr "SystemV"
+
+#: src/timezone_names.c:565
+msgid "SystemV/AST4"
+msgstr "SystemV/AST4"
+
+#: src/timezone_names.c:566
+msgid "SystemV/AST4ADT"
+msgstr "SystemV/AST4ADT"
+
+#: src/timezone_names.c:567
+msgid "SystemV/CST6"
+msgstr "SystemV/CST6"
+
+#: src/timezone_names.c:568
+msgid "SystemV/CST6CDT"
+msgstr "SystemV/CST6CDT"
+
+#: src/timezone_names.c:569
+msgid "SystemV/EST5"
+msgstr "SystemV/EST5"
+
+#: src/timezone_names.c:570
+msgid "SystemV/EST5/EDT"
+msgstr "SystemV/EST5/EDT"
+
+#: src/timezone_names.c:571
+msgid "SystemV/HST10"
+msgstr "SystemV/HST10"
+
+#: src/timezone_names.c:572
+msgid "SystemV/MST7"
+msgstr "SystemV/MST7"
+
+#: src/timezone_names.c:573
+msgid "SystemV/MST7/MNT"
+msgstr "SystemV/MST7/MNT"
+
+#: src/timezone_names.c:574
+msgid "SystemV/PST8"
+msgstr "SystemV/PST8"
+
+#: src/timezone_names.c:575
+msgid "SystemV/PST8/PDT"
+msgstr "SystemV/PST8/PDT"
+
+#: src/timezone_names.c:576
+msgid "SystemV/YST9"
+msgstr "SystemV/YST9"
+
+#: src/timezone_names.c:577
+msgid "SystemV/YST9/YDT"
+msgstr "SystemV/YST9/YDT"
+
+#: src/timezone_names.c:578
+msgid "US"
+msgstr "АҚШ"
+
+#: src/timezone_names.c:579
+msgid "US/Alaska"
+msgstr "АҚШ/Аляска"
+
+#: src/timezone_names.c:580
+msgid "US/Aleutian"
+msgstr "АҚШ/Алеут"
+
+#: src/timezone_names.c:581
+msgid "US/Arizona"
+msgstr "АҚШ/Аризона"
+
+#: src/timezone_names.c:582
+msgid "US/Central"
+msgstr "АҚШ/Орталық"
+
+#: src/timezone_names.c:583
+msgid "US/Eastern"
+msgstr "АҚШ/Шығыс"
+
+#: src/timezone_names.c:584
+msgid "US/East-Indiana"
+msgstr "АҚШ/Шығыс Индиана"
+
+#: src/timezone_names.c:585
+msgid "US/Hawaii"
+msgstr "АҚШ/Гавайи"
+
+#: src/timezone_names.c:586
+msgid "US/Indiana-Starke"
+msgstr "АҚШ/Индиана-Старке"
+
+#: src/timezone_names.c:587
+msgid "US/Michigan"
+msgstr "АҚШ/Мичиган"
+
+#: src/timezone_names.c:588
+msgid "US/Mountain"
+msgstr "АҚШ/Таулы"
+
+#: src/timezone_names.c:589
+msgid "US/Pacific"
+msgstr "АҚШ/Тынық мұхит"
+
+#: src/timezone_names.c:590
+msgid "US/Pacific-New"
+msgstr "АҚШ/Тынық мұхит-Жаңа"
+
+#: src/timezone_names.c:591
+msgid "US/Samoa"
+msgstr "АҚШ/Самоа"
+
+#: src/timezone_selection.c:143
+#, c-format
+msgid "%d hour %d mins"
+msgstr "%d сағат %d мин"
+
+#: src/timezone_selection.c:146
+#, c-format
+msgid "%d hour"
+msgstr "%d сағат"
+
+#: src/timezone_selection.c:148
+#, c-format
+msgid "%d mins"
+msgstr "%d мин"
+
+#: src/timezone_selection.c:154
+msgid "backward"
+msgstr "артқа"
+
+#: src/timezone_selection.c:157
+msgid "forward"
+msgstr "алға"
+
+#: src/timezone_selection.c:181
+msgid "not changed"
+msgstr "өзгертілмеген"
+
+#: src/timezone_selection.c:182
+msgid "not changing"
+msgstr "өзгермейді"
+
+#: src/timezone_selection.c:241
+msgid "GMT Offset"
+msgstr "GMT ығысуы"
+
+#: src/timezone_selection.c:247
+msgid "Previous/Next Change"
+msgstr "Алдыңғы/Келесі өзгеріс"
+
+#: src/timezone_selection.c:252
+msgid "Country"
+msgstr "Ел"
+
+#. We are actually setting the g_par parameter. In other words
+#. we are setting the global default timezone for Orage. This is
+#. done very seldom and we do not want to allow "floating" here.
+#. This test is ugly, but it is not worth an extra parameter.
+#. this is normal appointment
+#: src/timezone_selection.c:284 src/timezone_selection.c:293
+#: src/timezone_selection.c:304
+msgid "Pick timezone"
+msgstr "Уақыт белдеуін таңдау"
+
+#: src/timezone_selection.c:287 src/timezone_selection.c:296
+#: src/timezone_selection.c:307
+msgid "Change mode"
+msgstr "Режимді өзгерту"
+
+#: src/timezone_selection.c:288 src/timezone_selection.c:297
+#: src/timezone_selection.c:308 src/timezone_selection.c:346
+msgid "UTC"
+msgstr "UTC"
+
+#. NOTE: this exists only if ical timezones are being used
+#: src/timezone_selection.c:298 src/timezone_selection.c:351
+msgid "floating"
+msgstr "өзгермелі"
+
+#: src/tray_icon.c:394
+msgid "New appointment"
+msgstr "Жаңа кездесу"
+
+#: src/tray_icon.c:410
+msgid "Quit"
+msgstr "Шығу"
+
+#: plugin/org.xfce.orage-settings.desktop.in:5
+msgid "Settings for the Xfce 4 Calendar Application (Orage)"
+msgstr "Xfce 4 күнтізбе қолданбасының (Orage) баптаулары"
+
+#: plugin/org.xfce.orage-settings.desktop.in:12
+msgid "Orage Calendar Preferences"
+msgstr "Orage күнтізбе баптаулары"
+
+#: plugin/org.xfce.orage-settings.desktop.in:14 org.xfce.orage.desktop.in:15
+msgid "calendar;date;schedule;appointment;time;"
+msgstr ""
+"calendar;date;schedule;appointment;time;күнтізбе;күн;кесте;кездесу;уақыт;"
+
+#: org.xfce.orage.appdata.xml.in:11
+msgid ""
+"Orage aims to be a fast and easy to use graphical calendar. It uses portable"
+" ical format and includes common calendar features like repeating "
+"appointments and multiple alarming possibilities."
+msgstr ""
+"Orage - жылдам және пайдалануға оңай графикалық күнтізбе болуды мақсат "
+"етеді. Ол тасымалы ical пішімін қолданады және қайталанатын кездесулер мен "
+"бірнеше дабыл мүмкіндіктері сияқты жалпы күнтізбе мүмкіндіктерін қамтиды."
+
+#: org.xfce.orage.appdata.xml.in:15
+msgid ""
+"Orage does not have group calendar features, but can only be used for single"
+" user. It takes a list of files for ical files that should be imported. "
+"Contents of those files are read and converted into Orage, but those files "
+"are left untouched."
+msgstr ""
+"Orage-де топтық күнтізбе мүмкіндіктері жоқ, ол тек бір пайдаланушыға "
+"арналған. Ол импортталатын ical файлдарының тізімін алады. Осы файлдардың "
+"мазмұны оқылып, Orage-ге түрлендіріледі, бірақ бұл файлдар өзгеріссіз "
+"қалады."
+
+#: org.xfce.orage.appdata.xml.in:35
+msgid "Orage Team"
+msgstr "Orage командасы"
+
+#: org.xfce.orage.desktop.in:4
+msgid "Orage Calendar"
+msgstr "Orage күнтізбе бағдарламасы"
+
+#: org.xfce.orage.desktop.in:5
+msgid "Desktop calendar"
+msgstr "Жұмыс үстел күнтізбесі"
+
+#: org.xfce.orage.desktop.in:13
+msgid "Calendar"
+msgstr "Күнтізбе"
+
+#: org.xfce.orage.desktop.in:18
+msgid "Show Today"
+msgstr "Бүгінді көрсету"
+
+#: org.xfce.orage.desktop.in:22
+msgid "New Appointment"
+msgstr "Жаңа кездесу"

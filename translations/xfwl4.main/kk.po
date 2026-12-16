@@ -1,0 +1,139 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfwl4.main package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Xfce Bot <transifex@xfce.org>, 2026
+# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xfwl4.main\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-10 13:05+0100\n"
+"PO-Revision-Date: 2026-06-22 12:46+0000\n"
+"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
+"Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: kk\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: resources/xfwl4.desktop.in:3
+msgid "Xfce Session (Wayland)"
+msgstr "Xfce сеансы (Wayland)"
+
+#: resources/xfwl4.desktop.in:4
+msgid "The Xfce Desktop Environment, Wayland Edition"
+msgstr "Xfce жұмыс үстелі ортасы, Wayland шығарылымы"
+
+#: src/core/drawing/session_lock.rs:247
+msgid ""
+"The session lock application has crashed. To unlock your session, from a "
+"different terminal, run:"
+msgstr ""
+
+#: src/core/drawing/session_lock.rs:249
+msgid ""
+"The session lock application has crashed. Your session is now permanently "
+"locked."
+msgstr ""
+
+#: src/core/shell/mod.rs:705
+msgid "Application Unresponsive"
+msgstr "Қолданба жауап бермейді"
+
+#: src/core/shell/mod.rs:707
+msgid "Do you want to terminate the application?"
+msgstr "Қолданба жұмысын тоқтатуды қалайсыз ба?"
+
+#: src/core/shell/mod.rs:710
+msgid "No"
+msgstr "Жоқ"
+
+#: src/core/shell/mod.rs:712
+msgid "Terminate"
+msgstr "Тоқтату"
+
+#: src/ui/window_menu.rs:103
+msgid "Ma_ximize"
+msgstr "Терезені жа_зық қылу"
+
+#: src/ui/window_menu.rs:104
+msgid "Unma_ximize"
+msgstr "Тере_зені жазық емес қылу"
+
+#: src/ui/window_menu.rs:117
+msgid "Mi_nimize"
+msgstr "Қа_йыру"
+
+#: src/ui/window_menu.rs:129
+msgid "Minimize _Other Windows"
+msgstr "Б_асқа терезелерді қайыру"
+
+#: src/ui/window_menu.rs:140
+msgid "_Move"
+msgstr "Жы_лжыту"
+
+#: src/ui/window_menu.rs:152
+msgid "_Resize"
+msgstr "Ө_лшемін өзгерту"
+
+#: src/ui/window_menu.rs:166
+msgid "Always on _Top"
+msgstr "Әрқашан үс_тінде"
+
+#: src/ui/window_menu.rs:182
+msgid "_Same as Other Windows"
+msgstr "Басқа терезелермен _бір деңгейде"
+
+#: src/ui/window_menu.rs:197
+msgid "Always _Below Other Windows"
+msgstr "Басқа терезелердің арт_ында"
+
+#: src/ui/window_menu.rs:215
+msgid "Roll Window Up"
+msgstr "Терезені атау жолағына жинау"
+
+#: src/ui/window_menu.rs:216
+msgid "Roll Window Down"
+msgstr "Терезені атау жолағынан қайтару"
+
+#: src/ui/window_menu.rs:239
+msgid "_Fullscreen"
+msgstr "Т_олық экранға"
+
+#: src/ui/window_menu.rs:240
+msgid "Un_fullscreen"
+msgstr "Толық экраннан _шығу"
+
+#: src/ui/window_menu.rs:255
+msgid "Always on _Visible Workspace"
+msgstr "Әрқашан _көрініп тұрған жұмыс орнында"
+
+#: src/ui/window_menu.rs:267
+msgid "Move to Another _Workspace"
+msgstr "Басқа _жұмыс орнына жылжыту"
+
+#: src/ui/window_menu.rs:293
+msgid "Monitor Left"
+msgstr "Сол жақтағы монитор"
+
+#: src/ui/window_menu.rs:294
+msgid "Monitor Right"
+msgstr "Оң жақтағы монитор"
+
+#: src/ui/window_menu.rs:295
+msgid "Monitor Up"
+msgstr "Жоғарыдағы монитор"
+
+#: src/ui/window_menu.rs:296
+msgid "Monitor Down"
+msgstr "Төмендегі монитор"
+
+#: src/ui/window_menu.rs:322
+msgid "_Close"
+msgstr "Жаб_у"
