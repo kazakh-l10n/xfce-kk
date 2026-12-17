@@ -7,13 +7,12 @@
 # Nick Schermer <nick@xfce.org>, 2017
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
 # 
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: xfce4-statusnotifier-plugin\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-07-28 16:38+0200\n"
-"PO-Revision-Date: 2017-07-23 15:49+0000\n"
+"PO-Revision-Date: 2026-12-17 14:01+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -28,11 +27,11 @@ msgstr "Тазарту"
 
 #: ../panel-plugin/sn-dialog.c:369
 msgid "Are you sure you want to clear the list of known items?"
-msgstr "Белгілі элементтер тізімін тазартуды шынымен қалайсыз ба?"
+msgstr "Белгілі элементтер тізімін тазарту керек пе?"
 
 #: ../panel-plugin/sn-dialog.glade.h:1
 msgid "Status Notifier Items"
-msgstr "Күйді хабарлаушы элементтері"
+msgstr "Қалып-күй хабарландыру элементтері"
 
 #: ../panel-plugin/sn-dialog.glade.h:2
 msgid "_Maximum icon size (px):"
@@ -65,11 +64,11 @@ msgstr "Қолжетімді болса, символдық таңбашалар
 
 #: ../panel-plugin/sn-dialog.glade.h:9
 msgid "Appearance"
-msgstr "Сыртқы түрі"
+msgstr "Сыртқы көрініс"
 
 #: ../panel-plugin/sn-dialog.glade.h:10
 msgid "Menu is primary action"
-msgstr "Мәзір - негізгі әрекет"
+msgstr "Мәзір — негізгі әрекет"
 
 #: ../panel-plugin/sn-dialog.glade.h:11
 msgid "Left click will always display the menu for item"
@@ -77,15 +76,15 @@ msgstr "Сол жақ батырмамен шерту әрқашан элеме�
 
 #: ../panel-plugin/sn-dialog.glade.h:12
 msgid "Behavior"
-msgstr "Мінез-құлығы"
+msgstr "Жұмыс тәртібі"
 
 #: ../panel-plugin/sn-dialog.glade.h:13
 msgid "Hide items by default"
-msgstr "Элементтерді үнсіз келісім бойынша жасыру"
+msgstr "Элементтерді бастапқыда жасыру"
 
 #: ../panel-plugin/sn-dialog.glade.h:14
 msgid "When enabled, all new items will be marked as \"Hidden\""
-msgstr "Іске қосылған болса, барлық жаңа элементтер \"Жасырын\" деп белгіленеді"
+msgstr "Іске қосылған болса, барлық жаңа элементтер «Жасырын» деп белгіленеді"
 
 #: ../panel-plugin/sn-dialog.glade.h:15
 msgid "Item"
@@ -109,7 +108,7 @@ msgstr "Белгілі элементтерді _тазарту"
 
 #: ../panel-plugin/sn-dialog.glade.h:20
 msgid "Resets the list of items and their visibility settings"
-msgstr "Элементтер тізімін және олардың көріну баптауларын тастау"
+msgstr "Элементтер тізімі мен көріну баптауларын бастапқы күйге келтіреді"
 
 #: ../panel-plugin/sn-dialog.glade.h:21
 msgid "Known Items"
@@ -120,9 +119,9 @@ msgstr "Белгілі элементтер"
 msgid ""
 "Provides a panel area for status notifier items (application indicators)"
 msgstr ""
-"Күйді хабарлаушы элементтері (қолданба индикаторлары) үшін панель аймағын "
-"ұсынады"
+"Қалып-күй хабарландыру элементтеріне (қолданба индикаторларына) панельден "
+"орын бөледі"
 
 #: ../panel-plugin/statusnotifier.desktop.in.h:1
 msgid "Status Notifier Plugin"
-msgstr "Күйді хабарлаушы плагині"
+msgstr "Қалып-күй хабарландыру плагині"

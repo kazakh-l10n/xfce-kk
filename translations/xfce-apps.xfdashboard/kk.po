@@ -8,13 +8,12 @@
 # Nick Schermer <nick@xfce.org>, 2024
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
 # 
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: xfce-apps.xfdashboard\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2024-06-23 12:51+0200\n"
-"PO-Revision-Date: 2020-10-07 10:59+0000\n"
+"PO-Revision-Date: 2026-12-17 14:01+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -32,7 +31,7 @@ msgstr "Xfdashboard"
 #: data/org.xfce.xfdashboard.desktop.in.in:5
 #: data/metainfo/org.xfce.xfdashboard.metainfo.xml.in:7
 msgid "Maybe a Gnome shell like dashboard for Xfce"
-msgstr "Xfce үшін Gnome shell сияқты дашборд"
+msgstr "Xfce ортасына арналған GNOME Shell тәрізді панель"
 
 #: data/org.xfce.xfdashboard-autostart.desktop.in.in:5
 msgid "Start xfdashboard as daemon in background"
@@ -45,7 +44,7 @@ msgstr "Xfdashboard баптаулары"
 
 #: data/org.xfce.xfdashboard-settings.desktop.in.in:6
 msgid "Configure xfdashboard"
-msgstr "Xfdashboard баптау"
+msgstr "Xfdashboard қолданбасын баптау"
 
 #: data/metainfo/org.xfce.xfdashboard.metainfo.xml.in:6
 #: data/themes/xfdashboard/xfdashboard.theme.desktop.in.in:3
@@ -57,8 +56,8 @@ msgid ""
 "Xfdashboard provides a GNOME shell dashboard like interface for use with "
 "Xfce desktop."
 msgstr ""
-"Xfdashboard Xfce жұмыс үстелімен пайдалану үшін GNOME қоршамының панелі "
-"сияқты интерфейсті ұсынады."
+"Xfdashboard Xfce жұмыс үстеліне GNOME Shell панеліне ұқсас интерфейс "
+"ұсынады."
 
 #: data/metainfo/org.xfce.xfdashboard.metainfo.xml.in:13
 msgid ""
@@ -67,11 +66,10 @@ msgid ""
 "switch between different applications. The search feature works like Xfce's "
 "app finder which makes it convenient to search for and start applications."
 msgstr ""
-"Оны кез келген пернелер жарлығына іске қосылатындай баптауға болады және "
-"орындалған кезде ол ағымдағы ашық қолданбаларды шолу мүмкіндігін беріп, "
-"пайдаланушыға әртүрлі қолданбалар арасында ауысуға мүмкіндік береді. Іздеу "
-"мүмкіндігі Xfce қолданбалар іздеушісі сияқты жұмыс істейді, бұл "
-"қолданбаларды іздеуді және іске қосуды ыңғайлы етеді."
+"Оны кез келген пернелер тіркесімімен іске қосуға болады. Ашылғанда ол іске "
+"қосулы қолданбаларды көрсетіп, олардың арасында ауысуға мүмкіндік береді. "
+"Іздеу мүмкіндігі Xfce қолданбаларды іздеушісі сияқты жұмыс істейді, "
+"сондықтан қолданбаларды табу және іске қосу оңай."
 
 #: data/metainfo/org.xfce.xfdashboard.metainfo.xml.in:26
 msgid "Browsing applications"
@@ -103,7 +101,7 @@ msgstr "<b>Жалпы баптаулар:</b>"
 
 #: data/data/preferences.ui:228
 msgid "Reset search view when resumed"
-msgstr "Қайта жалғасқанда іздеу көрінісін тастау"
+msgstr "Жұмысты жалғастырғанда іздеу көрінісін бастапқы күйге келтіру"
 
 #: data/data/preferences.ui:232
 msgid ""
@@ -111,9 +109,9 @@ msgid ""
 "\n"
 "<b>NOTE:</b> This setting only takes effect if xfdashboard is running in daemon mode. "
 msgstr ""
-"Іске қосылған болса, xfdashboard жұмысын қайта жалғастырғанда іздеу көрінісі тасталады. Бұл белсенді көрініс соңғы іздеу басталғанға дейінгі соңғы белсенді көрініске қайта ауыстырылатынын және іздеу өрісі босатылатынын білдіреді.\n"
+"Осы опция іске қосылса, xfdashboard жұмысын жалғастырғанда іздеу көрінісі бастапқы күйге келеді. Соңғы іздеу басталғанға дейінгі көрініс қайта ашылып, іздеу өрісі тазартылады.\n"
 "\n"
-"<b>ЕСКЕРТПЕ:</b> Бұл баптау тек xfdashboard қызмет режимінде жұмыс істеп тұрса ғана күшіне енеді. "
+"<b>ЕСКЕРТПЕ:</b> Бұл баптау xfdashboard қызмет режимінде жұмыс істегенде ғана қолданылады. "
 
 #: data/data/preferences.ui:253 data/data/preferences.ui:270
 msgid ""
@@ -121,13 +119,13 @@ msgid ""
 "\n"
 "<b>NOTE:</b> This setting only takes effect if xfdashboard is running in daemon mode."
 msgstr ""
-"xfdashboard жұмысын қайта жалғастырғанда таңдалған көрініс белсендіріледі.\n"
+"xfdashboard жұмысын жалғастырғанда таңдалған көрініс белсендіріледі.\n"
 "\n"
-"<b>ЕСКЕРТПЕ:</b> Бұл баптау тек xfdashboard қызмет (daemon) режимінде жұмыс істеп тұрса ғана күшіне енеді."
+"<b>ЕСКЕРТПЕ:</b> Бұл баптау xfdashboard қызмет режимінде жұмыс істегенде ғана қолданылады."
 
 #: data/data/preferences.ui:258
 msgid "Switch to view when resumed:"
-msgstr "Қайта жалғасқанда осы көрініске ауысу:"
+msgstr "Жұмысты жалғастырғанда мына көрініске ауысу:"
 
 #: data/data/preferences.ui:295 data/data/preferences.ui:312
 msgid ""
@@ -135,17 +133,17 @@ msgid ""
 "\n"
 "The duration is calculated by the length of the text to show in notification. This setting allows you to specify how long the notification must be shown at least."
 msgstr ""
-"Хабарлама көрсетілетін ең аз уақытты орнатады.\n"
+"Хабарландырудың ең қысқа көрсетілу уақытын орнатады.\n"
 "\n"
-"Ұзақтығы хабарламада көрсетілетін мәтіннің ұзындығы бойынша есептеледі. Бұл баптау хабарламаның кем дегенде қанша уақыт көрсетілуі керектігін көрсетуге мүмкіндік береді."
+"Көрсету ұзақтығы хабарландыру мәтінінің ұзындығына қарай есептеледі. Бұл баптау хабарландырудың кемінде қанша уақыт көрсетілуі керектігін анықтайды."
 
 #: data/data/preferences.ui:300
 msgid "Minimum notification timeout:"
-msgstr "Хабарламаның ең аз күту уақыты:"
+msgstr "Хабарландыруды көрсетудің ең қысқа уақыты:"
 
 #: data/data/preferences.ui:332
 msgid "Enable workaround for minimized windows"
-msgstr "Қайырылған терезелер үшін айналып өту жолын іске қосу"
+msgstr "Қайырылған терезелердің суретін алудың балама тәсілін іске қосу"
 
 #: data/data/preferences.ui:336
 msgid ""
@@ -153,9 +151,9 @@ msgid ""
 "\n"
 "<b>NOTE:</b> Be aware that this is a <u>workaround</u> and your minimized windows could stay unminimized, change workspace etc."
 msgstr ""
-"Іске қосылған кезде, жиналған терезелердің суреттерін алу үшін оларды қысқа уақытқа қалпына келтіру және қайта жинау арқылы айналып өту жолы қолданылады.\n"
+"Осы опция іске қосылса, қайырылған терезелердің суретін алу үшін олар қысқа уақытқа қалпына келтіріліп, қайта қайырылады.\n"
 "\n"
-"<b>ЕСКЕРТПЕ:</b> Бұл жай ғана <u>айналып өту жолы</u> екенін ескеріңіз, жиналған терезелеріңіз жиналмаған күйінде қалуы, жұмыс орнын өзгертуі және т.б. мүмкін."
+"<b>ЕСКЕРТПЕ:</b> Бұл тек <u>балама тәсіл</u>. Терезелер ашық күйде қалуы, басқа жұмыс орнына ауысуы немесе басқаша әрекет етуі мүмкін."
 
 #: data/data/preferences.ui:357 data/data/preferences.ui:372
 msgid ""
@@ -173,15 +171,15 @@ msgstr "Терезе мазмұнын жасау басымдығы"
 
 #: data/data/preferences.ui:391
 msgid "Show child windows in main windows"
-msgstr "Негізгі терезелерде туынды терезелерді көрсету"
+msgstr "Негізгі терезелерде еншілес терезелерді көрсету"
 
 #: data/data/preferences.ui:395
 msgid ""
 "When enabled all live window previews will also show their child windows. "
 "Disabling this option will increase performance on slower machines."
 msgstr ""
-"Іске қосылған кезде, барлық терезелерді алдын ала қарау кезінде олардың "
-"туынды терезелері де көрсетіледі. Бұл опцияны сөндіру баяу машиналарда "
+"Осы опция іске қосылса, терезелерді алдын ала қарағанда олардың еншілес "
+"терезелері де көрсетіледі. Баяу компьютерлерде бұл опцияны сөндіру "
 "өнімділікті арттырады."
 
 #: data/data/preferences.ui:407
@@ -194,9 +192,9 @@ msgid ""
 "\n"
 "When not enabled it will select the last known active window of the running application instance. If application is not running, a new instance will be started."
 msgstr ""
-"Іске қосулы кезде және жылдам іске қосудағы таңбаша шертілгенде, ол әрқашан қолданбаның жаңа данасын іске қосады.\n"
+"Осы опция іске қосылса, жылдам іске қосу панеліндегі таңбашаны шерткенде қолданбаның жаңа данасы ашылады.\n"
 "\n"
-"Іске қосулы болмаған кезде, ол жұмыс істеп тұрған қолданба данасының соңғы белгілі белсенді терезесін таңдайды. Егер қолданба жұмыс істеп тұрмаса, жаңа дана іске қосылады."
+"Опция сөндірілсе, іске қосулы қолданбаның соңғы белсенді терезесі таңдалады. Қолданба іске қосылмаған болса, жаңа данасы ашылады."
 
 #: data/data/preferences.ui:425
 msgid "Enable animations"
@@ -220,7 +218,7 @@ msgid ""
 "applications will be shown at applications view"
 msgstr ""
 "Іске қосулы кезде, қолданбалар көрінісінде барлық орнатылған қолданбаларды "
-"қамтитын \"барлық қолданбалар\" мәзірі көрсетіледі"
+"қамтитын «барлық қолданбалар» мәзірі көрсетіледі"
 
 #: data/data/preferences.ui:475
 msgid "<b>Windows view:</b>"
@@ -228,7 +226,7 @@ msgstr "<b>Терезелер көрінісі:</b>"
 
 #: data/data/preferences.ui:487
 msgid "Mouse wheel changes workspace"
-msgstr "Тышқан дөңгелегі жұмыс орнын өзгертеді"
+msgstr "Тышқан дөңгелегі жұмыс орнын ауыстырады"
 
 #: data/data/preferences.ui:491
 msgid ""
@@ -236,9 +234,9 @@ msgid ""
 "view will change the active workspace. This behaviour is the same as in "
 "workspace selector."
 msgstr ""
-"Іске қосулы кезде, терезелер көрінісіндегі тышқан дөңгелегін жоғары және "
-"төмен айналдыру сияқты кез келген айналдыру оқиғасы белсенді жұмыс орнын "
-"өзгертеді. Бұл әрекет жұмыс орнын таңдау құралындағыдай."
+"Осы опция іске қосылса, терезелер көрінісінде кез келген айналдыру әрекеті, "
+"соның ішінде тышқан дөңгелегін жоғары немесе төмен айналдыру, белсенді жұмыс"
+" орнын ауыстырады. Жұмыс орнын таңдағанда да осылай болады."
 
 #: data/data/preferences.ui:507
 msgid "<b>Search view:</b>"
@@ -249,11 +247,12 @@ msgid ""
 "Sets the interval the search should be delayed by after the first character "
 "was entered."
 msgstr ""
-"Бірінші таңба енгізілгеннен кейін іздеуді кешіктіру аралығын орнатады."
+"Бірінші таңба енгізілгеннен кейін іздеуді бастауға дейінгі кідірісті "
+"орнатады."
 
 #: data/data/preferences.ui:526
 msgid "Delay initial search interval:"
-msgstr "Бастапқы іздеу аралығын кешіктіру:"
+msgstr "Іздеуді бастау кідірісі:"
 
 #: data/data/preferences.ui:563
 msgid "General"
@@ -289,7 +288,7 @@ msgstr "Плагиндер"
 
 #: data/themes/xfdashboard/xfdashboard.theme.desktop.in.in:4
 msgid "Default theme for xfdashboard"
-msgstr "xfdashboard үшін әдепкі тақырып"
+msgstr "xfdashboard үшін бастапқы тема"
 
 #: data/themes/xfdashboard-auber/xfdashboard.theme.desktop.in.in:3
 msgid "xfdashboard-auber"
@@ -297,7 +296,7 @@ msgstr "xfdashboard-auber"
 
 #: data/themes/xfdashboard-auber/xfdashboard.theme.desktop.in.in:4
 msgid "Aubergine theme for xfdashboard"
-msgstr "xfdashboard үшін баялды тема"
+msgstr "xfdashboard үшін баялды түстес тема"
 
 #: data/themes/xfdashboard-blue/xfdashboard.theme.desktop.in.in:3
 msgid "xfdashboard-blue"
@@ -342,7 +341,7 @@ msgstr "xfdashboard үшін қызыл шарап түсті тема"
 #: libxfdashboard/application-button.c:267
 #, c-format
 msgid "Could not execute action '%s' for application '%s': %s"
-msgstr "'%s' әрекетін '%s' бағдарламасы үшін орындау мүмкін емес: %s"
+msgstr "«%s» әрекетін «%s» бағдарламасы үшін орындау мүмкін емес: %s"
 
 #: libxfdashboard/application-button.c:270 settings/main.c:74
 #: settings/plugins.c:794
@@ -352,7 +351,7 @@ msgstr "Белгісіз қате"
 #: libxfdashboard/application-button.c:287
 #, c-format
 msgid "Executed action '%s' for application '%s'"
-msgstr "'%s' әрекеті '%s' бағдарламасы үшін орындалды"
+msgstr "«%s» әрекеті «%s» бағдарламасы үшін орындалды"
 
 #: libxfdashboard/application-button.c:748
 #: libxfdashboard/application-button.c:766
@@ -362,7 +361,7 @@ msgstr "'%s' әрекеті '%s' бағдарламасы үшін орында�
 #: plugins/recently-used-search-provider/recently-used-search-provider.c:581
 #, c-format
 msgid "Launching application '%s' failed: %s"
-msgstr "'%s' бағдарламасын жөнелту сәтсіз аяқталды: %s"
+msgstr "«%s» қолданбасын іске қосу сәтсіз аяқталды: %s"
 
 #: libxfdashboard/application-button.c:750 libxfdashboard/quicklaunch.c:336
 #: plugins/recently-used-search-provider/recently-used-search-provider.c:499
@@ -386,12 +385,12 @@ msgstr "белгісіз қате"
 #: plugins/recently-used-search-provider/recently-used-search-provider.c:595
 #, c-format
 msgid "Application '%s' launched"
-msgstr "'%s' бағдарламасы жөнелтілді"
+msgstr "«%s» қолданбасы іске қосылды"
 
 #: libxfdashboard/applications-search-provider.c:849
 #: libxfdashboard/applications-view.c:415 libxfdashboard/quicklaunch.c:664
 msgid "Launch"
-msgstr "Жөнелту"
+msgstr "Іске қосу"
 
 #. Set up view
 #. Add "applications" button
@@ -415,16 +414,16 @@ msgstr "Алдыңғы мәзірге қайту"
 #: libxfdashboard/applications-view.c:692
 #: libxfdashboard/applications-view.c:693
 msgid "All applications"
-msgstr "Барлық бағдарламалар"
+msgstr "Барлық қолданбалар"
 
 #: libxfdashboard/applications-view.c:692
 msgid "List of all installed applications"
-msgstr "Барлық орнатылған бағдарламалар тізімі"
+msgstr "Орнатылған барлық қолданбаның тізімі"
 
 #: libxfdashboard/core.c:371
 #, c-format
 msgid "Could not load theme '%s': %s"
-msgstr "'%s' тақырыбын жүктеу мүмкін емес: %s"
+msgstr "«%s» темасын жүктеу мүмкін емес: %s"
 
 #: libxfdashboard/core.c:1268
 #, c-format
@@ -444,17 +443,17 @@ msgstr "Бағдарлама үшін белсендіретін терезел�
 #: libxfdashboard/quicklaunch.c:2053
 #, c-format
 msgid "Favourite '%s' removed"
-msgstr "Таңдаулы '%s' өшірілді"
+msgstr "«%s» таңдаулылардан алып тасталды"
 
 #: libxfdashboard/quicklaunch.c:606 libxfdashboard/quicklaunch.c:925
 #: libxfdashboard/quicklaunch.c:1986
 #, c-format
 msgid "Favourite '%s' added"
-msgstr "Таңдаулы '%s' қосылды"
+msgstr "«%s» таңдаулыларға қосылды"
 
 #: libxfdashboard/quicklaunch.c:687
 msgid "Remove from favourites"
-msgstr "Таңдаулылардан өшіру"
+msgstr "Таңдаулылардан алып тастау"
 
 #: libxfdashboard/quicklaunch.c:701
 msgid "Add to favourites"
@@ -464,7 +463,7 @@ msgstr "Таңдаулыларға қосу"
 #. target
 #: libxfdashboard/quicklaunch.c:3232
 msgid "Remove"
-msgstr "Өшіру"
+msgstr "Алып тастау"
 
 #: libxfdashboard/search-result-container.c:664
 #: libxfdashboard/search-result-container.c:1734
@@ -481,7 +480,7 @@ msgstr "Барлық %d нәтижені көрсету..."
 #: libxfdashboard/search-view.c:979
 #, c-format
 msgid "No results found for '%s'"
-msgstr "'%s' үшін нәтижелер табылмады"
+msgstr "«%s» үшін нәтижелер табылмады"
 
 #. Set up view (Note: Search view is disabled by default!)
 #: libxfdashboard/search-view.c:1719
@@ -499,7 +498,7 @@ msgstr "Терезелер"
 
 #: plugins/autopin-windows/plugin.c:71
 msgid "Auto-pin windows"
-msgstr "Терезелерді автоматты бекіту"
+msgstr "Терезелерді автоматты түрде бекіту"
 
 #: plugins/autopin-windows/plugin.c:72
 msgid ""
@@ -517,7 +516,7 @@ msgstr "Сағат"
 #. Add widget to choose hour color
 #: plugins/clock-view/plugin.c:203
 msgid "Hour color:"
-msgstr "Сағат түсі:"
+msgstr "Сағат тілінің түсі:"
 
 #: plugins/clock-view/plugin.c:213
 msgid "Choose color for hour hand"
@@ -526,7 +525,7 @@ msgstr "Сағат тілі үшін түсті таңдаңыз"
 #. Add widget to choose minute color
 #: plugins/clock-view/plugin.c:218
 msgid "Minute color:"
-msgstr "Минут түсі:"
+msgstr "Минут тілінің түсі:"
 
 #: plugins/clock-view/plugin.c:228
 msgid "Choose color for minute hand"
@@ -535,7 +534,7 @@ msgstr "Минут тілі үшін түсті таңдаңыз"
 #. Add widget to choose second color
 #: plugins/clock-view/plugin.c:233
 msgid "Second color:"
-msgstr "Секунд түсі:"
+msgstr "Секунд тілінің түсі:"
 
 #: plugins/clock-view/plugin.c:243
 msgid "Choose color for second hand"
@@ -560,7 +559,7 @@ msgstr "Мысал іздеуі"
 
 #: plugins/example-search-provider/plugin.c:75
 msgid "Example search provider"
-msgstr "Мысал іздеуі провайдері"
+msgstr "Үлгі іздеу провайдері"
 
 #: plugins/example-search-provider/plugin.c:76
 msgid "This is just a useless example search provider plugin"
@@ -568,11 +567,11 @@ msgstr "Бұл жай ғана пайдасыз мысал іздеу прова
 
 #: plugins/gnome-shell-search-provider/plugin.c:464
 msgid "Gnome-Shell search provider"
-msgstr "Gnome қоршамының іздеу провайдері"
+msgstr "GNOME Shell іздеу провайдері"
 
 #: plugins/gnome-shell-search-provider/plugin.c:465
 msgid "Uses Gnome-Shell search providers as source for searches"
-msgstr "Іздеу көзі ретінде Gnome қоршамының іздеу провайдерлерін қолданады"
+msgstr "Іздеу көзі ретінде GNOME Shell іздеу провайдерлерін қолданады"
 
 #: plugins/hot-corner/plugin.c:194
 msgid "s"
@@ -600,7 +599,7 @@ msgstr "Белсендіру бұрышының радиусы:"
 #. Add widget to choose activation duration
 #: plugins/hot-corner/plugin.c:379
 msgid "Timeout to activate:"
-msgstr "Белсендіру күту уақыты:"
+msgstr "Белсендіруге дейінгі күту уақыты:"
 
 #. Add widget to limit checks to primary monitor only or to all monitors
 #: plugins/hot-corner/plugin.c:401
@@ -621,15 +620,16 @@ msgstr ""
 
 #: plugins/middle-click-window-close/plugin.c:71
 msgid "Middle-click window close"
-msgstr "Ортаңғы шертумен терезені жабу"
+msgstr "Тышқанның ортаңғы батырмасын шертіп терезені жабу"
 
 #: plugins/middle-click-window-close/plugin.c:72
 msgid "Closes windows in windows view by middle-click"
-msgstr "Терезелер көрінісіндегі терезелерді ортаңғы шертумен жабады"
+msgstr ""
+"Терезелер көрінісінде тышқанның ортаңғы батырмасын шерткенде терезені жабады"
 
 #: plugins/recently-used-search-provider/plugin.c:75
 msgid "Recently used search provider"
-msgstr "Соңғы қолданылған іздеу провайдері"
+msgstr "Жуырда қолданылған файлдарды іздеу провайдері"
 
 #: plugins/recently-used-search-provider/plugin.c:76
 msgid "A search provider using recently used files as source"
@@ -643,17 +643,17 @@ msgstr "Соңғы қолданылған"
 #: plugins/recently-used-search-provider/recently-used-search-provider.c:475
 #, c-format
 msgid "Launching application for '%s' failed: %s"
-msgstr "'%s' үшін қолданбаны іске қосу сәтсіз аяқталды: %s"
+msgstr "«%s» үшін қолданбаны іске қосу сәтсіз аяқталды: %s"
 
 #: plugins/recently-used-search-provider/recently-used-search-provider.c:497
 #: plugins/recently-used-search-provider/recently-used-search-provider.c:518
 #, c-format
 msgid "Launching application for file '%s' failed: %s"
-msgstr "'%s' файлы үшін қолданбаны іске қосу сәтсіз аяқталды: %s"
+msgstr "«%s» файлы үшін қолданбаны іске қосу сәтсіз аяқталды: %s"
 
 #: settings/general.c:84
 msgid "Do nothing"
-msgstr "Ешнәрсе жасамау"
+msgstr "Ештеңе істемеу"
 
 #: settings/general.c:85
 msgid "Windows view"
@@ -689,7 +689,7 @@ msgstr "SOCKET ID"
 
 #: settings/main.c:47
 msgid "Version information"
-msgstr "Нұсқа ақпараты"
+msgstr "Нұсқа туралы ақпарат"
 
 #. Initialize GTK+
 #: settings/main.c:68
@@ -703,7 +703,7 @@ msgid ""
 "Try %s --help to see a full list of available command line options.\n"
 msgstr ""
 "%s: %s\n"
-"Командалық жолдың бар опцияларын қарап шығу үшін, %s --help енгізіңз.\n"
+"Қолжетімді командалық жол опцияларының толық тізімін көру үшін %s --help командасын орындаңыз.\n"
 
 #: settings/plugins.c:222
 #, c-format
@@ -732,7 +732,7 @@ msgstr "Тема"
 
 #: xfdashboard/application.c:478
 msgid "Fork to background"
-msgstr "Фонға жіберу"
+msgstr "Фондық процесс жасау"
 
 #: xfdashboard/application.c:479
 msgid "Quit running instance"
@@ -747,13 +747,14 @@ msgid ""
 "Toggles visibility if running instance was started in daemon mode otherwise "
 "it quits running non-daemon instance"
 msgstr ""
-"Егер орындалып тұрған дана демон режимінде іске қосылған болса, көрінуін "
-"ауыстырады, әйтпесе орындалып тұрған демон емес дананы жабады"
+"Іске қосылған дана қызмет режимінде жұмыс істесе, оны көрсетеді немесе "
+"жасырады. Әйтпесе қызмет режимінде жұмыс істемейтін дананы жабады"
 
 #: xfdashboard/application.c:482
 msgid "The ID of view to switch to on startup or resume"
 msgstr ""
-"Іске қосылғанда немесе жұмысты жалғастырғанда ауысатын көріністің ID-і"
+"Іске қосқанда немесе жұмысты жалғастырғанда ауысатын көріністің "
+"идентификаторы"
 
 #: xfdashboard/application.c:483
 msgid "Show version"
@@ -762,7 +763,7 @@ msgstr "Нұсқасын көрсету"
 #: xfdashboard/application.c:503
 #, c-format
 msgid "A Gnome Shell like dashboard for Xfce4 - version %s"
-msgstr "Xfce4 үшін Gnome қоршамы сияқты панель - %s нұсқасы"
+msgstr "Xfce4 ортасына арналған GNOME Shell тәрізді панель — %s нұсқасы"
 
 #. Show error
 #: xfdashboard/application.c:521

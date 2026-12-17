@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-11-28 15:06+0100\n"
-"PO-Revision-Date: 2013-07-03 18:56+0000\n"
+"PO-Revision-Date: 2026-12-17 14:01+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-panel-plugins/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr ""
 
 #: ../panel-plugin/datetime.c:67
 msgid "Invalid format"
-msgstr "Пішімі қате"
+msgstr "Жарамсыз пішім"
 
 #: ../panel-plugin/datetime.c:72
 msgid "Error"
@@ -28,11 +28,11 @@ msgstr "Қате"
 
 #: ../panel-plugin/datetime-dialog.c:43
 msgid "Date, then time"
-msgstr "Күні, кейін уақыт"
+msgstr "Алдымен күн, содан кейін уақыт"
 
 #: ../panel-plugin/datetime-dialog.c:44
 msgid "Time, then date"
-msgstr "Уақыт, кейін күн"
+msgstr "Алдымен уақыт, содан кейін күн"
 
 #: ../panel-plugin/datetime-dialog.c:45
 msgid "Date only"
@@ -45,7 +45,7 @@ msgstr "Тек уақыт"
 #. placeholder
 #: ../panel-plugin/datetime-dialog.c:86 ../panel-plugin/datetime-dialog.c:97
 msgid "Custom..."
-msgstr "Таңдауыңызша..."
+msgstr "Пайдаланушылық..."
 
 #: ../panel-plugin/datetime-dialog.c:132
 msgid "Select font"
@@ -54,7 +54,7 @@ msgstr "Қаріпті таңдаңыз"
 #: ../panel-plugin/datetime-dialog.c:315
 #, c-format
 msgid "Unable to open the following url: %s"
-msgstr "Келесі url-ды ашу мүмкін емес: %s"
+msgstr "Мына URL адресін ашу мүмкін емес: %s"
 
 #: ../panel-plugin/datetime-dialog.c:371
 msgid "Datetime"
@@ -75,11 +75,11 @@ msgstr "Пішімі:"
 #. * Date frame
 #: ../panel-plugin/datetime-dialog.c:425
 msgid "Date"
-msgstr "Уақыты"
+msgstr "Күн"
 
 #: ../panel-plugin/datetime-dialog.c:435
 msgid "The date will appear in a tooltip."
-msgstr "Күн қалқымалы хабарламада көрсетіледі."
+msgstr "Күн қалқымалы кеңесте көрсетіледі."
 
 #. font label
 #: ../panel-plugin/datetime-dialog.c:447 ../panel-plugin/datetime-dialog.c:544
@@ -89,11 +89,11 @@ msgstr "Қаріп:"
 #. * time frame
 #: ../panel-plugin/datetime-dialog.c:522
 msgid "Time"
-msgstr "Уақыты"
+msgstr "Уақыт"
 
 #: ../panel-plugin/datetime-dialog.c:532
 msgid "The time will appear in a tooltip."
-msgstr "Уақыт қалқымалы хабарламада көрсетіледі."
+msgstr "Уақыт қалқымалы кеңесте көрсетіледі."
 
 #: ../panel-plugin/datetime.desktop.in.h:1
 msgid "DateTime"
@@ -101,4 +101,4 @@ msgstr "Күн мен уақыт"
 
 #: ../panel-plugin/datetime.desktop.in.h:2
 msgid "Date and Time plugin with a simple calendar"
-msgstr "Уақыт пен күн плагині, қарапайым күнтізбесі бар"
+msgstr "Қарапайым күнтізбесі бар күн мен уақыт плагині"

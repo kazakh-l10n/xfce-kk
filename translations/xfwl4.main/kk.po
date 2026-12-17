@@ -7,13 +7,12 @@
 # Xfce Bot <transifex@xfce.org>, 2026
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
 # 
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: xfwl4.main\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-12-10 13:05+0100\n"
-"PO-Revision-Date: 2026-06-22 12:46+0000\n"
+"PO-Revision-Date: 2026-12-17 14:01+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -35,12 +34,16 @@ msgid ""
 "The session lock application has crashed. To unlock your session, from a "
 "different terminal, run:"
 msgstr ""
+"Сеансты құлыптау қолданбасының жұмысы күтпеген жерден тоқтады. Сеанс құлпын "
+"ашу үшін басқа терминалда келесі команданы орындаңыз:"
 
 #: src/core/drawing/session_lock.rs:249
 msgid ""
 "The session lock application has crashed. Your session is now permanently "
 "locked."
 msgstr ""
+"Сеансты құлыптау қолданбасының жұмысы күтпеген жерден тоқтады. Енді сеанс "
+"құлпын ашу мүмкін емес."
 
 #: src/core/shell/mod.rs:705
 msgid "Application Unresponsive"
@@ -48,7 +51,7 @@ msgstr "Қолданба жауап бермейді"
 
 #: src/core/shell/mod.rs:707
 msgid "Do you want to terminate the application?"
-msgstr "Қолданба жұмысын тоқтатуды қалайсыз ба?"
+msgstr "Қолданбаның жұмысын мәжбүрлеп тоқтату керек пе?"
 
 #: src/core/shell/mod.rs:710
 msgid "No"
@@ -56,15 +59,15 @@ msgstr "Жоқ"
 
 #: src/core/shell/mod.rs:712
 msgid "Terminate"
-msgstr "Тоқтату"
+msgstr "Мәжбүрлеп тоқтату"
 
 #: src/ui/window_menu.rs:103
 msgid "Ma_ximize"
-msgstr "Терезені жа_зық қылу"
+msgstr "Жайып а_шу"
 
 #: src/ui/window_menu.rs:104
 msgid "Unma_ximize"
-msgstr "Тере_зені жазық емес қылу"
+msgstr "Бастапқы өлшеміне келті_ру"
 
 #: src/ui/window_menu.rs:117
 msgid "Mi_nimize"
@@ -80,7 +83,7 @@ msgstr "Жы_лжыту"
 
 #: src/ui/window_menu.rs:152
 msgid "_Resize"
-msgstr "Ө_лшемін өзгерту"
+msgstr "Өлше_мін өзгерту"
 
 #: src/ui/window_menu.rs:166
 msgid "Always on _Top"
@@ -92,7 +95,7 @@ msgstr "Басқа терезелермен _бір деңгейде"
 
 #: src/ui/window_menu.rs:197
 msgid "Always _Below Other Windows"
-msgstr "Басқа терезелердің арт_ында"
+msgstr "Әрқашан басқа терезелердің арт_ында"
 
 #: src/ui/window_menu.rs:215
 msgid "Roll Window Up"
@@ -100,7 +103,7 @@ msgstr "Терезені атау жолағына жинау"
 
 #: src/ui/window_menu.rs:216
 msgid "Roll Window Down"
-msgstr "Терезені атау жолағынан қайтару"
+msgstr "Терезені атау жолағынан жаю"
 
 #: src/ui/window_menu.rs:239
 msgid "_Fullscreen"
@@ -108,7 +111,7 @@ msgstr "Т_олық экранға"
 
 #: src/ui/window_menu.rs:240
 msgid "Un_fullscreen"
-msgstr "Толық экраннан _шығу"
+msgstr "Т_олық экраннан шығу"
 
 #: src/ui/window_menu.rs:255
 msgid "Always on _Visible Workspace"
@@ -128,11 +131,11 @@ msgstr "Оң жақтағы монитор"
 
 #: src/ui/window_menu.rs:295
 msgid "Monitor Up"
-msgstr "Жоғарыдағы монитор"
+msgstr "Жоғарғы монитор"
 
 #: src/ui/window_menu.rs:296
 msgid "Monitor Down"
-msgstr "Төмендегі монитор"
+msgstr "Төменгі монитор"
 
 #: src/ui/window_menu.rs:322
 msgid "_Close"

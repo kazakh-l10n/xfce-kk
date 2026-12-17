@@ -7,13 +7,12 @@
 # Nick Schermer <nick@xfce.org>, 2022
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
 # 
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-windowck-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-11-11 01:01+0100\n"
-"PO-Revision-Date: 2022-04-20 11:58+0000\n"
+"PO-Revision-Date: 2026-12-17 14:01+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -41,7 +40,7 @@ msgstr "_Жабу"
 #: common/wck-plugin.c:258
 #, c-format
 msgid "Unable to open the following url: %s"
-msgstr "Келесі url-ды ашу мүмкін емес: %s"
+msgstr "Мына URL адресін ашу мүмкін емес: %s"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.c:335
 msgid "Directory"
@@ -55,7 +54,7 @@ msgstr "Қолдануға жарамды темалар"
 #: panel-plugin/menu/wckmenu-dialogs.glade:32
 #: panel-plugin/title/wcktitle-dialogs.glade:66
 msgid "Control maximized windows."
-msgstr "Максималды етілген терезелерді басқару."
+msgstr "Жайып ашылған терезелерді басқару."
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:46
 #: panel-plugin/menu/wckmenu-dialogs.glade:46
@@ -75,17 +74,17 @@ msgstr "Жұмыс үстеліндегі жабу батырмасын шерт
 #: panel-plugin/menu/wckmenu-dialogs.glade:75
 #: panel-plugin/title/wcktitle-dialogs.glade:109
 msgid "Ignore Windows from other monitors"
-msgstr "Басқа мониторлардан терезелерді елемеу"
+msgstr "Басқа мониторлардағы терезелерді елемеу"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:94
 #: panel-plugin/menu/wckmenu-dialogs.glade:93
 #: panel-plugin/title/wcktitle-dialogs.glade:127
 msgid "<b>Behaviour</b>"
-msgstr "<b>Мінез-құлығы</b>"
+msgstr "<b>Жұмыс тәртібі</b>"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:123
 msgid "Get in sync with the window manager theme."
-msgstr "Терезелер басқарушысы темасымен синхронды болу."
+msgstr "Терезелер басқарушысының темасымен синхрондау."
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:167
 msgid "Button layout:"
@@ -97,23 +96,23 @@ msgid ""
 "Example: [HMC]\n"
 "H=Hide, M=Maximize/unMaximize, C=Close"
 msgstr ""
-"Батырмалар id-рін керек ретпен орналастырыңыз.\n"
+"Батырма идентификаторларын қалаған ретпен орналастырыңыз.\n"
 "Мысалы: [HMC]\n"
-"H=Жасыру, M=Максималды/Максималды емес қылу, C=Жабу"
+"H=Жасыру, M=Жайып ашу/Бастапқы өлшеміне келтіру, C=Жабу"
 
 #: panel-plugin/buttons/wckbuttons-dialogs.glade:209
 #: panel-plugin/menu/wckmenu-dialogs.glade:141
 #: panel-plugin/title/wcktitle-dialogs.glade:441
 msgid "<b>Appearance</b>"
-msgstr "<b>Сыртқы түрі</b>"
+msgstr "<b>Сыртқы көрініс</b>"
 
 #: panel-plugin/buttons/wckbuttons.desktop.in:5
 msgid "Window Header - Buttons"
-msgstr "Терезе тақырыптамасы - Батырмалар"
+msgstr "Терезенің атау жолағы — Батырмалар"
 
 #: panel-plugin/buttons/wckbuttons.desktop.in:6
 msgid "Put the maximized window buttons on the panel."
-msgstr "Максималды етілген терезе батырмаларын панельге орналастыру."
+msgstr "Жайып ашылған терезенің батырмаларын панельге орналастыру."
 
 #: panel-plugin/menu/wckmenu-dialogs.glade:61
 #: panel-plugin/title/wcktitle-dialogs.glade:95
@@ -126,11 +125,11 @@ msgstr "Терезе таңбашасын көрсету."
 
 #: panel-plugin/menu/wckmenu.desktop.in:5
 msgid "Window Header - Menu"
-msgstr "Терезе тақырыптамасы - Мәзір"
+msgstr "Терезенің атау жолағы — Мәзір"
 
 #: panel-plugin/menu/wckmenu.desktop.in:6
 msgid "Put the maximized window menu on the panel."
-msgstr "Максималды етілген терезе мәзірін панельге орналастыру."
+msgstr "Жайып ашылған терезенің мәзірін панельге орналастыру."
 
 #: panel-plugin/title/wcktitle-dialogs.glade:12
 msgid "at most"
@@ -138,7 +137,7 @@ msgstr "ең көп болғанда"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:15
 msgid "fixed to"
-msgstr "шамасы тура келесідей"
+msgstr "бекітілген өлшем"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:18
 msgid "expand"
@@ -166,7 +165,7 @@ msgstr "таңба"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:244
 msgid "Padding:"
-msgstr "Шегіну:"
+msgstr "Ішкі шегініс:"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:274
 msgid "pixels"
@@ -182,15 +181,15 @@ msgstr "Атауды екі жолда көрсету"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:323
 msgid "Sync the font with the window manager."
-msgstr "Терезелер басқарушысы қарібімен синхронды болу."
+msgstr "Қаріпті терезелер басқарушысымен синхрондау."
 
 #: panel-plugin/title/wcktitle-dialogs.glade:347
 msgid "Title font:"
-msgstr "Атау қарібі:"
+msgstr "Атау қарпі:"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:375
 msgid "Subtitle font:"
-msgstr "Қосымша атау қарібі:"
+msgstr "Қосымша атау қарпі:"
 
 #: panel-plugin/title/wcktitle-dialogs.glade:403
 msgid "Alignment:"
@@ -198,8 +197,8 @@ msgstr "Туралау:"
 
 #: panel-plugin/title/wcktitle.desktop.in:5
 msgid "Window Header - Title"
-msgstr "Терезе тақырыптамасы - Атауы"
+msgstr "Терезенің атау жолағы — Атау"
 
 #: panel-plugin/title/wcktitle.desktop.in:6
 msgid "Put the maximized window title on the panel."
-msgstr "Максималды етілген терезе атауын панельге орналастыру."
+msgstr "Жайып ашылған терезенің атауын панельге орналастыру."

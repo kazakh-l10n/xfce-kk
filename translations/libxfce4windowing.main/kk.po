@@ -6,13 +6,12 @@
 # Translators:
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
 # 
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: libxfce4windowing.main\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-12-06 00:46+0100\n"
-"PO-Revision-Date: 2022-12-22 11:42+0000\n"
+"PO-Revision-Date: 2026-12-17 14:01+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -23,11 +22,12 @@ msgstr ""
 
 #: libxfce4windowing/xfw-wnck-icon.c:211
 msgid "The provided window does not have a _NET_WM_ICON or WMHints icon"
-msgstr "Ұсынылған терезеде _NET_WM_ICON немесе WMHints таңбашалары жоқ"
+msgstr ""
+"Көрсетілген терезеде _NET_WM_ICON таңбашасы да, WMHints таңбашасы да жоқ"
 
 #: libxfce4windowing/xfw-wnck-icon.c:500
 msgid "Failed to find or load an icon for the window"
-msgstr "Терезе үшін таңбашаны табу немесе жүктеу сәтсіз аяқталды"
+msgstr "Терезе таңбашасын табу немесе жүктеу сәтсіз аяқталды"
 
 #: libxfce4windowing/xfw-workspace-dummy.c:147
 msgid "Workspace 0"
@@ -41,11 +41,11 @@ msgstr "Жұмыс орны %d"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:207
 msgid "_Move"
-msgstr "_Жылжыту"
+msgstr "Жылж_ыту"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:212
 msgid "_Resize"
-msgstr "Өлшемін өзге_рту"
+msgstr "Өлше_мін өзгерту"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:220
 msgid "Always on _Top"
@@ -69,19 +69,19 @@ msgstr "_Оң жақтағы жұмыс орнына жылжыту"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:253
 msgid "Move to Workspace _Up"
-msgstr "_Жоғарғы жақтағы жұмыс орнына жылжыту"
+msgstr "Жоғарғы жұмыс о_рнына жылжыту"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:262
 msgid "Move to Workspace _Down"
-msgstr "_Төменгі жақтағы жұмыс орнына жылжыту"
+msgstr "Төме_нгі жұмыс орнына жылжыту"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:271
 msgid "Move to Another _Workspace"
-msgstr "Басқа _жұмыс орнына жылжыту"
+msgstr "Ба_сқа жұмыс орнына жылжыту"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:280
 msgid "_Close"
-msgstr "_Жабу"
+msgstr "Жаб_у"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:448
 #, c-format
@@ -90,82 +90,82 @@ msgstr "Жұмыс орны _%d"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:505
 msgid "Mi_nimize"
-msgstr "Ми_нималды қылу"
+msgstr "Қа_йыру"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:505
 msgid "Unmi_nimize"
-msgstr "Ми_нималды емес қылу"
+msgstr "Қайырылған терезені қал_пына келтіру"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:510
 msgid "Ma_ximize"
-msgstr "Ма_ксималды қылу"
+msgstr "Жайып а_шу"
 
 #: libxfce4windowingui/xfw-window-action-menu.c:510
 msgid "Unma_ximize"
-msgstr "Ма_ксималды емес қылу"
+msgstr "Бастапқы өлшеміне келті_ру"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:446
 #, c-format
 msgid "Group %u, Workspace %u"
-msgstr ""
+msgstr "Топ %u, жұмыс орны %u"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:448
 #, c-format
 msgid "Workspace %u"
-msgstr ""
+msgstr "Жұмыс орны %u"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:567
 #: libxfce4windowingui/xfw-window-list-menu.c:570
 #, c-format
 msgid "Do you really want to remove workspace %d?"
-msgstr ""
+msgstr "№%d жұмыс орнын өшіру керек пе?"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:568
 #, c-format
 msgid "You are currently on workspace %d."
-msgstr ""
+msgstr "Қазір №%d жұмыс орнындасыз."
 
 #: libxfce4windowingui/xfw-window-list-menu.c:576
 #: libxfce4windowingui/xfw-window-list-menu.c:579
 #, c-format
 msgid "Do you really want to remove workspace '%s'?"
-msgstr ""
+msgstr "«%s» жұмыс орнын өшіру керек пе?"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:577
 #, c-format
 msgid "You are currently on workspace '%s'."
-msgstr ""
+msgstr "Қазір «%s» жұмыс орнындасыз."
 
 #: libxfce4windowingui/xfw-window-list-menu.c:585
 msgid "Remove Workspace"
-msgstr ""
+msgstr "Жұмыс орнын өшіру"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:588
 msgid "_Remove"
-msgstr ""
+msgstr "Өші_ру"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:590
 msgid "_Cancel"
-msgstr ""
+msgstr "Ба_с тарту"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:655
 msgid "(Unnamed window)"
-msgstr ""
+msgstr "(Атаусыз терезе)"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:820
 msgid "Urgent Windows"
-msgstr ""
+msgstr "Назар аударуды қажет ететін терезелер"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:847
 msgid "_Add Workspace"
-msgstr ""
+msgstr "Жұмыс орнын қ_осу"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:867
 #, c-format
 msgid "_Remove Workspace %d"
-msgstr ""
+msgstr "№%d жұмыс орнын өші_ру"
 
 #: libxfce4windowingui/xfw-window-list-menu.c:869
 #, c-format
 msgid "_Remove Workspace \"%s\""
-msgstr ""
+msgstr "«%s» жұмыс орнын өші_ру"

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2024-12-23 12:52+0100\n"
-"PO-Revision-Date: 2013-07-03 19:00+0000\n"
+"PO-Revision-Date: 2026-12-17 14:01+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-panel-plugins/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -67,7 +67,7 @@ msgstr "_Жабу"
 
 #: panel-plugin/fsguard.c:677
 msgid "Configuration"
-msgstr "Баптаулар"
+msgstr "Конфигурация"
 
 #: panel-plugin/fsguard.c:684
 msgid "Mount point"
@@ -79,7 +79,7 @@ msgstr "Ескерту шегі (%)"
 
 #: panel-plugin/fsguard.c:701
 msgid "Urgent limit (%)"
-msgstr "Қатаң шегі (%)"
+msgstr "Шұғыл ескерту шегі (%)"
 
 #: panel-plugin/fsguard.c:725
 msgid "User Interface"
@@ -95,12 +95,12 @@ msgstr "Өлшемін көрсету"
 
 #: panel-plugin/fsguard.c:747
 msgid "Display meter"
-msgstr "Индикатор"
+msgstr "Индикаторды көрсету"
 
 #: panel-plugin/fsguard.c:751
 msgid "Display button"
-msgstr "Батырмасын көрсету"
+msgstr "Батырманы көрсету"
 
 #: panel-plugin/fsguard.desktop.in:6
 msgid "Monitor free disk space"
-msgstr "Дисктегі бос орынды бақылау"
+msgstr "Дискідегі бос орынды бақылау"

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-07-18 11:08+0200\n"
-"PO-Revision-Date: 2013-07-03 19:27+0000\n"
+"PO-Revision-Date: 2026-12-17 14:01+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-panel-plugins/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr ""
 
 #: panel-plugin/wavelan.c:255 panel-plugin/wi_common.c:35
 msgid "No carrier signal"
-msgstr "Сигналдың тасушысы жоқ"
+msgstr "Тасымалдаушы сигнал жоқ"
 
 #. Translators: net_name: quality quality_unit at rate Mb/s
 #: panel-plugin/wavelan.c:277
@@ -44,7 +44,10 @@ msgid ""
 "<big><b>Failed to execute command \"%s\".</b></big>\n"
 "\n"
 "%s"
-msgstr "<big><b>\"%s\" командасын жөнелту қатесі.</b></big>\n\n%s"
+msgstr ""
+"<big><b>«%s» командасын орындау сәтсіз аяқталды.</b></big>\n"
+"\n"
+"%s"
 
 #: panel-plugin/wavelan.c:443
 msgid "Error"
@@ -68,11 +71,11 @@ msgstr "Интерфейс"
 
 #: panel-plugin/wavelan.c:742
 msgid "_Autohide when offline"
-msgstr "Желі ж_оқ кезде автожасыру"
+msgstr "Желі ж_оқ кезде автоматты түрде жасыру"
 
 #: panel-plugin/wavelan.c:752
 msgid "Autohide when no _hardware present"
-msgstr "Құр_ылғылар жоқ кезде автожасыру"
+msgstr "Құр_ылғы жоқ кезде автоматты түрде жасыру"
 
 #: panel-plugin/wavelan.c:764
 msgid ""
@@ -86,7 +89,7 @@ msgstr "_Таңбашаны көрсету"
 
 #: panel-plugin/wavelan.c:784
 msgid "Show signal _bar"
-msgstr "Сигнал _бағанын көрсету"
+msgstr "Сигнал _жолағын көрсету"
 
 #: panel-plugin/wavelan.c:795
 msgid "Enable sig_nal quality colors"
@@ -94,7 +97,7 @@ msgstr "Сиг_нал сапасының түстерін іске қосу"
 
 #: panel-plugin/wavelan.c:806
 msgid "Wifi Manager Command"
-msgstr "Wifi басқарушысының командасы"
+msgstr "Wi-Fi басқарушысының командасы"
 
 #: panel-plugin/wavelan.c:836 panel-plugin/wavelan.desktop.in:6
 msgid "View the status of a wireless network"

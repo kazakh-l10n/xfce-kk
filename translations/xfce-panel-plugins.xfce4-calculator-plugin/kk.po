@@ -7,13 +7,12 @@
 # Nick Schermer <nick@xfce.org>, 2019
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
 # 
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-calculator-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-07-18 11:05+0200\n"
-"PO-Revision-Date: 2019-01-14 12:47+0000\n"
+"PO-Revision-Date: 2026-12-17 14:01+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -29,7 +28,7 @@ msgstr "Калькулятор қатесі: %s"
 
 #: panel-plugin/calculator.c:234
 msgid " Calc:"
-msgstr " Санау:"
+msgstr " Есептеу:"
 
 #: panel-plugin/calculator.c:400
 msgid "Calculator Plugin"
@@ -42,7 +41,7 @@ msgstr "_Жабу"
 #. Appearance
 #: panel-plugin/calculator.c:423
 msgid "Appearance"
-msgstr "Сыртқы түрі"
+msgstr "Сыртқы көрініс"
 
 #: panel-plugin/calculator.c:433
 msgid "Width (in chars):"
@@ -51,7 +50,7 @@ msgstr "Ені (таңбамен):"
 #. History
 #: panel-plugin/calculator.c:446
 msgid "History"
-msgstr "Тарихы"
+msgstr "Тарих"
 
 #: panel-plugin/calculator.c:456
 msgid "Size:"
@@ -60,7 +59,7 @@ msgstr "Өлшемі:"
 #. Behavior
 #: panel-plugin/calculator.c:467
 msgid "Behavior"
-msgstr "Мінез-құлығы"
+msgstr "Жұмыс тәртібі"
 
 #: panel-plugin/calculator.c:473
 msgid "Do not move cursor after calculation"
@@ -72,16 +71,16 @@ msgstr "Xfce панеліне арналған калькулятор"
 
 #: panel-plugin/calculator.c:542
 msgid "Trigonometrics use degrees"
-msgstr "Тригонометрия градустарды қолданады"
+msgstr "Тригонометриялық функциялар градусты қолданады"
 
 #: panel-plugin/calculator.c:545
 msgid "Trigonometrics use radians"
-msgstr "Тригонометрия радиандарды қолданады"
+msgstr "Тригонометриялық функциялар радианды қолданады"
 
 #. Add checkbox to enable hexadecimal output
 #: panel-plugin/calculator.c:565
 msgid "Hexadecimal output"
-msgstr "Он алтылық шығыс"
+msgstr "Он алтылық пішімдегі шығыс"
 
 #: panel-plugin/calculator.desktop.in:5
 msgid "Calculator"

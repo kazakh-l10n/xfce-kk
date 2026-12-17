@@ -7,13 +7,12 @@
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2022
 # Xfce Bot <transifex@xfce.org>, 2025
 # 
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-stopwatch-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-07-18 11:08+0200\n"
-"PO-Revision-Date: 2020-06-09 21:59+0000\n"
+"PO-Revision-Date: 2026-12-17 14:01+0000\n"
 "Last-Translator: Xfce Bot <transifex@xfce.org>, 2025\n"
 "Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -25,12 +24,12 @@ msgstr ""
 #: panel-plugin/stopwatch.c:241
 #: panel-plugin/xfce4-stopwatch-plugin.desktop.in:5
 msgid "Time yourself"
-msgstr "Уақытыңызды өлшеңіз"
+msgstr "Уақытты өлшеу"
 
 #: panel-plugin/stopwatch.c:258
 msgid "Reset"
-msgstr "Тастау"
+msgstr "Бастапқы күйге келтіру"
 
 #: panel-plugin/xfce4-stopwatch-plugin.desktop.in:4
 msgid "Stopwatch"
-msgstr "Секундтар өлшегіші"
+msgstr "Секунд өлшегіші"
