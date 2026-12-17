@@ -1,0 +1,813 @@
+[main]
+host = https://app.transifex.com
+
+[o:xfce:p:exo:r:master]
+file_filter            = translations/exo.master/<lang>.po
+source_file            = translations/exo.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:garcon:r:master]
+file_filter            = translations/garcon.master/<lang>.po
+source_file            = translations/garcon.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:libxfce4ui:r:master]
+file_filter            = translations/libxfce4ui.master/<lang>.po
+source_file            = translations/libxfce4ui.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:libxfce4ui:r:xfce-4-20]
+file_filter            = translations/libxfce4ui.xfce-4-20/<lang>.po
+source_file            = translations/libxfce4ui.xfce-4-20/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce-4-20
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:libxfce4util:r:libxfce4util]
+file_filter            = translations/libxfce4util.libxfce4util/<lang>.po
+source_file            = translations/libxfce4util.libxfce4util/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = libxfce4util
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:libxfce4util:r:master]
+file_filter            = translations/libxfce4util.master/<lang>.po
+source_file            = translations/libxfce4util.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:libxfce4windowing:r:main]
+file_filter            = translations/libxfce4windowing.main/<lang>.po
+source_file            = translations/libxfce4windowing.main/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = main
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:thunar-plugins:r:thunar-archive-plugin]
+file_filter            = translations/thunar-plugins.thunar-archive-plugin/<lang>.po
+source_file            = translations/thunar-plugins.thunar-archive-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = thunar-archive-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:thunar-plugins:r:thunar-disk-usage-plugin]
+file_filter            = translations/thunar-plugins.thunar-disk-usage-plugin/<lang>.po
+source_file            = translations/thunar-plugins.thunar-disk-usage-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = thunar-disk-usage-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:thunar-plugins:r:thunar-media-tags-plugin]
+file_filter            = translations/thunar-plugins.thunar-media-tags-plugin/<lang>.po
+source_file            = translations/thunar-plugins.thunar-media-tags-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = thunar-media-tags-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:thunar-plugins:r:thunar-shares-plugin]
+file_filter            = translations/thunar-plugins.thunar-shares-plugin/<lang>.po
+source_file            = translations/thunar-plugins.thunar-shares-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = thunar-shares-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:thunar-plugins:r:thunar-vcs-plugin]
+file_filter            = translations/thunar-plugins.thunar-vcs-plugin/<lang>.po
+source_file            = translations/thunar-plugins.thunar-vcs-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = thunar-vcs-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:thunar-volman:r:master]
+file_filter            = translations/thunar-volman.master/<lang>.po
+source_file            = translations/thunar-volman.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:thunar:r:master]
+file_filter            = translations/thunar.master/<lang>.po
+source_file            = translations/thunar.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:thunar:r:xfce-4-20]
+file_filter            = translations/thunar.xfce-4-20/<lang>.po
+source_file            = translations/thunar.xfce-4-20/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce-4-20
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:tumbler:r:master]
+file_filter            = translations/tumbler.master/<lang>.po
+source_file            = translations/tumbler.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:catfish]
+file_filter            = translations/xfce-apps.catfish/<lang>.po
+source_file            = translations/xfce-apps.catfish/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = catfish
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:gigolo]
+file_filter            = translations/xfce-apps.gigolo/<lang>.po
+source_file            = translations/xfce-apps.gigolo/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = gigolo
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:mousepad]
+file_filter            = translations/xfce-apps.mousepad/<lang>.po
+source_file            = translations/xfce-apps.mousepad/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = mousepad
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:orage]
+file_filter            = translations/xfce-apps.orage/<lang>.po
+source_file            = translations/xfce-apps.orage/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = orage
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:parole]
+file_filter            = translations/xfce-apps.parole/<lang>.po
+source_file            = translations/xfce-apps.parole/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = parole
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:ristretto]
+file_filter            = translations/xfce-apps.ristretto/<lang>.po
+source_file            = translations/xfce-apps.ristretto/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = ristretto
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfburn]
+file_filter            = translations/xfce-apps.xfburn/<lang>.po
+source_file            = translations/xfce-apps.xfburn/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfburn
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfce4-dict]
+file_filter            = translations/xfce-apps.xfce4-dict/<lang>.po
+source_file            = translations/xfce-apps.xfce4-dict/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-dict
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfce4-mixer]
+file_filter            = translations/xfce-apps.xfce4-mixer/<lang>.po
+source_file            = translations/xfce-apps.xfce4-mixer/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-mixer
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfce4-notifyd]
+file_filter            = translations/xfce-apps.xfce4-notifyd/<lang>.po
+source_file            = translations/xfce-apps.xfce4-notifyd/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-notifyd
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfce4-panel-profiles]
+file_filter            = translations/xfce-apps.xfce4-panel-profiles/<lang>.po
+source_file            = translations/xfce-apps.xfce4-panel-profiles/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-panel-profiles
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfce4-screensaver]
+file_filter            = translations/xfce-apps.xfce4-screensaver/<lang>.po
+source_file            = translations/xfce-apps.xfce4-screensaver/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-screensaver
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfce4-screenshooter]
+file_filter            = translations/xfce-apps.xfce4-screenshooter/<lang>.po
+source_file            = translations/xfce-apps.xfce4-screenshooter/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-screenshooter
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfce4-taskmanager]
+file_filter            = translations/xfce-apps.xfce4-taskmanager/<lang>.po
+source_file            = translations/xfce-apps.xfce4-taskmanager/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-taskmanager
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfce4-terminal]
+file_filter            = translations/xfce-apps.xfce4-terminal/<lang>.po
+source_file            = translations/xfce-apps.xfce4-terminal/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-terminal
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfce4-volumed-pulse]
+file_filter            = translations/xfce-apps.xfce4-volumed-pulse/<lang>.po
+source_file            = translations/xfce-apps.xfce4-volumed-pulse/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-volumed-pulse
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfdashboard]
+file_filter            = translations/xfce-apps.xfdashboard/<lang>.po
+source_file            = translations/xfce-apps.xfdashboard/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfdashboard
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-apps:r:xfmpc]
+file_filter            = translations/xfce-apps.xfmpc/<lang>.po
+source_file            = translations/xfce-apps.xfmpc/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfmpc
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-battery-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-battery-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-battery-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-battery-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-calculator-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-calculator-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-calculator-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-calculator-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-clipman-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-clipman-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-clipman-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-clipman-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-cpufreq-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-cpufreq-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-cpufreq-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-cpufreq-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-cpugraph-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-cpugraph-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-cpugraph-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-cpugraph-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-datetime-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-datetime-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-datetime-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-datetime-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-diskperf-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-diskperf-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-diskperf-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-diskperf-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-docklike-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-docklike-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-docklike-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-docklike-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-eyes-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-eyes-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-eyes-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-eyes-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-fsguard-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-fsguard-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-fsguard-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-fsguard-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-generic-slider]
+file_filter            = translations/xfce-panel-plugins.xfce4-generic-slider/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-generic-slider/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-generic-slider
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-genmon-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-genmon-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-genmon-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-genmon-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-indicator-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-indicator-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-indicator-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-indicator-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-mailwatch-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-mailwatch-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-mailwatch-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-mailwatch-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-mount-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-mount-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-mount-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-mount-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-mpc-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-mpc-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-mpc-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-mpc-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-netload-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-netload-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-netload-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-netload-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-notes-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-notes-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-notes-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-notes-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-places-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-places-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-places-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-places-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-pulseaudio-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-pulseaudio-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-pulseaudio-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = "            xfce4-pulseaudio-plugin          "
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-sample-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-sample-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-sample-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-sample-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-sensors-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-sensors-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-sensors-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-sensors-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-smartbookmark-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-smartbookmark-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-smartbookmark-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-smartbookmark-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-statusnotifier-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-statusnotifier-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-statusnotifier-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-statusnotifier-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-stopwatch-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-stopwatch-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-stopwatch-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-stopwatch-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-systemload-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-systemload-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-systemload-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-systemload-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-time-out-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-time-out-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-time-out-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-time-out-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-timer-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-timer-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-timer-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-timer-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-verve-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-verve-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-verve-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-verve-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-wavelan-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-wavelan-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-wavelan-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-wavelan-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-weather-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-weather-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-weather-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-weather-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-windowck-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-windowck-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-windowck-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-windowck-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-panel-plugins:r:xfce4-xkb-plugin]
+file_filter            = translations/xfce-panel-plugins.xfce4-xkb-plugin/<lang>.po
+source_file            = translations/xfce-panel-plugins.xfce4-xkb-plugin/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce4-xkb-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-www:r:www-content]
+file_filter            = translations/xfce-www.www-content/<lang>.po
+source_file            = translations/xfce-www.www-content/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = www-content
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce-www:r:www-strings]
+file_filter            = translations/xfce-www.www-strings/<lang>.po
+source_file            = translations/xfce-www.www-strings/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = www-strings
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce4-appfinder:r:master]
+file_filter            = translations/xfce4-appfinder.master/<lang>.po
+source_file            = translations/xfce4-appfinder.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce4-panel:r:master]
+file_filter            = translations/xfce4-panel.master/<lang>.po
+source_file            = translations/xfce4-panel.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce4-panel:r:xfce-4-20]
+file_filter            = translations/xfce4-panel.xfce-4-20/<lang>.po
+source_file            = translations/xfce4-panel.xfce-4-20/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce-4-20
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce4-power-manager:r:master]
+file_filter            = translations/xfce4-power-manager.master/<lang>.po
+source_file            = translations/xfce4-power-manager.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce4-session:r:master]
+file_filter            = translations/xfce4-session.master/<lang>.po
+source_file            = translations/xfce4-session.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce4-settings:r:master]
+file_filter            = translations/xfce4-settings.master/<lang>.po
+source_file            = translations/xfce4-settings.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfce4-settings:r:xfce-4-20]
+file_filter            = translations/xfce4-settings.xfce-4-20/<lang>.po
+source_file            = translations/xfce4-settings.xfce-4-20/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce-4-20
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfconf:r:master]
+file_filter            = translations/xfconf.master/<lang>.po
+source_file            = translations/xfconf.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfdesktop:r:master]
+file_filter            = translations/xfdesktop.master/<lang>.po
+source_file            = translations/xfdesktop.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfdesktop:r:xfce-4-20]
+file_filter            = translations/xfdesktop.xfce-4-20/<lang>.po
+source_file            = translations/xfdesktop.xfce-4-20/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = xfce-4-20
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfwl4:r:main]
+file_filter            = translations/xfwl4.main/<lang>.po
+source_file            = translations/xfwl4.main/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = main
+replace_edited_strings = false
+keep_translations      = false
+
+[o:xfce:p:xfwm4:r:master]
+file_filter            = translations/xfwm4.master/<lang>.po
+source_file            = translations/xfwm4.master/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = master
+replace_edited_strings = false
+keep_translations      = false
+

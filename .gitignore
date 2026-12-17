@@ -1,0 +1,4 @@
+.transifexrc
+.env
+tx.exe
+__pycache__/
