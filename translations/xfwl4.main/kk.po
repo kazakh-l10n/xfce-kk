@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: xfwl4\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 08:51+0000\n"
-"PO-Revision-Date: 2026-06-22 12:46+0000\n"
+"PO-Revision-Date: 2026-12-31 04:01+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -53,7 +53,7 @@ msgstr "Қолданба жауап бермейді"
 #: src/core/shell/mod.rs:708
 #, rust-format
 msgid "Window \"{0}\" might be busy and is not responding."
-msgstr ""
+msgstr "«{0}» терезесі жауап бермей тұр. Ол бос емес болуы мүмкін."
 
 #: src/core/shell/mod.rs:709
 msgid "Do you want to terminate the application?"
@@ -72,7 +72,7 @@ msgstr "Мәжбүрлеп тоқтату"
 #: src/core/workspaces/manager.rs:1295
 #, rust-format
 msgid "Workspace {}"
-msgstr ""
+msgstr "Жұмыс орны {}"
 
 #: src/ui/window_menu.rs:103
 msgid "Ma_ximize"
