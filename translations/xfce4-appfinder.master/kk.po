@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce4-appfinder\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-03-04 00:54+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-02 20:40+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2013-2015,2017-2022,2024,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce4-appfinder/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -160,9 +160,7 @@ msgstr ".desktop файлын өшіру сәтсіз аяқталды"
 msgid ""
 "To unhide the item you have to manually remove the desktop file from \"%s\" "
 "or open the file in the same directory and remove the line \"%s\"."
-msgstr ""
-"Элементті қайта көрсету үшін «%s» бумасынан .desktop файлын қолмен өшіріңіз "
-"немесе осы бумадағы файлды ашып, «%s» жолын өшіріңіз."
+msgstr "Элементті қайта көрсету үшін «%s» бумасынан .desktop файлын қолмен өшіріңіз немесе осы бумадағы файлды ашып, «%s» жолын өшіріңіз."
 
 #: src/appfinder-window.c:1100 src/appfinder-window.c:1333
 msgid "_Hide"
@@ -207,9 +205,7 @@ msgstr "Барлық даналардың жұмысын аяқтау"
 
 #: src/main.c:69
 msgid "Do not try to use or become a D-Bus service"
-msgstr ""
-"D-Bus қызметін қолдануға немесе D-Bus қызметі ретінде жұмыс істеуге әрекет "
-"жасамау"
+msgstr "D-Bus қызметін қолдануға немесе D-Bus қызметі ретінде жұмыс істеуге әрекет жасамау"
 
 #: src/main.c:70
 msgid "Toggle window visibility of background service"
@@ -306,10 +302,7 @@ msgid ""
 "Instead of quitting the application when the last window is closed, keep a "
 "running instance to speed up opening new windows. You might want to disable "
 "this to reduce memory usage."
-msgstr ""
-"Жаңа терезелер жылдам ашылуы үшін соңғы терезе жабылғанда қолданба фонда "
-"жұмысын жалғастырады. Жадыны аз пайдалану үшін осы мүмкіндікті сөндіруге "
-"болады."
+msgstr "Жаңа терезелер жылдам ашылуы үшін соңғы терезе жабылғанда қолданба фонда жұмысын жалғастырады. Жадыны аз пайдалану үшін осы мүмкіндікті сөндіруге болады."
 
 #: src/appfinder-preferences.glade:237
 msgid "Single window"
@@ -329,9 +322,7 @@ msgstr "Жуырда қолданылған элементтерді бірін�
 msgid ""
 "Order items, such that items that are most recently used are always on the "
 "top."
-msgstr ""
-"Элементтерді ең соңғы қолданылғандары әрқашан тізімнің басында болатындай "
-"сұрыптау."
+msgstr "Элементтерді ең соңғы қолданылғандары әрқашан тізімнің басында болатындай сұрыптау."
 
 #: src/appfinder-preferences.glade:272
 msgid "Single-click selects and launches items"
@@ -375,8 +366,7 @@ msgstr "Терезенің безендіру элементтерін жасы�
 
 #: src/appfinder-preferences.glade:458
 msgid "Hide window decorations such as title bar and borders."
-msgstr ""
-"Терезенің атау жолағы мен жиектері сияқты безендіру элементтерін жасыру."
+msgstr "Терезенің атау жолағы мен жиектері сияқты безендіру элементтерін жасыру."
 
 #: src/appfinder-preferences.glade:473
 msgid "Show generic application _names"
@@ -424,10 +414,7 @@ msgid ""
 "If the type is set to prefix, %s will be replaced with the string after the "
 "pattern, %S with the complete entry text. For regular expressions you can "
 "use \\0 and \\<num>."
-msgstr ""
-"Префикс түрі таңдалса, %s орнына өрнектен кейінгі жол, ал %S орнына "
-"енгізілген мәтін толығымен қойылады. Тұрақты өрнектер үшін \\0 және \\<num> "
-"қолдануға болады."
+msgstr "Префикс түрі таңдалса, %s орнына өрнектен кейінгі жол, ал %S орнына енгізілген мәтін толығымен қойылады. Тұрақты өрнектер үшін \\0 және \\<num> қолдануға болады."
 
 #: src/appfinder-preferences.glade:805
 msgid "_Name:"
@@ -474,17 +461,11 @@ msgid ""
 "run;command;application;program;finder;search;launcher;everything;spotlight;sherlock;applesearch;unity"
 " dash;krunner;synapse;ulauncher;launchy;gnome "
 "do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;"
-msgstr ""
-"орындау;команда;қолданба;бағдарлама;іздеуші;іздеу;іске "
-"қосқыш;барлығы;spotlight;sherlock;applesearch;unity "
-"dash;krunner;synapse;ulauncher;launchy;gnome "
-"do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;"
+msgstr "орындау;команда;қолданба;бағдарлама;іздеуші;іздеу;іске қосқыш;барлығы;spotlight;sherlock;applesearch;unity dash;krunner;synapse;ulauncher;launchy;gnome do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;"
 
 #: data/org.xfce.xfce4-appfinder.appdata.xml.in:9
 msgid "Application to quickly run applications and commands"
-msgstr ""
-"Қолданбаларды жылдам іске қосуға және командаларды орындауға арналған "
-"қолданба"
+msgstr "Қолданбаларды жылдам іске қосуға және командаларды орындауға арналған қолданба"
 
 #: data/org.xfce.xfce4-appfinder.appdata.xml.in:13
 msgid ""
@@ -492,8 +473,4 @@ msgid ""
 "on your system and quickly execute commands. It can also be used to quickly "
 "add launchers to the Xfce Panel by dragging an item from the view and drop "
 "it on the panel."
-msgstr ""
-"Қолданбаларды іздеуші — жүйеде орнатылған қолданбаларды тауып, іске қосуға "
-"және командаларды жылдам орындауға арналған сайман. Онымен Xfce панеліне "
-"іске қосқыштарды да жылдам қосуға болады. Ол үшін элементті көріністен "
-"панельге сүйреп апарыңыз."
+msgstr "Қолданбаларды іздеуші — жүйеде орнатылған қолданбаларды тауып, іске қосуға және командаларды жылдам орындауға арналған сайман. Онымен Xfce панеліне іске қосқыштарды да жылдам қосуға болады. Ол үшін элементті көріністен панельге сүйреп апарыңыз."

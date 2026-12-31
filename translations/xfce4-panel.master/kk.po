@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce4-panel\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-10-10 00:55+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-02 20:26+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2013-2015,2017-2020,2022-2024,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce4-panel/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -26,17 +26,13 @@ msgstr "Панельде іске қосқыш жасау"
 msgid ""
 "Add a new launcher to the panel based on the information of this desktop "
 "file"
-msgstr ""
-"Осы .desktop файлындағы ақпарат негізінде панельге жаңа іске қосқыш қосу"
+msgstr "Осы .desktop файлындағы ақпарат негізінде панельге жаңа іске қосқыш қосу"
 
 #: panel-preferences.desktop.in:8
 msgid ""
 "panels;settings;preferences;taskbar;autohide;application "
 "menu;start;buttons;launcher;notification area;status;icons;plugins;"
-msgstr ""
-"панельдер;баптаулар;қалаулар;тапсырмалар панелі;автоматты жасыру;қолданбалар"
-" мәзірі;бастау;батырмалар;іске қосқыш;хабарландыру аймағы;қалып-"
-"күй;таңбашалар;плагиндер;"
+msgstr "панельдер;баптаулар;қалаулар;тапсырмалар панелі;автоматты жасыру;қолданбалар мәзірі;бастау;батырмалар;іске қосқыш;хабарландыру аймағы;қалып-күй;таңбашалар;плагиндер;"
 
 #: panel-preferences.desktop.in:15 panel/panel-window.c:3922
 msgid "Panel"
@@ -50,10 +46,7 @@ msgstr "Панельді баптау"
 msgid ""
 "panels;taskbar;autohide;application menu;start;buttons;launcher;notification"
 " area;status;icons;plugins;"
-msgstr ""
-"панельдер;тапсырмалар панелі;автоматты жасыру;қолданбалар "
-"мәзірі;бастау;батырмалар;іске қосқыш;хабарландыру аймағы;қалып-"
-"күй;таңбашалар;плагиндер;"
+msgstr "панельдер;тапсырмалар панелі;автоматты жасыру;қолданбалар мәзірі;бастау;батырмалар;іске қосқыш;хабарландыру аймағы;қалып-күй;таңбашалар;плагиндер;"
 
 #: xfce4-panel.desktop.in:12
 msgid "Xfce Panel"
@@ -63,9 +56,7 @@ msgstr "Xfce панелі"
 msgid ""
 "Panel/dock that can display application launchers, open windows, a clock, "
 "and much more"
-msgstr ""
-"Қолданбалардың іске қосқыштарын, ашық терезелерді, сағатты және басқа да "
-"элементтерді көрсете алатын панель немесе док"
+msgstr "Қолданбалардың іске қосқыштарын, ашық терезелерді, сағатты және басқа да элементтерді көрсете алатын панель немесе док"
 
 #: common/resources/panel-preferences-dialog.glade:13
 msgid "Never"
@@ -185,8 +176,7 @@ msgstr "Пане_льді құлыптау"
 #: common/resources/panel-preferences-dialog.glade:430
 msgid ""
 "Select this option to hide the handles of the panel and lock its position."
-msgstr ""
-"Панельдің тұтқаларын жасырып, орнын құлыптау үшін осы опцияны таңдаңыз."
+msgstr "Панельдің тұтқаларын жасырып, орнын құлыптау үшін осы опцияны таңдаңыз."
 
 #: common/resources/panel-preferences-dialog.glade:443
 msgid "_Reserve space on screen edges for the panel"
@@ -197,10 +187,7 @@ msgid ""
 "Select this option if you don't want maximized windows to overlap the panel "
 "area. This only works when the panel is attached to a screen edge and "
 "autohide is disabled."
-msgstr ""
-"Барынша үлкейтілген терезелер панельді жауып қалмауы үшін осы опцияны "
-"таңдаңыз. Бұл мүмкіндік панель экран жиегіне бекітілгенде және автоматты "
-"жасыру сөндірулі болғанда ғана жұмыс істейді."
+msgstr "Барынша үлкейтілген терезелер панельді жауып қалмауы үшін осы опцияны таңдаңыз. Бұл мүмкіндік панель экран жиегіне бекітілгенде және автоматты жасыру сөндірулі болғанда ғана жұмыс істейді."
 
 #: common/resources/panel-preferences-dialog.glade:460
 msgid "_Keep panel below windows"
@@ -210,9 +197,7 @@ msgstr "Панельді терезелердің астында ұ_стау"
 msgid ""
 "Select this option if you want windows to cover the panel. When autohide is "
 "enabled, panel is always on top."
-msgstr ""
-"Терезелер панельді жауып тұруы үшін осы опцияны таңдаңыз. Автоматты жасыру "
-"қосулы болса, панель әрқашан терезелердің үстінде тұрады."
+msgstr "Терезелер панельді жауып тұруы үшін осы опцияны таңдаңыз. Автоматты жасыру қосулы болса, панель әрқашан терезелердің үстінде тұрады."
 
 #: common/resources/panel-preferences-dialog.glade:485
 msgid "Au_tomatically hide the panel:"
@@ -252,9 +237,7 @@ msgstr "Панельдің ұзындығын автоматты түрде ар
 msgid ""
 "Select this option to automatically increase the length of the panel if the "
 "plugins request more space."
-msgstr ""
-"Плагиндерге көбірек орын қажет болғанда панельдің ұзындығы автоматты түрде "
-"артуы үшін осы опцияны таңдаңыз."
+msgstr "Плагиндерге көбірек орын қажет болғанда панельдің ұзындығы автоматты түрде артуы үшін осы опцияны таңдаңыз."
 
 #: common/resources/panel-preferences-dialog.glade:719
 msgid "D_isplay"
@@ -313,9 +296,7 @@ msgstr "Баптау..."
 msgid ""
 "<b>Compositing is currently disabled</b>\n"
 "Enable compositing in the window manager for opacity settings in the panel."
-msgstr ""
-"<b>Композитинг қазір сөндірулі</b>\n"
-"Панельдің мөлдір еместігін баптау үшін терезелер басқарушысында композитингті іске қосыңыз."
+msgstr "<b>Композитинг қазір сөндірулі</b>\nПанельдің мөлдір еместігін баптау үшін терезелер басқарушысында композитингті іске қосыңыз."
 
 #. I18N: label for the enter transparency slider
 #: common/resources/panel-preferences-dialog.glade:1113
@@ -331,9 +312,7 @@ msgstr "Курсор панельден шыққанд_а:"
 msgid ""
 "Transparency when the pointer is not hovering over the panel, with 0 being "
 "fully transparent and 100 fully opaque."
-msgstr ""
-"Курсор панельдің үстінде болмаған кездегі мөлдірлік деңгейі. 0 — толық "
-"мөлдір, 100 — мүлдем мөлдір емес."
+msgstr "Курсор панельдің үстінде болмаған кездегі мөлдірлік деңгейі. 0 — толық мөлдір, 100 — мүлдем мөлдір емес."
 
 #: common/resources/panel-preferences-dialog.glade:1180
 msgid "Appeara_nce"
@@ -401,9 +380,7 @@ msgstr "Ра_стау сұхбат терезесін көрсету"
 #: common/resources/actions-dialog.glade:338
 msgid ""
 "Show a confirmation dialog with a 30 second timeout for some of the actions."
-msgstr ""
-"Кейбір әрекеттер үшін 30 секунд ішінде жауап беруге болатын растау сұхбат "
-"терезесін көрсету."
+msgstr "Кейбір әрекеттер үшін 30 секунд ішінде жауап беруге болатын растау сұхбат терезесін көрсету."
 
 #: common/resources/actions-dialog.glade:354
 msgid "_Actions"
@@ -447,9 +424,7 @@ msgstr "Қолданбалардың жалпы а_тауларын көрсет
 msgid ""
 "Select this option to show the generic application name in the menu, for "
 "example \"File Manager\" instead of \"Thunar\""
-msgstr ""
-"Мәзірде қолданбаның жалпы атауын көрсету үшін осы опцияны таңдаңыз. Мысалы, "
-"«Thunar» орнына «Файл басқарушысы» көрсетіледі"
+msgstr "Мәзірде қолданбаның жалпы атауын көрсету үшін осы опцияны таңдаңыз. Мысалы, «Thunar» орнына «Файл басқарушысы» көрсетіледі"
 
 #: common/resources/applicationsmenu-dialog.glade:229
 #: common/resources/clock-dialog.glade:418
@@ -540,10 +515,7 @@ msgstr "Сағат"
 msgid ""
 "Name of a timezone corresponding a file in the zoneinfo database, for "
 "example \"America/New_York\". Leave empty to use the localtime."
-msgstr ""
-"zoneinfo дерекқорындағы файлға сәйкес келетін уақыт белдеуінің атауы, "
-"мысалы, «America/New_York». Жергілікті уақытты пайдалану үшін бос "
-"қалдырыңыз."
+msgstr "zoneinfo дерекқорындағы файлға сәйкес келетін уақыт белдеуінің атауы, мысалы, «America/New_York». Жергілікті уақытты пайдалану үшін бос қалдырыңыз."
 
 #: common/resources/clock-dialog.glade:183
 msgid "Time_zone:"
@@ -553,9 +525,7 @@ msgstr "Уақыт _белдеуі:"
 msgid ""
 "Command to start on right-click \"Time settings\" menu item. Default is "
 "\"time-admin\"."
-msgstr ""
-"Тышқанның оң жақ батырмасымен ашылатын мәзірден «Уақыт баптаулары» тармағын "
-"таңдағанда орындалатын команда. Бастапқы мәні — «time-admin»."
+msgstr "Тышқанның оң жақ батырмасымен ашылатын мәзірден «Уақыт баптаулары» тармағын таңдағанда орындалатын команда. Бастапқы мәні — «time-admin»."
 
 #: common/resources/clock-dialog.glade:211
 msgid "Configuration tool:"
@@ -569,9 +539,7 @@ msgstr "Уақыт баптаулары"
 msgid ""
 "If set, this command is run when the plugin is left-clicked, instead of "
 "displaying the default calendar."
-msgstr ""
-"Команда көрсетілсе, плагинді тышқанның сол жақ батырмасымен шерткенде "
-"бастапқы күнтізбенің орнына осы команда орындалады."
+msgstr "Команда көрсетілсе, плагинді тышқанның сол жақ батырмасымен шерткенде бастапқы күнтізбенің орнына осы команда орындалады."
 
 #: common/resources/clock-dialog.glade:274
 msgid "Co_mmand:"
@@ -593,10 +561,7 @@ msgid ""
 "example, %Y will be substituted with the year, %m with the month and %d with"
 " the day. Similarly, <b></b> tags will make the text bold. See the \"Help\" "
 "page for additional information."
-msgstr ""
-"Бұл пішім панельде күн мен уақыттың қалай көрсетілетінін анықтайды. Мысалы, "
-"%Y орнына жыл, %m орнына ай, ал %d орнына күн қойылады. <b></b> тегтері "
-"мәтінді жуан қаріппен көрсетеді. Қосымша ақпаратты «Көмек» бетінен қараңыз."
+msgstr "Бұл пішім панельде күн мен уақыттың қалай көрсетілетінін анықтайды. Мысалы, %Y орнына жыл, %m орнына ай, ал %d орнына күн қойылады. <b></b> тегтері мәтінді жуан қаріппен көрсетеді. Қосымша ақпаратты «Көмек» бетінен қараңыз."
 
 #: common/resources/clock-dialog.glade:371
 msgid "_Tooltip format:"
@@ -658,11 +623,7 @@ msgid ""
 "example, %Y will be substituted with the year, %m with the month and %d with"
 " the day. Similarly, &lt;b&gt;&lt;/b&gt; tags will make the text bold. See "
 "the &quot;Help&quot; page for additional information."
-msgstr ""
-"Бұл пішім панельде күн мен уақыттың қалай көрсетілетінін анықтайды. Мысалы, "
-"%Y орнына жыл, %m орнына ай, ал %d орнына күн қойылады. &lt;b&gt;&lt;/b&gt; "
-"тегтері мәтінді жуан қаріппен көрсетеді. Қосымша ақпаратты &quot;Көмек&quot;"
-" бетінен қараңыз."
+msgstr "Бұл пішім панельде күн мен уақыттың қалай көрсетілетінін анықтайды. Мысалы, %Y орнына жыл, %m орнына ай, ал %d орнына күн қойылады. &lt;b&gt;&lt;/b&gt; тегтері мәтінді жуан қаріппен көрсетеді. Қосымша ақпаратты &quot;Көмек&quot; бетінен қараңыз."
 
 #: common/resources/clock-dialog.glade:712
 msgid "Date"
@@ -739,10 +700,7 @@ msgid ""
 "Enter a list of patterns that will be used to determine which files are "
 "visible in a directory. If you specify more than one pattern here, the list "
 "items must be separated with semicolons (e.g. *.txt;*.doc)."
-msgstr ""
-"Бумада қай файлдар көрсетілетінін анықтайтын үлгілер тізімін енгізіңіз. "
-"Бірнеше үлгі енгізсеңіз, оларды нүктелі үтірмен бөліңіз (мысалы, "
-"*.txt;*.doc)."
+msgstr "Бумада қай файлдар көрсетілетінін анықтайтын үлгілер тізімін енгізіңіз. Бірнеше үлгі енгізсеңіз, оларды нүктелі үтірмен бөліңіз (мысалы, *.txt;*.doc)."
 
 #: common/resources/directorymenu-dialog.glade:395
 msgid "_File Pattern:"
@@ -808,9 +766,7 @@ msgstr "Қалқымалы кеңестерді сөн_діру"
 msgid ""
 "Select this option to disable the tooltips when moving over the panel button"
 " or menu items."
-msgstr ""
-"Курсорды панель батырмасына немесе мәзір элементіне апарғанда қалқымалы "
-"кеңестер көрсетілмеуі үшін осы опцияны таңдаңыз."
+msgstr "Курсорды панель батырмасына немесе мәзір элементіне апарғанда қалқымалы кеңестер көрсетілмеуі үшін осы опцияны таңдаңыз."
 
 #: common/resources/launcher-dialog.glade:337
 msgid "Show _label instead of icon"
@@ -923,8 +879,7 @@ msgstr "Бел_гілі элементтер тізімін тазарту"
 
 #: common/resources/sn-dialog.glade:84
 msgid "Resets the list of items and their visibility settings"
-msgstr ""
-"Элементтер тізімі мен олардың көріну баптауларын бастапқы күйге келтіреді"
+msgstr "Элементтер тізімі мен олардың көріну баптауларын бастапқы күйге келтіреді"
 
 #: common/resources/sn-dialog.glade:144
 msgid "_Fixed icon size (pixels):"
@@ -952,8 +907,7 @@ msgstr "Элементтерді бастапқыда жас_ыру"
 
 #: common/resources/sn-dialog.glade:266
 msgid "When enabled, all new items will be marked as \"Hidden\""
-msgstr ""
-"Бұл опция іске қосулы болса, барлық жаңа элемент «Жасырын» деп белгіленеді"
+msgstr "Бұл опция іске қосулы болса, барлық жаңа элемент «Жасырын» деп белгіленеді"
 
 #: common/resources/sn-dialog.glade:278
 msgid "_Square items"
@@ -989,8 +943,7 @@ msgstr "_Мәзірді ашуды негізгі әрекет ету"
 
 #: common/resources/sn-dialog.glade:516
 msgid "Left click will always display the menu for item"
-msgstr ""
-"Тышқанның сол жақ батырмасымен шерткенде әрдайым элементтің мәзірі ашылады"
+msgstr "Тышқанның сол жақ батырмасымен шерткенде әрдайым элементтің мәзірі ашылады"
 
 #: common/resources/sn-dialog.glade:528
 msgid "_Request symbolic icons"
@@ -1319,9 +1272,7 @@ msgstr "%s бағдарламасының жұмыс істеп тұрған д�
 msgid ""
 "Do you want to start the panel? If you do, make sure you save the session on"
 " logout, so the panel is automatically started the next time you login."
-msgstr ""
-"Панельді іске қосқыңыз келе ме? Келесі жолы жүйеге кіргенде панель автоматты"
-" түрде іске қосылуы үшін жүйеден шыққанда сеансты сақтаңыз."
+msgstr "Панельді іске қосқыңыз келе ме? Келесі жолы жүйеге кіргенде панель автоматты түрде іске қосылуы үшін жүйеден шыққанда сеансты сақтаңыз."
 
 #: panel/main.c:448
 msgid "Execute"
@@ -1336,9 +1287,7 @@ msgstr "Баптауларды көшіру қолданбасын іске қо
 msgid ""
 "Plugin \"%s\" could not be loaded, do you want to remove it from xfce4-panel"
 " configuration?"
-msgstr ""
-"«%s» плагинін жүктеу мүмкін болмады. Оны xfce4-panel баптауларынан өшіргіңіз"
-" келе ме?"
+msgstr "«%s» плагинін жүктеу мүмкін болмады. Оны xfce4-panel баптауларынан өшіргіңіз келе ме?"
 
 #: panel/panel-application.c:350
 #, c-format
@@ -1348,13 +1297,7 @@ msgid ""
 "doing, you can remove it permanently, otherwise you'd better quit and make a"
 " backup of the current configuration using %s, before checking your "
 "installation and trying to start xfce4-panel again."
-msgstr ""
-"Бұл плагин xfce4-panel баптауларында бар, бірақ оны жүктеу мүмкін болмады. "
-"Бұған орнату кезіндегі ақау себеп болуы мүмкін. Не істеп жатқаныңызға "
-"сенімді болсаңыз, плагинді толығымен өшіре аласыз. Күмәніңіз болса, алдымен "
-"бағдарламадан шығып, %s көмегімен ағымдағы баптаулардың сақтық көшірмесін "
-"жасаңыз. Содан кейін бағдарламаның дұрыс орнатылғанын тексеріп, xfce4-panel "
-"қолданбасын қайта іске қосып көріңіз."
+msgstr "Бұл плагин xfce4-panel баптауларында бар, бірақ оны жүктеу мүмкін болмады. Бұған орнату кезіндегі ақау себеп болуы мүмкін. Не істеп жатқаныңызға сенімді болсаңыз, плагинді толығымен өшіре аласыз. Күмәніңіз болса, алдымен бағдарламадан шығып, %s көмегімен ағымдағы баптаулардың сақтық көшірмесін жасаңыз. Содан кейін бағдарламаның дұрыс орнатылғанын тексеріп, xfce4-panel қолданбасын қайта іске қосып көріңіз."
 
 #: panel/panel-application.c:357
 msgid "Plugin loading failure"
@@ -1368,9 +1311,7 @@ msgstr "_Шығу"
 msgid ""
 "This will create a new launcher plugin on the panel and inserts the dropped "
 "files as menu items."
-msgstr ""
-"Панельде жаңа іске қосқыш плагині жасалады. Сүйреп әкелінген файлдар оның "
-"мәзіріне элементтер ретінде қосылады."
+msgstr "Панельде жаңа іске қосқыш плагині жасалады. Сүйреп әкелінген файлдар оның мәзіріне элементтер ретінде қосылады."
 
 #: panel/panel-application.c:1041
 msgid "Create _Launcher"
@@ -1387,9 +1328,7 @@ msgstr[1] "%d .desktop файлынан жаңа іске қосқыш жаса�
 msgid ""
 "You have started X without session manager. Clicking Quit will close the X "
 "server."
-msgstr ""
-"X серверін сеанс басқарушысынсыз іске қостыңыз. «Шығу» батырмасын бассаңыз, "
-"X сервері жабылады."
+msgstr "X серверін сеанс басқарушысынсыз іске қостыңыз. «Шығу» батырмасын бассаңыз, X сервері жабылады."
 
 #: panel/panel-application.c:1807
 msgid "Quit"
@@ -1407,18 +1346,14 @@ msgstr "«%s» командасын орындау сәтсіз аяқталды
 #: panel/panel-dbus-client.c:209
 msgid ""
 "Invalid plugin event syntax specified. Use PLUGIN-NAME:NAME[:TYPE:VALUE]."
-msgstr ""
-"Плагин оқиғасының синтаксисі жарамсыз. PLUGIN-NAME:NAME[:TYPE:VALUE] пішімін"
-" қолданыңыз."
+msgstr "Плагин оқиғасының синтаксисі жарамсыз. PLUGIN-NAME:NAME[:TYPE:VALUE] пішімін қолданыңыз."
 
 #: panel/panel-dbus-client.c:239
 #, c-format
 msgid ""
 "Invalid hint type \"%s\". Valid types are bool, double, int, string and "
 "uint."
-msgstr ""
-"«%s» нұсқауының түрі жарамсыз. Рұқсат етілген түрлер: bool, double, int, "
-"string және uint."
+msgstr "«%s» нұсқауының түрі жарамсыз. Рұқсат етілген түрлер: bool, double, int, string және uint."
 
 #: panel/panel-dialogs.c:53
 msgid "Unable to open the e-mail address"
@@ -1456,9 +1391,7 @@ msgstr "Панель %d"
 msgid ""
 "Because the panel is running in kiosk mode, you are not allowed to make "
 "changes to the panel configuration as a regular user"
-msgstr ""
-"Панель киоск режимінде жұмыс істеп тұрғандықтан, қарапайым пайдаланушы "
-"ретінде оның баптауларын өзгерте алмайсыз"
+msgstr "Панель киоск режимінде жұмыс істеп тұрғандықтан, қарапайым пайдаланушы ретінде оның баптауларын өзгерте алмайсыз"
 
 #: panel/panel-dialogs.c:228
 msgid "Modifying the panel is not allowed"
@@ -1476,9 +1409,7 @@ msgstr "Ішкі аты: %s"
 #: panel/panel-plugin-external.c:420
 #, c-format
 msgid "Plugin \"%s\" unexpectedly left the panel, do you want to restart it?"
-msgstr ""
-"«%s» плагинінің жұмысы күтпеген жерден тоқтады. Оны қайта іске қосқыңыз келе"
-" ме?"
+msgstr "«%s» плагинінің жұмысы күтпеген жерден тоқтады. Оны қайта іске қосқыңыз келе ме?"
 
 #: panel/panel-plugin-external.c:421
 #, c-format
@@ -1486,10 +1417,7 @@ msgid ""
 "The plugin restarted more than once in the last %d seconds. If you press "
 "Execute the panel will try to restart the plugin otherwise it will be "
 "permanently removed from the panel."
-msgstr ""
-"Соңғы %d секунд ішінде плагин бірнеше рет қайта іске қосылды. «Орындау» "
-"батырмасын бассаңыз, панель плагинді қайта іске қосып көреді. Әйтпесе плагин"
-" панельден толығымен өшіріледі."
+msgstr "Соңғы %d секунд ішінде плагин бірнеше рет қайта іске қосылды. «Орындау» батырмасын бассаңыз, панель плагинді қайта іске қосып көреді. Әйтпесе плагин панельден толығымен өшіріледі."
 
 #: panel/panel-plugin-external.c:426
 msgid "Plugin Restart"
@@ -1657,8 +1585,7 @@ msgstr "Г_ибернациялау"
 
 #: plugins/actions/actions.c:194
 msgid "Do you want to suspend to disk?"
-msgstr ""
-"Компьютердің күйін дискіге сақтап, гибернация режиміне ауысқыңыз келе ме?"
+msgstr "Компьютердің күйін дискіге сақтап, гибернация режиміне ауысқыңыз келе ме?"
 
 #: plugins/actions/actions.c:195
 #, c-format
@@ -1680,8 +1607,7 @@ msgstr "Жүйенің күйін дискіге сақтап, оны ұйқы �
 #: plugins/actions/actions.c:203
 #, c-format
 msgid "Hibernating and Suspending computer in %d seconds."
-msgstr ""
-"Компьютер %d секундтан кейін күйін дискіге сақтап, ұйқы режиміне өтеді."
+msgstr "Компьютер %d секундтан кейін күйін дискіге сақтап, ұйқы режиміне өтеді."
 
 #: plugins/actions/actions.c:208
 msgid "Suspend"
@@ -1745,8 +1671,7 @@ msgstr "Кішкентай тышқан"
 
 #: plugins/actions/actions.desktop.in.in:5
 msgid "Log out, lock or other system actions"
-msgstr ""
-"Жүйеден шығу, экранды құлыптау немесе басқа жүйелік әрекеттерді орындау"
+msgstr "Жүйеден шығу, экранды құлыптау немесе басқа жүйелік әрекеттерді орындау"
 
 #. I18N: default tooltip of the application menu
 #: plugins/applicationsmenu/applicationsmenu.c:32
@@ -2304,9 +2229,7 @@ msgstr "Хабарландыру аймағын іске қосу мүмкін �
 msgid ""
 "Most likely another widget took over the function of a notification area. "
 "This area will be unused."
-msgstr ""
-"Хабарландыру аймағының қызметін басқа виджет атқарып тұрған болуы мүмкін. "
-"Бұл аймақ пайдаланылмайды."
+msgstr "Хабарландыру аймағының қызметін басқа виджет атқарып тұрған болуы мүмкін. Бұл аймақ пайдаланылмайды."
 
 #: plugins/systray/systray.c:409
 msgid "The notification area lost selection"
@@ -2325,9 +2248,7 @@ msgstr "Қалып-күй науасының плагині"
 msgid ""
 "Provides status notifier items (application indicators) and legacy systray "
 "items"
-msgstr ""
-"Қалып-күй хабарлаушыларының элементтерін (қолданба индикаторларын) және "
-"бұрынғы жүйелік науа элементтерін көрсетеді"
+msgstr "Қалып-күй хабарлаушыларының элементтерін (қолданба индикаторларын) және бұрынғы жүйелік науа элементтерін көрсетеді"
 
 #: plugins/tasklist/tasklist-widget.c:3224
 #, c-format

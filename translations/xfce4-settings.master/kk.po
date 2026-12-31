@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce4-settings\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-11-24 00:56+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-02 20:47+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2014-2024,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce4-settings/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -55,9 +55,7 @@ msgstr "Кө_мек"
 msgid ""
 "When enabled, the session manager will start the required applications for "
 "screen readers and magnifiers."
-msgstr ""
-"Бұл мүмкіндік қосулы болса, сеанс басқарушысы экраннан оқу және экранды "
-"үлкейту үшін қажетті қолданбаларды іске қосады."
+msgstr "Бұл мүмкіндік қосулы болса, сеанс басқарушысы экраннан оқу және экранды үлкейту үшін қажетті қолданбаларды іске қосады."
 
 #: common/resources/accessibility-dialog.glade:173
 msgid "_Enable assistive technologies"
@@ -84,10 +82,7 @@ msgid ""
 "When enabled, modifier keys (such as Control, Alt, and Shift) do not need to"
 " be held down (they can be pressed and then released) when multiple keys "
 "would normally need to be pressed at the same time."
-msgstr ""
-"Бұл мүмкіндік қосулы болса, бірнеше пернені бір уақытта басу қажет болғанда,"
-" модификатор пернелерді (мысалы, Control, Alt және Shift) басып тұрудың "
-"қажеті жоқ. Оларды кезекпен басып, жібере аласыз."
+msgstr "Бұл мүмкіндік қосулы болса, бірнеше пернені бір уақытта басу қажет болғанда, модификатор пернелерді (мысалы, Control, Alt және Shift) басып тұрудың қажеті жоқ. Оларды кезекпен басып, жібере аласыз."
 
 #: common/resources/accessibility-dialog.glade:347
 msgid "_Use sticky keys"
@@ -102,10 +97,7 @@ msgid ""
 "When selected, modifier keys (such as Control, Alt, and Shift) will remain "
 "locked in the pressed state if they are pressed twice in a row, until "
 "pressed again once"
-msgstr ""
-"Бұл опция таңдалса, модификатор пернені (мысалы, Control, Alt немесе Shift) "
-"қатарынан екі рет басқанда, ол тағы бір рет басқанға дейін басулы күйде "
-"қалады"
+msgstr "Бұл опция таңдалса, модификатор пернені (мысалы, Control, Alt немесе Shift) қатарынан екі рет басқанда, ол тағы бір рет басқанға дейін басулы күйде қалады"
 
 #: common/resources/accessibility-dialog.glade:392
 msgid "Disable sticky keys if two keys are _pressed"
@@ -115,9 +107,7 @@ msgstr "Екі перне қатар басы_лса, жабысқақ перн�
 msgid ""
 "When selected, the \"sticky keys\" feature will be disabled if two keys are "
 "pressed simultaneously"
-msgstr ""
-"Бұл опция таңдалса, екі пернені бір уақытта басқанда «Жабысқақ пернелер» "
-"мүмкіндігі сөнеді"
+msgstr "Бұл опция таңдалса, екі пернені бір уақытта басқанда «Жабысқақ пернелер» мүмкіндігі сөнеді"
 
 #: common/resources/accessibility-dialog.glade:431
 msgid "Sticky Keys"
@@ -127,9 +117,7 @@ msgstr "Жабысқақ пернелер"
 msgid ""
 "To help prevent accidental keystrokes, slow keys requires that a key is held"
 " for a certain minimum amount of time before the keystroke will be accepted."
-msgstr ""
-"Кездейсоқ басуды болдырмау үшін «Баяу пернелер» режимінде пернені белгілі "
-"бір уақыт басып тұрғанда ғана перне басылған болып есептеледі."
+msgstr "Кездейсоқ басуды болдырмау үшін «Баяу пернелер» режимінде пернені белгілі бір уақыт басып тұрғанда ғана перне басылған болып есептеледі."
 
 #: common/resources/accessibility-dialog.glade:484
 msgid "Use slow _keys"
@@ -153,9 +141,7 @@ msgstr "Баяу пернелер"
 msgid ""
 "To help prevent accidental multiple keystrokes, bounce keys imposes a "
 "minimum delay between keystrokes."
-msgstr ""
-"Перненің байқаусызда бірнеше рет басылуын болдырмау үшін екі басу арасында "
-"ең аз кідіріс орнатылады."
+msgstr "Перненің байқаусызда бірнеше рет басылуын болдырмау үшін екі басу арасында ең аз кідіріс орнатылады."
 
 #: common/resources/accessibility-dialog.glade:616
 msgid "Use _bounce keys"
@@ -181,9 +167,7 @@ msgstr "Пер_нетақта"
 msgid ""
 "When enabled, the mouse pointer can be controlled using the keyboard number "
 "pad."
-msgstr ""
-"Бұл мүмкіндік қосулы болса, тышқан курсорын пернетақтаның сандық блогы "
-"арқылы басқаруға болады."
+msgstr "Бұл мүмкіндік қосулы болса, тышқан курсорын пернетақтаның сандық блогы арқылы басқаруға болады."
 
 #: common/resources/accessibility-dialog.glade:769
 msgid "_Use mouse emulation"
@@ -193,9 +177,7 @@ msgstr "_Тышқан эмуляциясын қолдану"
 msgid ""
 "When selected, the mouse pointer can be controlled using the keyboard number"
 " pad"
-msgstr ""
-"Бұл опция таңдалса, тышқан курсорын пернетақтаның сандық блогы арқылы "
-"басқаруға болады"
+msgstr "Бұл опция таңдалса, тышқан курсорын пернетақтаның сандық блогы арқылы басқаруға болады"
 
 #: common/resources/accessibility-dialog.glade:801
 #: common/resources/accessibility-dialog.glade:871
@@ -207,9 +189,7 @@ msgstr "мсек"
 msgid ""
 "The time, in milliseconds, between the initial key press and first repeated "
 "motion event"
-msgstr ""
-"Пернені алғаш басқан сәттен курсор қозғалысы алғаш қайталанғанға дейінгі "
-"уақыт, миллисекундпен"
+msgstr "Пернені алғаш басқан сәттен курсор қозғалысы алғаш қайталанғанға дейінгі уақыт, миллисекундпен"
 
 #: common/resources/accessibility-dialog.glade:829
 msgid "_Acceleration delay:"
@@ -259,9 +239,7 @@ msgstr "Тышқанды эмуляциялау"
 msgid ""
 "Bind a keyboard shortcut to xfce4-find-cursor to get visual feedback of the "
 "mouse pointer's current location."
-msgstr ""
-"Тышқан курсорының ағымдағы орнын экранда көрсету үшін xfce4-find-cursor "
-"командасына пернелер тіркесімін тағайындаңыз."
+msgstr "Тышқан курсорының ағымдағы орнын экранда көрсету үшін xfce4-find-cursor командасына пернелер тіркесімін тағайындаңыз."
 
 #: common/resources/accessibility-dialog.glade:1072
 msgid "Show location of pointer on keypress"
@@ -359,9 +337,7 @@ msgstr "_Таңбашалар"
 msgid ""
 "This font will be used as the default font used when drawing user interface "
 "text"
-msgstr ""
-"Бұл қаріп пайдаланушы интерфейсіндегі мәтінді көрсету үшін бастапқыда "
-"қолданылады"
+msgstr "Бұл қаріп пайдаланушы интерфейсіндегі мәтінді көрсету үшін бастапқыда қолданылады"
 
 #: common/resources/appearance-dialog.glade:414
 msgid "Select a default font"
@@ -375,9 +351,7 @@ msgstr "Бастапқы қа_ріп"
 msgid ""
 "This font will be used as the default monospace font, for example by "
 "terminal emulators."
-msgstr ""
-"Бұл қаріп бастапқы ені біркелкі қаріп ретінде, мысалы, терминал "
-"эмуляторларында қолданылады."
+msgstr "Бұл қаріп бастапқы ені біркелкі қаріп ретінде, мысалы, терминал эмуляторларында қолданылады."
 
 #: common/resources/appearance-dialog.glade:457
 msgid "Select a default monospace font"
@@ -404,9 +378,7 @@ msgstr "Қаріпті пи_ксель торына бейімдеу:"
 msgid ""
 "Many fonts contain information that provides extra hints as to how best draw"
 " the font; pick whichever looks best according to personal preference"
-msgstr ""
-"Көптеген қаріпте таңбаларды экранда анық көрсетуге көмектесетін қосымша "
-"нұсқаулар бар. Өзіңізге ұнайтын нұсқаны таңдаңыз"
+msgstr "Көптеген қаріпте таңбаларды экранда анық көрсетуге көмектесетін қосымша нұсқаулар бар. Өзіңізге ұнайтын нұсқаны таңдаңыз"
 
 #: common/resources/appearance-dialog.glade:565
 msgid "Sub-_pixel order:"
@@ -416,9 +388,7 @@ msgstr "Суб_пиксельдердің реті:"
 msgid ""
 "Font quality on a TFT or LCD screen can be greatly improved by choosing the "
 "correct sub-pixel order of the screen"
-msgstr ""
-"TFT немесе LCD экранындағы субпиксельдердің ретін дұрыс таңдау қаріптің "
-"көрсетілу сапасын едәуір жақсартады"
+msgstr "TFT немесе LCD экранындағы субпиксельдердің ретін дұрыс таңдау қаріптің көрсетілу сапасын едәуір жақсартады"
 
 #: common/resources/appearance-dialog.glade:615
 msgid "Rendering"
@@ -432,9 +402,7 @@ msgstr "Қалауыңы_зша DPI мәні:"
 msgid ""
 "Override the detected monitor resolution if fonts look too large or too "
 "small"
-msgstr ""
-"Қаріптер тым үлкен немесе тым кіші болып көрінсе, монитордың автоматты түрде"
-" анықталған ажыратымдылығын өзгертіңіз"
+msgstr "Қаріптер тым үлкен немесе тым кіші болып көрінсе, монитордың автоматты түрде анықталған ажыратымдылығын өзгертіңіз"
 
 #: common/resources/appearance-dialog.glade:688
 msgid "DPI"
@@ -469,9 +437,7 @@ msgid ""
 "If selected, keyboard shortcuts for menu items can be changed by hovering "
 "the mouse over the menu item and pressing the new key combination for the "
 "shortcut"
-msgstr ""
-"Бұл опция таңдалса, мәзір элементінің пернелер тіркесімін өзгерту үшін "
-"тышқан курсорын сол элементке апарып, жаңа пернелер тіркесімін басыңыз"
+msgstr "Бұл опция таңдалса, мәзір элементінің пернелер тіркесімін өзгерту үшін тышқан курсорын сол элементке апарып, жаңа пернелер тіркесімін басыңыз"
 
 #: common/resources/appearance-dialog.glade:808
 msgid "Enable header bars in dialo_gs"
@@ -482,10 +448,7 @@ msgid ""
 "Defines whether GTK dialogs may place widgets such as buttons in the "
 "dialog's header bar. Implies in Client Side Decoration. Only affects newly "
 "opened dialogs."
-msgstr ""
-"GTK сұхбат терезелерінің тақырып жолағына батырмалар сияқты виджеттерді "
-"орналастыруға болатынын анықтайды. Терезені безендіруді қолданба өзі "
-"басқарады. Өзгеріс жаңадан ашылған сұхбат терезелеріне ғана әсер етеді."
+msgstr "GTK сұхбат терезелерінің тақырып жолағына батырмалар сияқты виджеттерді орналастыруға болатынын анықтайды. Терезені безендіруді қолданба өзі басқарады. Өзгеріс жаңадан ашылған сұхбат терезелеріне ғана әсер етеді."
 
 #: common/resources/appearance-dialog.glade:831
 msgid "Menus and Buttons"
@@ -497,8 +460,7 @@ msgstr "_Оқиға дыбыстарын іске қосу"
 
 #: common/resources/appearance-dialog.glade:867
 msgid "Enable or disable event sounds globally (requires \"Canberra\" support)"
-msgstr ""
-"Бүкіл жүйеде оқиға дыбыстарын қосу немесе сөндіру («Canberra» қолдауы қажет)"
+msgstr "Бүкіл жүйеде оқиға дыбыстарын қосу немесе сөндіру («Canberra» қолдауы қажет)"
 
 #: common/resources/appearance-dialog.glade:880
 msgid "Enable input feedbac_k sounds"
@@ -508,9 +470,7 @@ msgstr "Енгізу әрекеттеріне дыбыспен жауа_п бе�
 msgid ""
 "Specify whether mouse clicks and other user input will cause event sounds to"
 " play"
-msgstr ""
-"Тышқанды шерткенде және басқа енгізу әрекеттерін орындағанда оқиға "
-"дыбыстарының ойнатылуын анықтайды"
+msgstr "Тышқанды шерткенде және басқа енгізу әрекеттерін орындағанда оқиға дыбыстарының ойнатылуын анықтайды"
 
 #: common/resources/appearance-dialog.glade:902
 msgid "Sound _theme:"
@@ -626,9 +586,7 @@ msgstr "<b><big>Бұл конфигурацияны сақтау керек пе
 msgid ""
 "The previous configuration will be restored in <b>10 seconds</b> if you do "
 "not reply to this question."
-msgstr ""
-"Бұл сұраққа жауап бермесеңіз, алдыңғы баптаулар <b>10 секундтан</b> кейін "
-"қалпына келтіріледі."
+msgstr "Бұл сұраққа жауап бермесеңіз, алдыңғы баптаулар <b>10 секундтан</b> кейін қалпына келтіріледі."
 
 #: common/resources/confirmation-dialog.glade:29
 msgid "Keep this configuration"
@@ -851,9 +809,7 @@ msgstr "<big><b>Бұған дейін белсенді болған профил
 msgid ""
 "If you don't update the profile your changes will be lost upon restarting "
 "your session or disconnecting or connecting a display."
-msgstr ""
-"Профильді жаңартпасаңыз, сеансты қайта бастағанда немесе экранды ажыратқанда"
-" не қосқанда өзгерістеріңіз жоғалады."
+msgstr "Профильді жаңартпасаңыз, сеансты қайта бастағанда немесе экранды ажыратқанда не қосқанда өзгерістеріңіз жоғалады."
 
 #: common/resources/keyboard-dialog.glade:53
 msgid "Keyboard layout selection"
@@ -883,8 +839,7 @@ msgstr "Пернені басып тұрғанда енгізуді қа_йта�
 msgid ""
 "When selected, pressing and holding down a key emits the same character over"
 " and over again"
-msgstr ""
-"Бұл опция таңдалса, пернені басып тұрғанда тиісті таңба қайталап енгізіледі"
+msgstr "Бұл опция таңдалса, пернені басып тұрғанда тиісті таңба қайталап енгізіледі"
 
 #: common/resources/keyboard-dialog.glade:333
 msgid "_Repeat delay:"
@@ -892,8 +847,7 @@ msgstr "Қайталау кі_дірісі:"
 
 #: common/resources/keyboard-dialog.glade:347
 msgid "The time, in milliseconds, before a pressed key begins repeating"
-msgstr ""
-"Пернені басқан сәттен қайталау басталғанға дейінгі уақыт, миллисекундпен"
+msgstr "Пернені басқан сәттен қайталау басталғанға дейінгі уақыт, миллисекундпен"
 
 #: common/resources/keyboard-dialog.glade:363
 msgid "Repe_at speed:"
@@ -937,8 +891,7 @@ msgstr "_Мінез-құлқы"
 
 #: common/resources/keyboard-dialog.glade:593
 msgid "Define shortcuts for la_unching applications:"
-msgstr ""
-"Қолданбаларды і_ске қосуға арналған пернелер тіркесімдерін тағайындау:"
+msgstr "Қолданбаларды і_ске қосуға арналған пернелер тіркесімдерін тағайындау:"
 
 #: common/resources/keyboard-dialog.glade:651
 #: common/resources/keyboard-dialog.glade:986
@@ -988,14 +941,11 @@ msgstr "Жа_йма"
 
 #: common/resources/mouse-dialog.glade:67
 msgid "Use bottom areas as left, middle or right buttons"
-msgstr ""
-"Төменгі аймақтарды сол жақ, ортаңғы немесе оң жақ батырма ретінде пайдалану"
+msgstr "Төменгі аймақтарды сол жақ, ортаңғы немесе оң жақ батырма ретінде пайдалану"
 
 #: common/resources/mouse-dialog.glade:71
 msgid "Click with 1, 2 or 3 fingers as a left, right, or middle click"
-msgstr ""
-"1, 2 немесе 3 саусақпен басуды тиісінше сол жақ, оң жақ немесе ортаңғы "
-"батырмамен шерту деп қабылдау"
+msgstr "1, 2 немесе 3 саусақпен басуды тиісінше сол жақ, оң жақ немесе ортаңғы батырмамен шерту деп қабылдау"
 
 #: common/resources/mouse-dialog.glade:92
 msgid "Disabled"
@@ -1084,8 +1034,7 @@ msgstr "Ты_шқан дөңгелегінің айналдыру бағытын
 
 #: common/resources/mouse-dialog.glade:405
 msgid "When selected, the scroll wheel will work in the opposite direction"
-msgstr ""
-"Бұл опция таңдалса, тышқан дөңгелегінің айналдыру бағыты кері өзгереді"
+msgstr "Бұл опция таңдалса, тышқан дөңгелегінің айналдыру бағыты кері өзгереді"
 
 #: common/resources/mouse-dialog.glade:418
 msgid "Allow high _resolution scrolling (experimental)"
@@ -1095,10 +1044,7 @@ msgstr "Жоғары ажы_ратымдылықпен айналдыруға р
 msgid ""
 "Only supported on some mice (mostly Logitech) and requires driver support. "
 "On supported devices makes scrolling more precise."
-msgstr ""
-"Бұл мүмкіндік кейбір тышқандарда ғана (көбіне Logitech) бар және драйвердің "
-"қолдауын қажет етеді. Қолдау көрсетілетін құрылғыларда айналдыру дәлдігін "
-"арттырады."
+msgstr "Бұл мүмкіндік кейбір тышқандарда ғана (көбіне Logitech) бар және драйвердің қолдауын қажет етеді. Қолдау көрсетілетін құрылғыларда айналдыру дәлдігін арттырады."
 
 #: common/resources/mouse-dialog.glade:441
 msgid "Buttons"
@@ -1112,8 +1058,7 @@ msgstr "_Бастапқы мәндерді қалпына келтіру"
 msgid ""
 "Set the acceleration and sensitivity for the selected device to the default "
 "values"
-msgstr ""
-"Таңдалған құрылғының үдеуі мен сезімталдығын бастапқы мәндеріне қайтару"
+msgstr "Таңдалған құрылғының үдеуі мен сезімталдығын бастапқы мәндеріне қайтару"
 
 #: common/resources/mouse-dialog.glade:495
 msgid "Sensitivit_y:"
@@ -1126,16 +1071,13 @@ msgstr "Үд_еу:"
 #: common/resources/mouse-dialog.glade:520
 msgid ""
 "The factor at which the pointer's speed will increase as the mouse is moved"
-msgstr ""
-"Тышқанды жылжытқанда курсор жылдамдығының қанша есе артатынын анықтайтын "
-"коэффициент"
+msgstr "Тышқанды жылжытқанда курсор жылдамдығының қанша есе артатынын анықтайтын коэффициент"
 
 #: common/resources/mouse-dialog.glade:535
 msgid ""
 "The number of pixels the pointer must move in a short time before it starts "
 "accelerating"
-msgstr ""
-"Үдеу басталуы үшін курсор қысқа уақыт ішінде жүріп өтуі тиіс пиксельдер саны"
+msgstr "Үдеу басталуы үшін курсор қысқа уақыт ішінде жүріп өтуі тиіс пиксельдер саны"
 
 #: common/resources/mouse-dialog.glade:549
 msgid "Adaptive pointer acceleration"
@@ -1146,10 +1088,7 @@ msgid ""
 "Toggles between adaptive and flat acceleration profile. Adaptive takes the "
 "current speed of the device into account when deciding on acceleration. "
 "Custom acceleration profile is not supported via xfce4-settings."
-msgstr ""
-"Бейімделгіш және тұрақты үдеу профильдері арасында ауыстырады. Бейімделгіш "
-"профиль үдеуді анықтағанда құрылғының ағымдағы жылдамдығын ескереді. "
-"xfce4-settings арқылы жеке үдеу профилін орнатуға қолдау жоқ."
+msgstr "Бейімделгіш және тұрақты үдеу профильдері арасында ауыстырады. Бейімделгіш профиль үдеуді анықтағанда құрылғының ағымдағы жылдамдығын ескереді. xfce4-settings арқылы жеке үдеу профилін орнатуға қолдау жоқ."
 
 #: common/resources/mouse-dialog.glade:584
 msgid "Pointer Speed"
@@ -1214,10 +1153,7 @@ msgstr "Пла_ншет"
 msgid ""
 "Touchscreen devices may be mapped incorrectly in multimonitor setups. These "
 "settings can be used to manually adjust the mapping."
-msgstr ""
-"Бірнеше монитор қолданылғанда сенсорлық экрандар қате мониторға "
-"байланыстырылуы мүмкін. Осы баптаулар арқылы сәйкестікті қолмен түзете "
-"аласыз."
+msgstr "Бірнеше монитор қолданылғанда сенсорлық экрандар қате мониторға байланыстырылуы мүмкін. Осы баптаулар арқылы сәйкестікті қолмен түзете аласыз."
 
 #: common/resources/mouse-dialog.glade:1111
 msgid "Assign to monitor:"
@@ -1261,9 +1197,7 @@ msgstr "У_ақыт:"
 msgid ""
 "Two mouse clicks in less than this length of time (in milliseconds) will be "
 "considered a double click"
-msgstr ""
-"Тышқанмен екі рет шерту арасындағы уақыт осы мәннен (миллисекундпен) аз "
-"болса, ол қос шерту деп есептеледі"
+msgstr "Тышқанмен екі рет шерту арасындағы уақыт осы мәннен (миллисекундпен) аз болса, ол қос шерту деп есептеледі"
 
 #: common/resources/mouse-dialog.glade:1399
 msgid "D_istance:"
@@ -1273,9 +1207,7 @@ msgstr "Қ_ашықтығы:"
 msgid ""
 "The mouse pointer cannot move farther than this distance between two clicks "
 "for them to be considered a double click"
-msgstr ""
-"Екі шерту қос шерту деп есептелуі үшін олардың арасында тышқан курсоры осы "
-"қашықтықтан артық жылжымауы керек"
+msgstr "Екі шерту қос шерту деп есептелуі үшін олардың арасында тышқан курсоры осы қашықтықтан артық жылжымауы керек"
 
 #: common/resources/mouse-dialog.glade:1432
 msgid "Double Click"
@@ -1289,9 +1221,7 @@ msgstr "Ортаңғы батырмамен шерткенде таңдалға�
 msgid ""
 "Paste the current selection (not the clipboard) using the middle mouse "
 "button."
-msgstr ""
-"Тышқанның ортаңғы батырмасымен алмасу буферінің мазмұнын емес, дәл қазір "
-"таңдалған бөлікті кірістіру."
+msgstr "Тышқанның ортаңғы батырмасымен алмасу буферінің мазмұнын емес, дәл қазір таңдалған бөлікті кірістіру."
 
 #: common/resources/mouse-dialog.glade:1488
 msgid "Paste"
@@ -1411,10 +1341,7 @@ msgstr "Пернетақта мен тышқанды пайдалануды же
 msgid ""
 "assistive;technologies;keys;sticky;bounce;emulation;screen "
 "readers;magnifiers;a11y;i18n;l10n;AT-SPI;ATK;impairment;"
-msgstr ""
-"көмекші;технологиялар;пернелер;жабысқақ;қайталанған басуларды "
-"сүзу;эмуляция;экраннан оқу бағдарламалары;ұлғайтқыштар;a11y;i18n;l10n;AT-"
-"SPI;ATK;мүмкіндіктердің шектелуі;"
+msgstr "көмекші;технологиялар;пернелер;жабысқақ;қайталанған басуларды сүзу;эмуляция;экраннан оқу бағдарламалары;ұлғайтқыштар;a11y;i18n;l10n;AT-SPI;ATK;мүмкіндіктердің шектелуі;"
 
 #: dialogs/appearance-settings/main.c:375
 msgid "Failed to display Xfwm4 Settings"
@@ -1424,9 +1351,7 @@ msgstr "Xfwm4 баптауларын ашу сәтсіз аяқталды"
 msgid ""
 "No sound themes found. Install themes in /usr/share/sounds or "
 "~/.local/share/sounds"
-msgstr ""
-"Дыбыс темалары табылмады. Темаларды /usr/share/sounds немесе "
-"~/.local/share/sounds бумасына орнатыңыз"
+msgstr "Дыбыс темалары табылмады. Темаларды /usr/share/sounds немесе ~/.local/share/sounds бумасына орнатыңыз"
 
 #. If the theme has no cache, mention this in the tooltip
 #: dialogs/appearance-settings/main.c:793
@@ -1434,25 +1359,20 @@ msgstr ""
 msgid ""
 "Warning: this icon theme has no cache file. You can create this by running "
 "<i>gtk-update-icon-cache -f -t %s/</i> in a terminal emulator."
-msgstr ""
-"Ескерту: бұл таңбашалар темасының кэш файлы жоқ. Оны жасау үшін терминал "
-"эмуляторында <i>gtk-update-icon-cache -f -t %s/</i> командасын орындаңыз."
+msgstr "Ескерту: бұл таңбашалар темасының кэш файлы жоқ. Оны жасау үшін терминал эмуляторында <i>gtk-update-icon-cache -f -t %s/</i> командасын орындаңыз."
 
 #. If the theme is known to be incomplete (does not follow fd.org standards),
 #. mention this in the tooltip
 #: dialogs/appearance-settings/main.c:800
 msgid "Warning: this icon theme is incomplete. Some icons will be missing."
-msgstr ""
-"Ескерту: бұл таңбашалар темасы толық емес. Кейбір таңбашалар көрсетілмейді."
+msgstr "Ескерту: бұл таңбашалар темасы толық емес. Кейбір таңбашалар көрсетілмейді."
 
 #. These actually are no full themes by purpose
 #: dialogs/appearance-settings/main.c:805
 msgid ""
 "Warning: this icon theme is incomplete. It only provides a base set of icons"
 " from which other themes can inherit."
-msgstr ""
-"Ескерту: бұл таңбашалар темасы толық емес. Онда басқа темалар мұраға ала "
-"алатын негізгі таңбашалар жиынтығы ғана бар."
+msgstr "Ескерту: бұл таңбашалар темасы толық емес. Онда басқа темалар мұраға ала алатын негізгі таңбашалар жиынтығы ғана бар."
 
 #: dialogs/appearance-settings/main.c:1390
 msgid "File is too large, installation aborted"
@@ -1488,10 +1408,7 @@ msgid ""
 "The theme used for Xfce and other GTK applications. Some themes only affect GTK2/GTK3 applications, other themes as well affect GTK4 applications. Additional themes e.g. can be installed by the package manager of your distribution.\n"
 "\n"
 "Choosing a dark theme will set a GTK \"prefer-dark\" setting. Foreign applications can follow that setting, though not all of them will do so, depending on the used toolkit and the application preferences."
-msgstr ""
-"Xfce және басқа GTK қолданбалары пайдаланатын тема. Кейбір темалар тек GTK2 және GTK3 қолданбаларына әсер етсе, басқалары GTK4 қолданбаларына да әсер етеді. Қосымша темаларды, мысалы, үлестіріміңіздің дестелер басқарушысы арқылы орната аласыз.\n"
-"\n"
-"Қою теманы таңдағанда GTK жүйесінде «prefer-dark» баптауы іске қосылады. Басқа қолданбалардың бұл баптауды ескеруі олардың қандай саймандар жиынтығын пайдаланатынына және өз баптауларына байланысты."
+msgstr "Xfce және басқа GTK қолданбалары пайдаланатын тема. Кейбір темалар тек GTK2 және GTK3 қолданбаларына әсер етсе, басқалары GTK4 қолданбаларына да әсер етеді. Қосымша темаларды, мысалы, үлестіріміңіздің дестелер басқарушысы арқылы орната аласыз.\n\nҚою теманы таңдағанда GTK жүйесінде «prefer-dark» баптауы іске қосылады. Басқа қолданбалардың бұл баптауды ескеруі олардың қандай саймандар жиынтығын пайдаланатынына және өз баптауларына байланысты."
 
 #: dialogs/appearance-settings/main.c:1499
 #, c-format
@@ -1649,10 +1566,7 @@ msgid ""
 "The rule applies all its settings when the clock reaches this time. A switch"
 " missed while you were logged out or the computer was asleep is made at "
 "login or on waking up."
-msgstr ""
-"Белгіленген уақыт келгенде ереженің барлық баптауы қолданылады. Сол сәтте "
-"жүйеден шығып кеткен болсаңыз немесе компьютер ұйқы режимінде болса, "
-"өзгерістер жүйеге кіргенде немесе компьютер оянғанда қолданылады."
+msgstr "Белгіленген уақыт келгенде ереженің барлық баптауы қолданылады. Сол сәтте жүйеден шығып кеткен болсаңыз немесе компьютер ұйқы режимінде болса, өзгерістер жүйеге кіргенде немесе компьютер оянғанда қолданылады."
 
 #: dialogs/appearance-settings/main.c:2460
 msgid "T_heme:"
@@ -1672,25 +1586,18 @@ msgid ""
 "libadwaita, Qt 6, Firefox, Chromium and Electron applications. Firefox "
 "follows it if Website appearance is set to Automatic, Chromium if Mode is "
 "set to Device."
-msgstr ""
-"Жұмыс үстелі үшін таңдалған қою немесе ашық түс сұлбасы. Бұл таңдауды GTK 4 "
-"және libadwaita, Qt 6, Firefox, Chromium және Electron қолданбалары "
-"ескереді. Ол үшін Firefox-та сайттардың сыртқы көрінісін «Автоматты», ал "
-"Chromium-да режимді «Құрылғы» деп орнату керек."
+msgstr "Жұмыс үстелі үшін таңдалған қою немесе ашық түс сұлбасы. Бұл таңдауды GTK 4 және libadwaita, Qt 6, Firefox, Chromium және Electron қолданбалары ескереді. Ол үшін Firefox-та сайттардың сыртқы көрінісін «Автоматты», ал Chromium-да режимді «Құрылғы» деп орнату керек."
 
 #. Xfwm4 theme, by default as the switch on the Style tab
 #: dialogs/appearance-settings/main.c:2474
 msgid "Set the matching _window manager theme along with the theme"
-msgstr ""
-"Те_мамен бірге оған сәйкес келетін терезелер басқарушысының темасын орнату"
+msgstr "Те_мамен бірге оған сәйкес келетін терезелер басқарушысының темасын орнату"
 
 #: dialogs/appearance-settings/main.c:2479
 msgid ""
 "The window manager theme of the same name as the theme, like the switch on "
 "the Style tab does."
-msgstr ""
-"«Стиль» бетіндегі ауыстырғыш сияқты, терезелер басқарушысына негізгі темамен"
-" аттас теманы орнатады."
+msgstr "«Стиль» бетіндегі ауыстырғыш сияқты, терезелер басқарушысына негізгі темамен аттас теманы орнатады."
 
 #: dialogs/appearance-settings/main.c:2492
 msgid "Set the _icon theme:"
@@ -1725,10 +1632,7 @@ msgid ""
 "The command runs with /bin/sh after switching. The new settings are in "
 "$XFCE_SCHEDULE_GTK_THEME, $XFCE_SCHEDULE_ICON_THEME and "
 "$XFCE_SCHEDULE_COLOR_SCHEME."
-msgstr ""
-"Тема ауысқаннан кейін команда /bin/sh арқылы орындалады. Жаңа баптаулар "
-"$XFCE_SCHEDULE_GTK_THEME, $XFCE_SCHEDULE_ICON_THEME және "
-"$XFCE_SCHEDULE_COLOR_SCHEME айнымалыларында беріледі."
+msgstr "Тема ауысқаннан кейін команда /bin/sh арқылы орындалады. Жаңа баптаулар $XFCE_SCHEDULE_GTK_THEME, $XFCE_SCHEDULE_ICON_THEME және $XFCE_SCHEDULE_COLOR_SCHEME айнымалыларында беріледі."
 
 #: dialogs/appearance-settings/main.c:2573
 #, c-format
@@ -1758,11 +1662,7 @@ msgid ""
 "themes;user interface;styles;icons;fonts;anti-aliasing;hinting;sub-"
 "pixel;subpixel;rendering;ClearType;DPI;RGB;BGR;menu accelerators;keyboard "
 "shortcuts;event;sounds;window scaling;HiDPI;Retina display;"
-msgstr ""
-"темалар;пайдаланушы интерфейсі;стильдер;таңбашалар;қаріптер;тегістеу;пиксель"
-" торына бейімдеу;суб-пиксель;субпиксель;қаріпті "
-"көрсету;ClearType;DPI;RGB;BGR;мәзірдің пернелер тіркесімдері;пернелер "
-"тіркесімдері;оқиға;дыбыстар;терезелерді масштабтау;HiDPI;Retina экраны;"
+msgstr "темалар;пайдаланушы интерфейсі;стильдер;таңбашалар;қаріптер;тегістеу;пиксель торына бейімдеу;суб-пиксель;субпиксель;қаріпті көрсету;ClearType;DPI;RGB;BGR;мәзірдің пернелер тіркесімдері;пернелер тіркесімдері;оқиға;дыбыстар;терезелерді масштабтау;HiDPI;Retina экраны;"
 
 #. TRANSLATORS: a flatbed scanner device, e.g. 'Epson Scanner'
 #: dialogs/color-settings/color-device.c:65
@@ -1924,8 +1824,7 @@ msgstr "Түс профильдерін орнату"
 
 #: dialogs/color-settings/xfce4-color-settings.desktop.in:6
 msgid "color;settings;management;display;monitors;printers;webcams;scanners;"
-msgstr ""
-"түс;баптаулар;басқару;экран;мониторлар;принтерлер;веб-камералар;сканерлер;"
+msgstr "түс;баптаулар;басқару;экран;мониторлар;принтерлер;веб-камералар;сканерлер;"
 
 #: dialogs/display-settings/main.c:54
 #, c-format
@@ -1950,9 +1849,7 @@ msgstr "Сыртқы экранды баптауға арналған ықшам
 msgid ""
 "The previous configuration will be restored in <b>%i seconds</b> if you do "
 "not reply to this question."
-msgstr ""
-"Бұл сұраққа жауап бермесеңіз, алдыңғы баптаулар <b>%i секундтан</b> кейін "
-"қалпына келтіріледі."
+msgstr "Бұл сұраққа жауап бермесеңіз, алдыңғы баптаулар <b>%i секундтан</b> кейін қалпына келтіріледі."
 
 #. Insert the mode
 #: dialogs/display-settings/main.c:634
@@ -1963,9 +1860,7 @@ msgstr "%.2f Гц"
 #: dialogs/display-settings/main.c:962
 msgid ""
 "The last active output must not be disabled, the system would be unusable."
-msgstr ""
-"Соңғы белсенді экранды сөндіруге болмайды. Әйтпесе жүйені пайдалана "
-"алмайсыз."
+msgstr "Соңғы белсенді экранды сөндіруге болмайды. Әйтпесе жүйені пайдалана алмайсыз."
 
 #: dialogs/display-settings/main.c:963
 msgid "Selected output not disabled"
@@ -2007,9 +1902,7 @@ msgstr[1] "%d Xfce панелі"
 msgid ""
 "Select a monitor to change its properties; drag it to rearrange its "
 "placement."
-msgstr ""
-"Қасиеттерін өзгерту үшін мониторды таңдаңыз. Орнын өзгерту үшін оны сүйреп "
-"апарыңыз."
+msgstr "Қасиеттерін өзгерту үшін мониторды таңдаңыз. Орнын өзгерту үшін оны сүйреп апарыңыз."
 
 #: dialogs/display-settings/main.c:2582 dialogs/display-settings/main.c:2613
 #, c-format
@@ -2132,9 +2025,7 @@ msgstr "Қоршам скриптері"
 msgid ""
 "Switch to the shortcuts tab, and optionally open the add shortcut dialog if "
 "a command is provided"
-msgstr ""
-"«Пернелер тіркесімдері» бетіне ауысу және команда көрсетілсе, пернелер "
-"тіркесімін қосу сұхбат терезесін ашу"
+msgstr "«Пернелер тіркесімдері» бетіне ауысу және команда көрсетілсе, пернелер тіркесімін қосу сұхбат терезесін ашу"
 
 #: dialogs/keyboard-settings/xfce-keyboard-settings.c:489
 msgid "Command"
@@ -2172,8 +2063,7 @@ msgstr "Иә"
 
 #: dialogs/keyboard-settings/xfce-keyboard-settings.c:1451
 msgid "The system defaults will be restored next time you log in."
-msgstr ""
-"Жүйеге келесі рет кіргенде жүйенің бастапқы баптаулары қалпына келтіріледі."
+msgstr "Жүйеге келесі рет кіргенде жүйенің бастапқы баптаулары қалпына келтіріледі."
 
 #: dialogs/keyboard-settings/xfce-keyboard-settings.c:1453
 msgid "Warning"
@@ -2181,9 +2071,7 @@ msgstr "Ескерту"
 
 #: dialogs/keyboard-settings/xfce4-keyboard-settings.desktop.in:5
 msgid "Edit keyboard settings and application shortcuts"
-msgstr ""
-"Пернетақта баптауларын және қолданбаларға арналған пернелер тіркесімдерін "
-"түзету"
+msgstr "Пернетақта баптауларын және қолданбаларға арналған пернелер тіркесімдерін түзету"
 
 #: dialogs/keyboard-settings/xfce4-keyboard-settings.desktop.in:6
 msgid "numlock;keyboard;layout;shortcuts;"
@@ -2241,12 +2129,8 @@ msgid ""
 msgid_plural ""
 "Open <i>%s</i>, other files of type \"%s\", and %d other selected MIME types"
 " with:"
-msgstr[0] ""
-"<i>%s</i> файлын, «%s» түріндегі басқа файлдарды және таңдалған тағы %d MIME"
-" түріндегі файлдарды ашатын қолданба:"
-msgstr[1] ""
-"<i>%s</i> файлын, «%s» түріндегі басқа файлдарды және таңдалған тағы %d MIME"
-" түріндегі файлдарды ашатын қолданба:"
+msgstr[0] "<i>%s</i> файлын, «%s» түріндегі басқа файлдарды және таңдалған тағы %d MIME түріндегі файлдарды ашатын қолданба:"
+msgstr[1] "<i>%s</i> файлын, «%s» түріндегі басқа файлдарды және таңдалған тағы %d MIME түріндегі файлдарды ашатын қолданба:"
 
 #: dialogs/mime-settings/xfce-mime-chooser.c:650
 #, c-format
@@ -2256,8 +2140,7 @@ msgstr "Жаңа «%s» қолданбасын қосу сәтсіз аяқта�
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:132
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:139
 msgid "Press left mouse button to change the selected application."
-msgstr ""
-"Таңдалған қолданбаны өзгерту үшін тышқанның сол жақ батырмасын басыңыз."
+msgstr "Таңдалған қолданбаны өзгерту үшін тышқанның сол жақ батырмасын басыңыз."
 
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:138
 msgid "Application Chooser Button"
@@ -2340,65 +2223,49 @@ msgstr "Пайдаланушылық видео плеерді таңдау"
 msgid ""
 "Specify the application you want to use\n"
 "as default Web Browser for Xfce:"
-msgstr ""
-"Xfce ортасында бастапқы веб-браузер ретінде\n"
-"пайдаланғыңыз келетін қолданбаны көрсетіңіз:"
+msgstr "Xfce ортасында бастапқы веб-браузер ретінде\nпайдаланғыңыз келетін қолданбаны көрсетіңіз:"
 
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:540
 msgid ""
 "Specify the application you want to use\n"
 "as default Mail Reader for Xfce:"
-msgstr ""
-"Xfce ортасында бастапқы пошта қолданбасы ретінде\n"
-"пайдаланғыңыз келетін қолданбаны көрсетіңіз:"
+msgstr "Xfce ортасында бастапқы пошта қолданбасы ретінде\nпайдаланғыңыз келетін қолданбаны көрсетіңіз:"
 
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:541
 msgid ""
 "Specify the application you want to use\n"
 "as default File Manager for Xfce:"
-msgstr ""
-"Xfce ортасында бастапқы файл басқарушысы ретінде\n"
-"пайдаланғыңыз келетін қолданбаны көрсетіңіз:"
+msgstr "Xfce ортасында бастапқы файл басқарушысы ретінде\nпайдаланғыңыз келетін қолданбаны көрсетіңіз:"
 
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:542
 msgid ""
 "Specify the application you want to use\n"
 "as default Terminal Emulator for Xfce:"
-msgstr ""
-"Xfce ортасында бастапқы терминал эмуляторы ретінде\n"
-"пайдаланғыңыз келетін қолданбаны көрсетіңіз:"
+msgstr "Xfce ортасында бастапқы терминал эмуляторы ретінде\nпайдаланғыңыз келетін қолданбаны көрсетіңіз:"
 
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:543
 msgid ""
 "Specify the application you want to use\n"
 "as default Text Editor for Xfce:"
-msgstr ""
-"Xfce ортасында бастапқы мәтіндік өңдегіш ретінде\n"
-"пайдаланғыңыз келетін қолданбаны көрсетіңіз:"
+msgstr "Xfce ортасында бастапқы мәтіндік өңдегіш ретінде\nпайдаланғыңыз келетін қолданбаны көрсетіңіз:"
 
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:544
 msgid ""
 "Specify the application you want to use\n"
 "as default Image Viewer for Xfce:"
-msgstr ""
-"Xfce ортасында бастапқы суреттерді қарау құралы ретінде\n"
-"пайдаланғыңыз келетін қолданбаны көрсетіңіз:"
+msgstr "Xfce ортасында бастапқы суреттерді қарау құралы ретінде\nпайдаланғыңыз келетін қолданбаны көрсетіңіз:"
 
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:545
 msgid ""
 "Specify the application you want to use\n"
 "as default Audio Player for Xfce:"
-msgstr ""
-"Xfce ортасында бастапқы аудио плеер ретінде\n"
-"пайдаланғыңыз келетін қолданбаны көрсетіңіз:"
+msgstr "Xfce ортасында бастапқы аудио плеер ретінде\nпайдаланғыңыз келетін қолданбаны көрсетіңіз:"
 
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:546
 msgid ""
 "Specify the application you want to use\n"
 "as default Video Player for Xfce:"
-msgstr ""
-"Xfce ортасында бастапқы видео плеер ретінде\n"
-"пайдаланғыңыз келетін қолданбаны көрсетіңіз:"
+msgstr "Xfce ортасында бастапқы видео плеер ретінде\nпайдаланғыңыз келетін қолданбаны көрсетіңіз:"
 
 #: dialogs/mime-settings/xfce-mime-helper-chooser.c:610
 msgid "Browse the file system to choose a custom command."
@@ -2420,65 +2287,49 @@ msgstr "Таңдаулы қолданбаны таңдау"
 msgid ""
 "Please choose your preferred Web\n"
 "Browser now and click OK to proceed."
-msgstr ""
-"Қалаған веб-браузерді таңдап,\n"
-"жалғастыру үшін «ОК» батырмасын басыңыз."
+msgstr "Қалаған веб-браузерді таңдап,\nжалғастыру үшін «ОК» батырмасын басыңыз."
 
 #: dialogs/mime-settings/xfce-mime-helper-launcher-dialog.c:244
 msgid ""
 "Please choose your preferred Mail Reader\n"
 "now and click OK to proceed."
-msgstr ""
-"Қалаған пошта қолданбасын таңдап,\n"
-"жалғастыру үшін «ОК» батырмасын басыңыз."
+msgstr "Қалаған пошта қолданбасын таңдап,\nжалғастыру үшін «ОК» батырмасын басыңыз."
 
 #: dialogs/mime-settings/xfce-mime-helper-launcher-dialog.c:246
 msgid ""
 "Please choose your preferred File Manager\n"
 "now and click OK to proceed."
-msgstr ""
-"Қалаған файл басқарушысын таңдап,\n"
-"жалғастыру үшін «ОК» батырмасын басыңыз."
+msgstr "Қалаған файл басқарушысын таңдап,\nжалғастыру үшін «ОК» батырмасын басыңыз."
 
 #: dialogs/mime-settings/xfce-mime-helper-launcher-dialog.c:248
 msgid ""
 "Please choose your preferred Terminal\n"
 "Emulator now and click OK to proceed."
-msgstr ""
-"Қалаған терминал эмуляторын таңдап,\n"
-"жалғастыру үшін «ОК» батырмасын басыңыз."
+msgstr "Қалаған терминал эмуляторын таңдап,\nжалғастыру үшін «ОК» батырмасын басыңыз."
 
 #: dialogs/mime-settings/xfce-mime-helper-launcher-dialog.c:250
 msgid ""
 "Please choose your preferred Text\n"
 "Editor now and click OK to proceed."
-msgstr ""
-"Қалаған мәтіндік өңдегішті таңдап,\n"
-"жалғастыру үшін «ОК» батырмасын басыңыз."
+msgstr "Қалаған мәтіндік өңдегішті таңдап,\nжалғастыру үшін «ОК» батырмасын басыңыз."
 
 #: dialogs/mime-settings/xfce-mime-helper-launcher-dialog.c:252
 msgid ""
 "Please choose your preferred Image\n"
 "Viewer now and click OK to proceed."
-msgstr ""
-"Қалаған суреттерді қарау құралын таңдап,\n"
-"жалғастыру үшін «ОК» батырмасын басыңыз."
+msgstr "Қалаған суреттерді қарау құралын таңдап,\nжалғастыру үшін «ОК» батырмасын басыңыз."
 
 #: dialogs/mime-settings/xfce-mime-helper-launcher-dialog.c:254
 msgid ""
 "Please choose your preferred Audio\n"
 "Player now and click OK to proceed."
-msgstr ""
-"Қалаған аудио плеерді таңдап,\n"
-"жалғастыру үшін «ОК» батырмасын басыңыз."
+msgstr "Қалаған аудио плеерді таңдап,\nжалғастыру үшін «ОК» батырмасын басыңыз."
 
 #: dialogs/mime-settings/xfce-mime-helper-launcher-dialog.c:256
 msgid ""
 "Please choose your preferred Video\n"
 "Player now and click OK to proceed."
-msgstr ""
-"Қалаған видео плеерді таңдап,\n"
-"жалғастыру үшін «ОК» батырмасын басыңыз."
+msgstr "Қалаған видео плеерді таңдап,\nжалғастыру үшін «ОК» батырмасын басыңыз."
 
 #: dialogs/mime-settings/xfce-mime-helper-main.c:25
 msgid "Failed to execute default Web Browser"
@@ -2525,9 +2376,7 @@ msgstr "Нұсқа туралы ақпаратты көрсетіп, шығу"
 msgid ""
 "Launch the default helper of TYPE with the optional PARAMETER, where TYPE is"
 " one of the following values."
-msgstr ""
-"Көрсетілген ТҮР үшін бастапқы көмекші қолданбаны іске қосу. Қажет болса, "
-"ПАРАМЕТР беруге болады. ТҮР төмендегі мәндердің бірі болуы керек."
+msgstr "Көрсетілген ТҮР үшін бастапқы көмекші қолданбаны іске қосу. Қажет болса, ПАРАМЕТР беруге болады. ТҮР төмендегі мәндердің бірі болуы керек."
 
 #: dialogs/mime-settings/xfce-mime-helper-main.c:106
 #: dialogs/mime-settings/xfce-mime-helper-main.c:107
@@ -2537,9 +2386,7 @@ msgstr "ТҮР [ПАРАМЕТР]"
 #: dialogs/mime-settings/xfce-mime-helper-main.c:107
 msgid ""
 "Query the default helper of TYPE, where TYPE is one of the following values."
-msgstr ""
-"Көрсетілген ТҮР үшін бастапқы көмекші қолданбаны сұрау. ТҮР төмендегі "
-"мәндердің бірі болуы керек."
+msgstr "Көрсетілген ТҮР үшін бастапқы көмекші қолданбаны сұрау. ТҮР төмендегі мәндердің бірі болуы керек."
 
 #: dialogs/mime-settings/xfce-mime-helper-main.c:138
 msgid ""
@@ -2553,17 +2400,7 @@ msgid ""
 "  ImageViewer      - The preferred Image Viewer.\n"
 "  AudioPlayer      - The preferred Audio Player.\n"
 "  VideoPlayer      - The preferred Video Player.\n"
-msgstr ""
-"--launch және --query командалары ТҮР параметрінің мына мәндерін қолдайды:\n"
-"\n"
-"  WebBrowser       - Таңдаулы веб-браузер.\n"
-"  MailReader       - Таңдаулы пошта қолданбасы.\n"
-"  FileManager      - Таңдаулы файл басқарушысы.\n"
-"  TerminalEmulator - Таңдаулы терминал эмуляторы.\n"
-"  TextEditor       - Таңдаулы мәтіндік өңдегіш.\n"
-"  ImageViewer      - Таңдаулы суреттерді қарау құралы.\n"
-"  AudioPlayer      - Таңдаулы аудио плеер.\n"
-"  VideoPlayer      - Таңдаулы видео плеер.\n"
+msgstr "--launch және --query командалары ТҮР параметрінің мына мәндерін қолдайды:\n\n  WebBrowser       - Таңдаулы веб-браузер.\n  MailReader       - Таңдаулы пошта қолданбасы.\n  FileManager      - Таңдаулы файл басқарушысы.\n  TerminalEmulator - Таңдаулы терминал эмуляторы.\n  TextEditor       - Таңдаулы мәтіндік өңдегіш.\n  ImageViewer      - Таңдаулы суреттерді қарау құралы.\n  AudioPlayer      - Таңдаулы аудио плеер.\n  VideoPlayer      - Таңдаулы видео плеер.\n"
 
 #: dialogs/mime-settings/xfce-mime-helper-main.c:238
 #, c-format
@@ -2578,17 +2415,7 @@ msgid ""
 "Built with Gtk+-%d.%d.%d, running Gtk+-%d.%d.%d.\n"
 "\n"
 "Please report bugs to <%s>.\n"
-msgstr ""
-"%s (Xfce %s)\n"
-"\n"
-"Авторлық құқық (c) 2003-2006\n"
-"        os-cillation e.K. Барлық құқықтар қорғалған.\n"
-"\n"
-"Авторы — Benedikt Meurer <benny@xfce.org>.\n"
-"\n"
-"Gtk+-%d.%d.%d арқылы жиналған, Gtk+-%d.%d.%d арқылы жұмыс істеп тұр.\n"
-"\n"
-"Ақаулар туралы <%s> мекенжайына хабарлаңыз.\n"
+msgstr "%s (Xfce %s)\n\nАвторлық құқық (c) 2003-2006\n        os-cillation e.K. Барлық құқықтар қорғалған.\n\nАвторы — Benedikt Meurer <benny@xfce.org>.\n\nGtk+-%d.%d.%d арқылы жиналған, Gtk+-%d.%d.%d арқылы жұмыс істеп тұр.\n\nАқаулар туралы <%s> мекенжайына хабарлаңыз.\n"
 
 #: dialogs/mime-settings/xfce-mime-helper-main.c:265
 #, c-format
@@ -2626,9 +2453,7 @@ msgstr "Веб-браузер"
 msgid ""
 "The default Web Browser will be used to open hyperlinks and display help "
 "contents."
-msgstr ""
-"Бастапқы веб-браузер гиперсілтемелерді ашу және анықтама мазмұнын көрсету "
-"үшін қолданылады."
+msgstr "Бастапқы веб-браузер гиперсілтемелерді ашу және анықтама мазмұнын көрсету үшін қолданылады."
 
 #: dialogs/mime-settings/xfce-mime-window.c:244
 #: dialogs/mime-settings/xfce4-mail-reader.desktop.in:14
@@ -2639,9 +2464,7 @@ msgstr "Пошта қолданбасы"
 msgid ""
 "The default Mail Reader will be used to compose emails when you click on "
 "email addresses."
-msgstr ""
-"Электрондық пошта адресін шерткенде жаңа хат жазу үшін бастапқы пошта "
-"қолданбасы ашылады."
+msgstr "Электрондық пошта адресін шерткенде жаңа хат жазу үшін бастапқы пошта қолданбасы ашылады."
 
 #. Utilities
 #: dialogs/mime-settings/xfce-mime-window.c:266
@@ -2667,9 +2490,7 @@ msgstr "Терминал эмуляторы"
 msgid ""
 "The default Terminal Emulator will be used to run commands that require a "
 "CLI environment."
-msgstr ""
-"Бастапқы терминал эмуляторы командалық жолды қажет ететін командаларды "
-"орындау үшін қолданылады."
+msgstr "Бастапқы терминал эмуляторы командалық жолды қажет ететін командаларды орындау үшін қолданылады."
 
 #: dialogs/mime-settings/xfce-mime-window.c:331
 msgid "Text Editor"
@@ -2677,9 +2498,7 @@ msgstr "Мәтіндік өңдегіш"
 
 #: dialogs/mime-settings/xfce-mime-window.c:339
 msgid "The default Text Editor will be used to open and edit text files."
-msgstr ""
-"Бастапқы мәтіндік өңдегіш мәтіндік файлдарды ашу және түзету үшін "
-"қолданылады."
+msgstr "Бастапқы мәтіндік өңдегіш мәтіндік файлдарды ашу және түзету үшін қолданылады."
 
 #. Media
 #: dialogs/mime-settings/xfce-mime-window.c:354
@@ -2692,8 +2511,7 @@ msgstr "Суреттерді қарау құралы"
 
 #: dialogs/mime-settings/xfce-mime-window.c:375
 msgid "The default Image Viewer will be used to display image files."
-msgstr ""
-"Сурет файлдарын көрсету үшін бастапқы суреттерді қарау құралы қолданылады."
+msgstr "Сурет файлдарын көрсету үшін бастапқы суреттерді қарау құралы қолданылады."
 
 #: dialogs/mime-settings/xfce-mime-window.c:393
 msgid "Audio Player"
@@ -2768,9 +2586,7 @@ msgstr[1] "%d MIME түрі таңдалды"
 msgid ""
 "This will remove your custom mime-association and restore the system-wide "
 "default."
-msgstr ""
-"Осы MIME түрі үшін өзіңіз таңдаған қолданбамен байланыс жойылып, жүйенің "
-"бастапқы баптауы қалпына келтіріледі."
+msgstr "Осы MIME түрі үшін өзіңіз таңдаған қолданбамен байланыс жойылып, жүйенің бастапқы баптауы қалпына келтіріледі."
 
 #: dialogs/mime-settings/xfce-mime-window.c:1284
 #, c-format
@@ -2798,16 +2614,11 @@ msgstr "Таңдаулы қолданбаларды MIME түрлерімен б
 msgid ""
 "file;type;extension;association;open with;web browser;mail reader;file "
 "manager;terminal emulator;"
-msgstr ""
-"file;type;extension;association;open with;web browser;mail reader;file "
-"manager;terminal emulator;файл;түрі;кеңейтім;байланыс;көмегімен ашу;веб-"
-"браузер;пошта қолданбасы;файл басқарушысы;терминал эмуляторы;"
+msgstr "file;type;extension;association;open with;web browser;mail reader;file manager;terminal emulator;файл;түрі;кеңейтім;байланыс;көмегімен ашу;веб-браузер;пошта қолданбасы;файл басқарушысы;терминал эмуляторы;"
 
 #: dialogs/mime-settings/xfce4-file-manager.desktop.in:10
 msgid "file;manager;explorer;browse;filesystem;directory;folder;xfce;"
-msgstr ""
-"file;manager;explorer;browse;filesystem;directory;folder;xfce;файл;басқарушы;шолушы;шолу;файлдық"
-" жүйе;каталог;бума;"
+msgstr "file;manager;explorer;browse;filesystem;directory;folder;xfce;файл;басқарушы;шолушы;шолу;файлдық жүйе;каталог;бума;"
 
 #: dialogs/mime-settings/xfce4-file-manager.desktop.in:15
 msgid "Browse the file system"
@@ -3117,9 +2928,7 @@ msgstr "Меңзегіш құрылғының жұмысын және сыртқ
 #: dialogs/mouse-settings/xfce4-mouse-settings.desktop.in:6
 msgid ""
 "settings;buttons;scroll;direction;pointer;speed;double click;theme;wheel;"
-msgstr ""
-"баптаулар;батырмалар;айналдыру;бағыт;курсор;жылдамдық;қос "
-"шерту;тема;дөңгелек;"
+msgstr "баптаулар;батырмалар;айналдыру;бағыт;курсор;жылдамдық;қос шерту;тема;дөңгелек;"
 
 #: xfce4-settings-editor/main.c:182
 #: xfce4-settings-editor/xfce4-settings-editor.desktop.in:3
@@ -3196,9 +3005,7 @@ msgstr "Қос дәлдікті нақты сан"
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:841
 msgid "Resetting a channel will permanently remove those custom settings."
-msgstr ""
-"Арнаны бастапқы күйге келтіргенде, пайдаланушылық баптаулар толығымен "
-"өшіріледі."
+msgstr "Арнаны бастапқы күйге келтіргенде, пайдаланушылық баптаулар толығымен өшіріледі."
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:849
 msgid "_Reset Channel"
@@ -3207,8 +3014,7 @@ msgstr "Арна_ны бастапқы күйге келтіру"
 #: xfce4-settings-editor/xfce-settings-editor-box.c:850
 #, c-format
 msgid "Are you sure you want to reset channel \"%s\" and all its properties?"
-msgstr ""
-"«%s» арнасын және оның барлық қасиеттерін бастапқы күйге келтіру керек пе?"
+msgstr "«%s» арнасын және оның барлық қасиеттерін бастапқы күйге келтіру керек пе?"
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:925
 msgid "reset"
@@ -3242,9 +3048,7 @@ msgstr "Жаңарту"
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:1585
 msgid "Resetting a property will permanently remove those custom settings."
-msgstr ""
-"Қасиетті бастапқы күйге келтіргенде, пайдаланушылық баптаулар толығымен "
-"өшіріледі."
+msgstr "Қасиетті бастапқы күйге келтіргенде, пайдаланушылық баптаулар толығымен өшіріледі."
 
 #: xfce4-settings-editor/xfce-settings-editor-box.c:1589
 #, c-format
@@ -3305,16 +3109,11 @@ msgid ""
 "Property names can only include the ASCII characters A-Z, a-z, 0-9, '_', "
 "'-', ':', '.', ',', '[', ']', '{', '}', '<' and '>', as well as '/' as a "
 "separator"
-msgstr ""
-"Қасиет атауында тек мына ASCII таңбаларын қолдануға болады: A-Z, a-z, 0-9, "
-"'_', '-', ':', '.', ',', '[', ']', '{', '}', '<' және '>'. Бөлгіш ретінде "
-"'/' таңбасы қолданылады"
+msgstr "Қасиет атауында тек мына ASCII таңбаларын қолдануға болады: A-Z, a-z, 0-9, '_', '-', ':', '.', ',', '[', ']', '{', '}', '<' және '>'. Бөлгіш ретінде '/' таңбасы қолданылады"
 
 #: xfce4-settings-editor/xfce-settings-prop-dialog.c:405
 msgid "Property names cannot have two or more consecutive '/' characters"
-msgstr ""
-"Қасиет атауында «/» таңбасын екі немесе одан көп рет қатар қолдануға "
-"болмайды"
+msgstr "Қасиет атауында «/» таңбасын екі немесе одан көп рет қатар қолдануға болмайды"
 
 #: xfce4-settings-editor/xfce-settings-prop-dialog.c:419
 msgid "Property names cannot end with a '/' character"
@@ -3417,9 +3216,7 @@ msgstr "Іске қосылған xsettings қызметін алмастыру 
 
 #: xfsettingsd/main.c:101
 msgid "Allow xfsettingsd to start even if another instance is running"
-msgstr ""
-"Басқа данасы жұмыс істеп тұрса да, xfsettingsd қызметін іске қосуға рұқсат "
-"ету"
+msgstr "Басқа данасы жұмыс істеп тұрса да, xfsettingsd қызметін іске қосуға рұқсат ету"
 
 #. value in xfconf isn't a string, so make a default one
 #: xfsettingsd/workspaces.c:313 xfsettingsd/workspaces.c:370

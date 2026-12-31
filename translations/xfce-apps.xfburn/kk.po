@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-09-27 01:10+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:34+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2014-2015,2018-2019,2022,2024\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-apps/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -44,9 +44,7 @@ msgstr "Жазуға болатын дискіні салып, Enter перне�
 
 #: xfburn/xfburn-global.h:31
 msgid "Cannot determine disc status - hit enter to try again."
-msgstr ""
-"Дискінің қалып-күйін анықтау мүмкін емес. Қайталап көру үшін Enter пернесін "
-"басыңыз."
+msgstr "Дискінің қалып-күйін анықтау мүмкін емес. Қайталап көру үшін Enter пернесін басыңыз."
 
 #: xfburn/xfburn-global.h:32
 msgid "CD copying finished successfully."
@@ -314,22 +312,16 @@ msgstr "Бейнені жазу..."
 msgid ""
 "<span weight=\"bold\" foreground=\"darkred\" stretch=\"semiexpanded\">Please"
 " select an image to burn</span>"
-msgstr ""
-"<span weight=\"bold\" foreground=\"darkred\" "
-"stretch=\"semiexpanded\">Жазылатын диск бейнесін таңдаңыз</span>"
+msgstr "<span weight=\"bold\" foreground=\"darkred\" stretch=\"semiexpanded\">Жазылатын диск бейнесін таңдаңыз</span>"
 
 #: xfburn/xfburn-burn-image-dialog.c:497
 msgid ""
 "Cannot append data to multisession disc in this write mode (use TAO instead)"
-msgstr ""
-"Бұл жазу режимінде көп сеансты дискіге деректер қосуға болмайды (оның орнына"
-" TAO қолданыңыз)"
+msgstr "Бұл жазу режимінде көп сеансты дискіге деректер қосуға болмайды (оның орнына TAO қолданыңыз)"
 
 #: xfburn/xfburn-burn-image-dialog.c:501
 msgid "Closed disc with data detected. Need blank or appendable disc"
-msgstr ""
-"Жабылған диск анықталды. Дискіні тазалаңыз немесе деректер қосуға болатын "
-"басқа диск салыңыз"
+msgstr "Жабылған диск анықталды. Дискіні тазалаңыз немесе деректер қосуға болатын басқа диск салыңыз"
 
 #: xfburn/xfburn-burn-image-dialog.c:503
 msgid "No disc detected in drive"
@@ -351,9 +343,7 @@ msgstr "Бейне көлемін анықтау мүмкін емес"
 msgid ""
 "Make sure you selected a valid file and you have the proper permissions to "
 "access it."
-msgstr ""
-"Файлдың жарамды екеніне және оған қол жеткізуге рұқсатыңыз бар екеніне көз "
-"жеткізіңіз."
+msgstr "Файлдың жарамды екеніне және оған қол жеткізуге рұқсатыңыз бар екеніне көз жеткізіңіз."
 
 #: xfburn/xfburn-compositions-notebook.c:97
 msgid "Audio composition"
@@ -485,18 +475,14 @@ msgstr "Деректер %s~%d"
 msgid ""
 "%s cannot be added to the composition, because it exceeds the maximum "
 "allowed file size for iso9660."
-msgstr ""
-"«%s» файлын жобаға қосу мүмкін емес. Оның өлшемі iso9660 үшін рұқсат етілген"
-" шектен асады."
+msgstr "«%s» файлын жобаға қосу мүмкін емес. Оның өлшемі iso9660 үшін рұқсат етілген шектен асады."
 
 #: xfburn/xfburn-data-composition.c:1138
 #, c-format
 msgid ""
 "%s is larger than what iso9660 level 2 allows. This can be a problem for old"
 " systems or software."
-msgstr ""
-"«%s» файлының өлшемі iso9660 стандартының 2-деңгейінде рұқсат етілген шектен"
-" асады. Ескі жүйелерде немесе бағдарламаларда мәселе туындауы мүмкін."
+msgstr "«%s» файлының өлшемі iso9660 стандартының 2-деңгейінде рұқсат етілген шектен асады. Ескі жүйелерде немесе бағдарламаларда мәселе туындауы мүмкін."
 
 #: xfburn/xfburn-data-composition.c:1222
 #: xfburn/xfburn-audio-composition.c:1031
@@ -509,10 +495,7 @@ msgid ""
 "You are about to add your home directory to the composition. This is likely to take a very long time, and also to be too big to fit on one disc.\n"
 "\n"
 "Are you sure you want to proceed?"
-msgstr ""
-"Үй бумасын жобаға қосу өте ұзаққа созылуы мүмкін. Деректер бір дискіге сыймауы да мүмкін.\n"
-"\n"
-"Жалғастыру керек пе?"
+msgstr "Үй бумасын жобаға қосу өте ұзаққа созылуы мүмкін. Деректер бір дискіге сыймауы да мүмкін.\n\nЖалғастыру керек пе?"
 
 #: xfburn/xfburn-data-composition.c:1391
 #, c-format
@@ -711,16 +694,12 @@ msgstr "%s пайдаланушысының үй бумасы"
 #: xfburn/xfburn-udev-manager.c:475
 #, c-format
 msgid "Failed to unmount '%s'. Drive cannot be used for burning."
-msgstr ""
-"«%s» құрылғысын тіркеуден шығару сәтсіз аяқталды. Диск жетегін жазу үшін "
-"қолдану мүмкін емес."
+msgstr "«%s» құрылғысын тіркеуден шығару сәтсіз аяқталды. Диск жетегін жазу үшін қолдану мүмкін емес."
 
 #. || G_OPTION_FLAG_FILENAME
 #: xfburn/xfburn-main.c:74
 msgid "Open the burn image dialog, optionally followed by the image filename"
-msgstr ""
-"Диск бейнесін жазу сұхбат терезесін ашу. Одан кейін бейне файлының атауын "
-"көрсетуге болады"
+msgstr "Диск бейнесін жазу сұхбат терезесін ашу. Одан кейін бейне файлының атауын көрсетуге болады"
 
 #: xfburn/xfburn-main.c:76
 msgid "Open the blank disc dialog"
@@ -730,17 +709,13 @@ msgstr "Дискіні тазарту сұхбат терезесін ашу"
 msgid ""
 "Start a data composition, optionally followed by files/directories to be "
 "added to the composition"
-msgstr ""
-"Деректер жобасын бастау. Одан кейін жобаға қосылатын файлдар мен бумаларды "
-"көрсетуге болады"
+msgstr "Деректер жобасын бастау. Одан кейін жобаға қосылатын файлдар мен бумаларды көрсетуге болады"
 
 #: xfburn/xfburn-main.c:80
 msgid ""
 "Start an audio composition, optionally followed by files/directories to be "
 "added to the composition"
-msgstr ""
-"Аудио жобасын бастау. Одан кейін жобаға қосылатын файлдар мен бумаларды "
-"көрсетуге болады"
+msgstr "Аудио жобасын бастау. Одан кейін жобаға қосылатын файлдар мен бумаларды көрсетуге болады"
 
 #: xfburn/xfburn-main.c:82
 msgid ""
@@ -751,9 +726,7 @@ msgstr "Транскодерді таңдау, қолжетімділерін к
 msgid ""
 "Start the file browser in the specified directory, or the current directory "
 "if none is specified (the default is to start in your home directory)"
-msgstr ""
-"Файл браузерін көрсетілген бумада немесе бума көрсетілмесе, ағымдағы бумада "
-"іске қосу (бастапқыда үй бумасында ашылады)"
+msgstr "Файл браузерін көрсетілген бумада немесе бума көрсетілмесе, ағымдағы бумада іске қосу (бастапқыда үй бумасында ашылады)"
 
 #: xfburn/xfburn-main.c:86
 msgid "Display program version and exit"
@@ -762,8 +735,7 @@ msgstr "Бағдарлама нұсқасын көрсету және шығу"
 #: xfburn/xfburn-main.c:88
 msgid ""
 "Show main program even when other action is specified on the command line."
-msgstr ""
-"Командалық жолда басқа әрекет көрсетілсе де, негізгі бағдарламаны көрсету."
+msgstr "Командалық жолда басқа әрекет көрсетілсе де, негізгі бағдарламаны көрсету."
 
 #: xfburn/xfburn-main.c:194 xfburn/xfburn-main-window.c:143
 #: xfburn.desktop.in:5 org.xfce.xfburn.appdata.xml.in:8
@@ -775,9 +747,7 @@ msgstr "Xfburn"
 msgid ""
 "%s: %s\n"
 "Try %s --help to see a full list of available command line options.\n"
-msgstr ""
-"%s: %s\n"
-"Қолжетімді командалық жол опцияларының толық тізімін көру үшін %s --help командасын орындаңыз.\n"
+msgstr "%s: %s\nҚолжетімді командалық жол опцияларының толық тізімін көру үшін %s --help командасын орындаңыз.\n"
 
 #: xfburn/xfburn-main.c:212
 msgid "Unable to initialize the burning backend."
@@ -792,19 +762,14 @@ msgid ""
 "Possibly the disc(s) are in use, and cannot get accessed.\n"
 "\n"
 "If no disc is in the drive, check that you have read and write access to the drive with the current user."
-msgstr ""
-"Дискілер қолданыста болғандықтан, оларға қол жеткізу мүмкін болмауы ықтимал.\n"
-"\n"
-"Жетекте диск болмаса, ағымдағы пайдаланушының жетекке оқу және жазу үшін қол жеткізу құқығын тексеріңіз."
+msgstr "Дискілер қолданыста болғандықтан, оларға қол жеткізу мүмкін болмауы ықтимал.\n\nЖетекте диск болмаса, ағымдағы пайдаланушының жетекке оқу және жазу үшін қол жеткізу құқығын тексеріңіз."
 
 #: xfburn/xfburn-main.c:321
 #, c-format
 msgid ""
 "Failed to initialize %s transcoder: %s\n"
 "\t(falling back to basic implementation)"
-msgstr ""
-"%s транскодерін іске қосу сәтсіз аяқталды: %s\n"
-"\t(қарапайым транскодерге ауысу)"
+msgstr "%s транскодерін іске қосу сәтсіз аяқталды: %s\n\t(қарапайым транскодерге ауысу)"
 
 #: xfburn/xfburn-main.c:364
 #, c-format
@@ -863,14 +828,11 @@ msgstr "Пішімдеу..."
 msgid ""
 "Cannot append data to multisession disc in this write mode (use TAO "
 "instead)."
-msgstr ""
-"Бұл режимде көп сеансты дискіге деректер қосуға болмайды (оның орнына TAO "
-"қолданыңыз)."
+msgstr "Бұл режимде көп сеансты дискіге деректер қосуға болмайды (оның орнына TAO қолданыңыз)."
 
 #: xfburn/xfburn-perform-burn.c:255
 msgid "Closed disc with data detected, a blank or appendable disc is needed."
-msgstr ""
-"Деректері бар жабылған диск анықталды. Бос немесе жабылмаған диск қажет."
+msgstr "Деректері бар жабылған диск анықталды. Бос немесе жабылмаған диск қажет."
 
 #: xfburn/xfburn-perform-burn.c:257
 msgid "No disc detected in drive."
@@ -1226,15 +1188,7 @@ msgid ""
 "compositions from different types of\n"
 "audio files, please compile with\n"
 "gstreamer support."
-msgstr ""
-"Қарапайым транскодер бағдарламаға кірістірілген\n"
-"және қосымша кітапханаларды қажет етпейді.\n"
-"Бірақ ол тек сығылмаған .wav файлдарын\n"
-"өңдей алады.\n"
-"Түрлі пішімдегі аудиофайлдардан\n"
-"аудио жобаларын жасау үшін\n"
-"бағдарламаны GStreamer қолдауымен\n"
-"қайта құрастырыңыз."
+msgstr "Қарапайым транскодер бағдарламаға кірістірілген\nжәне қосымша кітапханаларды қажет етпейді.\nБірақ ол тек сығылмаған .wav файлдарын\nөңдей алады.\nТүрлі пішімдегі аудиофайлдардан\nаудио жобаларын жасау үшін\nбағдарламаны GStreamer қолдауымен\nқайта құрастырыңыз."
 
 #: xfburn/xfburn-transcoder-basic.c:149
 #, c-format
@@ -1273,12 +1227,7 @@ msgid ""
 "You do not have a decoder installed to handle this file.\n"
 "Probably you need to look at the gst-plugins-* packages\n"
 "for the necessary plugins.\n"
-msgstr ""
-"%s жоқ.\n"
-"\n"
-"Бұл файлды өңдейтін декодер орнатылмаған.\n"
-"Қажетті плагиндерді gst-plugins-* дестелерінен\n"
-"іздеп көріңіз.\n"
+msgstr "%s жоқ.\n\nБұл файлды өңдейтін декодер орнатылмаған.\nҚажетті плагиндерді gst-plugins-* дестелерінен\nіздеп көріңіз.\n"
 
 #: xfburn/xfburn-transcoder-gst.c:535
 msgid "File content has a decoder but is not audio."
@@ -1294,15 +1243,7 @@ msgid ""
 "If an audio file is not recognized, make sure\n"
 "that you have the 'good','bad', and 'ugly'\n"
 "gstreamer plugin packages installed."
-msgstr ""
-"GStreamer транскодері аудио жобаларын жасау үшін\n"
-"GStreamer кітапханасын қолданады.\n"
-"\n"
-"Тиісті плагиндер орнатылса, аудиофайлдардың\n"
-"барлық дерлік түріне қолдау көрсетіледі.\n"
-"Аудиофайл танылмаса, GStreamer плагиндерінің\n"
-"«good», «bad» және «ugly» дестелері\n"
-"орнатылғанын тексеріңіз."
+msgstr "GStreamer транскодері аудио жобаларын жасау үшін\nGStreamer кітапханасын қолданады.\n\nТиісті плагиндер орнатылса, аудиофайлдардың\nбарлық дерлік түріне қолдау көрсетіледі.\nАудиофайл танылмаса, GStreamer плагиндерінің\n«good», «bad» және «ugly» дестелері\nорнатылғанын тексеріңіз."
 
 #: xfburn/xfburn-transcoder-gst.c:618
 msgid "No information available on which plugin is required."
@@ -1508,9 +1449,4 @@ msgid ""
 "blank CD/DVD(-RW)s, burn and create iso images, audio CDs, as well as burn "
 "personal compositions of data to either CD or DVD. It is stable and under "
 "ongoing development."
-msgstr ""
-"Xfburn — libburnia кітапханасына негізделген CD/DVD жазу сайманы. Оның "
-"көмегімен CD/DVD(-RW) дискілерін тазартуға, ISO бейнелері мен аудио CD "
-"дискілерін жасауға және жазуға, сондай-ақ таңдалған деректерді CD немесе DVD"
-" дискісіне жазуға болады. Бағдарлама тұрақты жұмыс істейді және үнемі "
-"жетілдіріліп отырады."
+msgstr "Xfburn — libburnia кітапханасына негізделген CD/DVD жазу сайманы. Оның көмегімен CD/DVD(-RW) дискілерін тазартуға, ISO бейнелері мен аудио CD дискілерін жасауға және жазуға, сондай-ақ таңдалған деректерді CD немесе DVD дискісіне жазуға болады. Бағдарлама тұрақты жұмыс істейді және үнемі жетілдіріліп отырады."

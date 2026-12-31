@@ -8,12 +8,13 @@
 # Xfce Bot <transifex@xfce.org>, 2024
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
 # 
+#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: xfce-apps.catfish\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-11-08 12:56+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2018-06-28 22:08+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -668,7 +669,6 @@ msgstr ""
 msgid "file"
 msgid_plural "files"
 msgstr[0] "файл"
-msgstr[1] "файл"
 msgstr[1] "файл"
 
 #: catfish/CatfishWindow.py:2201

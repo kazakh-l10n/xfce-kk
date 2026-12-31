@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2024-05-12 00:51+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 19:11+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2013,2019,2024\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-panel-plugins/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -89,9 +89,7 @@ msgstr "Құрылғы тіркеуден шығарылуда"
 msgid ""
 "The device \"%s\" is being unmounted by the system. Please do not remove the"
 " media or disconnect the drive"
-msgstr ""
-"Жүйе «%s» құрылғысын тіркеуден шығарып жатыр. Дискіні немесе тасымалдағышты "
-"әзірге алып тастамаңыз."
+msgstr "Жүйе «%s» құрылғысын тіркеуден шығарып жатыр. Дискіні немесе тасымалдағышты әзірге алып тастамаңыз."
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: panel-plugin/model_volumes_notify.c:138
@@ -106,9 +104,7 @@ msgstr "Құрылғыға деректер жазылуда"
 msgid ""
 "There is data that needs to be written to the device \"%s\" before it can be"
 " removed. Please do not remove the media or disconnect the drive"
-msgstr ""
-"«%s» құрылғысын ажыратпас бұрын оған деректер жазылуы керек. Дискіні немесе "
-"тасымалдағышты әзірге алып тастамаңыз."
+msgstr "«%s» құрылғысын ажыратпас бұрын оған деректер жазылуы керек. Дискіні немесе тасымалдағышты әзірге алып тастамаңыз."
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: panel-plugin/model_volumes_notify.c:253

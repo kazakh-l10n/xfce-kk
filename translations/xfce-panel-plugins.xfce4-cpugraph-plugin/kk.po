@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-07-18 11:06+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:54+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010,2020\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-panel-plugins/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -58,9 +58,7 @@ msgstr "Іске қосу туралы хабарландыруды қолдан
 msgid ""
 "Color used to highlight potentially suboptimal\n"
 "placement of threads on CPUs with SMT"
-msgstr ""
-"SMT бар процессорларда ағындардың ықтимал тиімсіз орналасуын\n"
-"түспен ерекшелеуге арналған түс"
+msgstr "SMT бар процессорларда ағындардың ықтимал тиімсіз орналасуын\nтүспен ерекшелеуге арналған түс"
 
 #: panel-plugin/properties.cc:172
 msgid "Display SMT statistics"
@@ -206,9 +204,7 @@ msgstr "Плагинді сол жақ батырмамен шерткенде �
 
 #: panel-plugin/properties.cc:486
 msgid "If not specified, it defaults to xfce4-taskmanager, htop or top."
-msgstr ""
-"Көрсетілмеген жағдайда, бастапқыда xfce4-taskmanager, htop немесе top "
-"қолданылады."
+msgstr "Көрсетілмеген жағдайда, бастапқыда xfce4-taskmanager, htop немесе top қолданылады."
 
 #: panel-plugin/properties.cc:514
 msgid "Disabled"

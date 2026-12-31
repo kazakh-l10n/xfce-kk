@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-12-03 00:57+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:40+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2022,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-apps/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -96,10 +96,7 @@ msgid ""
 "Select a region to be captured by clicking a point of the screen without releasing the mouse button, dragging your mouse to the other corner of the region, and releasing the mouse button.\n"
 "\n"
 "Press Ctrl while dragging to move the region."
-msgstr ""
-"Түсірілетін аймақтың бір бұрышында тышқан батырмасын басып тұрып, курсорды қарама-қарсы бұрышқа апарыңыз да, батырманы жіберіңіз.\n"
-"\n"
-"Аймақты жылжыту үшін сүйреген кезде Ctrl пернесін басыңыз."
+msgstr "Түсірілетін аймақтың бір бұрышында тышқан батырмасын басып тұрып, курсорды қарама-қарсы бұрышқа апарыңыз да, батырманы жіберіңіз.\n\nАймақты жылжыту үшін сүйреген кезде Ctrl пернесін басыңыз."
 
 #: lib/screenshooter-dialogs.c:1001
 msgid "<span weight=\"bold\" stretch=\"semiexpanded\">Options</span>"
@@ -207,9 +204,7 @@ msgstr "Баптаулар"
 
 #: lib/screenshooter-dialogs.c:1509
 msgid "<span weight=\"bold\" stretch=\"semiexpanded\">Custom Actions</span>"
-msgstr ""
-"<span weight=\"bold\" stretch=\"semiexpanded\">Пайдаланушылық "
-"әрекеттер</span>"
+msgstr "<span weight=\"bold\" stretch=\"semiexpanded\">Пайдаланушылық әрекеттер</span>"
 
 #: lib/screenshooter-dialogs.c:1529
 msgid ""
@@ -217,11 +212,7 @@ msgid ""
 "screenshots after they are captured. You can find more examples in the <a "
 "href=\"https://docs.xfce.org/apps/xfce4-screenshooter/custom-"
 "actions#examples\">documentation</a>."
-msgstr ""
-"Скриншот түсірілгеннен кейін оны өңдеуге арналған пайдаланушылық әрекеттерді"
-" баптауға болады. Қосымша мысалдарды <a "
-"href=\"https://docs.xfce.org/apps/xfce4-screenshooter/custom-"
-"actions#examples\">құжаттамадан</a> қараңыз."
+msgstr "Скриншот түсірілгеннен кейін оны өңдеуге арналған пайдаланушылық әрекеттерді баптауға болады. Қосымша мысалдарды <a href=\"https://docs.xfce.org/apps/xfce4-screenshooter/custom-actions#examples\">құжаттамадан</a> қараңыз."
 
 #: lib/screenshooter-dialogs.c:1559
 msgid "Custom Action"
@@ -356,9 +347,7 @@ msgstr "Композиторда wl_shm жоқ"
 msgid ""
 "Compositor does not support wlr-screencopy-unstable-v1 nor ext-image-"
 "capture-source-v1/ext-image-copy-capture-v1"
-msgstr ""
-"Композитор wlr-screencopy-unstable-v1 хаттамасын да, ext-image-capture-"
-"source-v1/ext-image-copy-capture-v1 хаттамаларын да қолдамайды"
+msgstr "Композитор wlr-screencopy-unstable-v1 хаттамасын да, ext-image-capture-source-v1/ext-image-copy-capture-v1 хаттамаларын да қолдамайды"
 
 #: lib/screenshooter-capture-wayland.c:588
 #, c-format
@@ -394,9 +383,7 @@ msgid ""
 "Select a region to be captured by clicking a point of the screen without "
 "releasing the mouse button, dragging your mouse to the other corner of the "
 "region, and releasing the mouse button."
-msgstr ""
-"Түсірілетін аймақтың бір бұрышында тышқан батырмасын басып тұрып, курсорды "
-"қарама-қарсы бұрышқа апарыңыз да, батырманы жіберіңіз."
+msgstr "Түсірілетін аймақтың бір бұрышында тышқан батырмасын басып тұрып, курсорды қарама-қарсы бұрышқа апарыңыз да, батырманы жіберіңіз."
 
 #: src/main.c:84
 msgid ""
@@ -436,17 +423,13 @@ msgstr "--%s опциясы тек --fullscreen, --window немесе --region 
 msgid ""
 "%s: %s\n"
 "Try %s --help to see a full list of available command line options.\n"
-msgstr ""
-"%s: %s\n"
-"Қолжетімді командалық жол опцияларының толық тізімін көру үшін %s --help командасын орындаңыз.\n"
+msgstr "%s: %s\nҚолжетімді командалық жол опцияларының толық тізімін көру үшін %s --help командасын орындаңыз.\n"
 
 #: src/xfce4-screenshooter.desktop.in:5
 #: panel-plugin/screenshooter.desktop.in:5
 msgid ""
 "Take screenshots of the entire screen, of the active window or of a region"
-msgstr ""
-"Бүкіл экранның, белсенді терезенің немесе таңдалған аймақтың скриншотын "
-"түсіреді"
+msgstr "Бүкіл экранның, белсенді терезенің немесе таңдалған аймақтың скриншотын түсіреді"
 
 #: src/xfce4-screenshooter.appdata.xml.in:10
 msgid "xfce4-screenshooter"
@@ -463,8 +446,4 @@ msgid ""
 "and the action that will be done with the screenshot: save it to a file, "
 "copy it to the clipboard, open it using another application, or use your "
 "creativity with custom actions."
-msgstr ""
-"Бүкіл экранды, белсенді терезені немесе таңдалған аймақты түсіруге болады. "
-"Түсіру алдындағы кідірісті және скриншотпен орындалатын әрекетті таңдауға "
-"болады. Скриншотты файлға сақтауға, алмасу буферіне көшіруге, басқа "
-"қолданбада ашуға немесе өзіңіз баптаған әрекетті орындауға болады."
+msgstr "Бүкіл экранды, белсенді терезені немесе таңдалған аймақты түсіруге болады. Түсіру алдындағы кідірісті және скриншотпен орындалатын әрекетті таңдауға болады. Скриншотты файлға сақтауға, алмасу буферіне көшіруге, басқа қолданбада ашуға немесе өзіңіз баптаған әрекетті орындауға болады."

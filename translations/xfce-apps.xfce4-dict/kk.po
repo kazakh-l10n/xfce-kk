@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-07-18 11:03+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:37+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010,2013,2015-2017,2019,2021,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-apps/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -212,9 +212,7 @@ msgstr[1] "(бір уақытта %d сөз көрсету)"
 msgid ""
 "This is an easy speed reading utility to help train you to read faster. It "
 "does this by flashing words at a rapid rate on the screen."
-msgstr ""
-"Бұл қарапайым утилита жылдам оқуға жаттықтырады. Ол экранда сөздерді бірінен"
-" соң бірін жылдам көрсетеді."
+msgstr "Бұл қарапайым утилита жылдам оқуға жаттықтырады. Ол экранда сөздерді бірінен соң бірін жылдам көрсетеді."
 
 #: lib/speedreader.c:611
 msgid "_Words per Minute:"
@@ -237,10 +235,7 @@ msgid ""
 "Enter some text here you would like to read.\n"
 "\n"
 "Be relaxed and make yourself comfortable, then press Start to begin speed reading."
-msgstr ""
-"Оқығыңыз келетін мәтінді осында енгізіңіз.\n"
-"\n"
-"Ыңғайланып отырып, жылдам оқуды бастау үшін «Бастау» батырмасын басыңыз."
+msgstr "Оқығыңыз келетін мәтінді осында енгізіңіз.\n\nЫңғайланып отырып, жылдам оқуды бастау үшін «Бастау» батырмасын басыңыз."
 
 #: lib/speedreader.c:676
 msgid "Load the contents of a file"
@@ -249,8 +244,7 @@ msgstr "Файл мазмұнын жүктейді"
 #: lib/speedreader.c:681
 msgid ""
 "Clear the contents of the text field and paste the contents of the clipboard"
-msgstr ""
-"Мәтін өрісінің мазмұнын тазартып, алмасу буферінің мазмұнын кірістіреді"
+msgstr "Мәтін өрісінің мазмұнын тазартып, алмасу буферінің мазмұнын кірістіреді"
 
 #: lib/speedreader.c:685
 msgid "Clear the contents of the text field"
@@ -549,9 +543,7 @@ msgstr "URL:"
 msgid ""
 "Enter the URL of a web site which offers translation or dictionary services."
 " Use {word} as placeholder for the searched word."
-msgstr ""
-"Сөздік веб-сайтының іздеу сілтемесін енгізіңіз. Ізделетін сөздің орнын "
-"{word} арқылы белгілеңіз."
+msgstr "Сөздік веб-сайтының іздеу сілтемесін енгізіңіз. Ізделетін сөздің орнын {word} арқылы белгілеңіз."
 
 #: lib/prefs.c:640
 msgid "Spell Check Program:"
@@ -561,9 +553,7 @@ msgstr "Емлені тексеру бағдарламасы:"
 msgid ""
 "<i>The spell check program can be 'enchant-2', 'aspell', 'ispell' or any other spell check program which is compatible to the ispell command.\n"
 "The icon shows whether the entered command exists.</i>"
-msgstr ""
-"<i>«enchant-2», «aspell», «ispell» немесе ispell командасымен үйлесімді басқа емле тексеру бағдарламасын қолдануға болады.\n"
-"Таңбаша енгізілген команданың бар-жоғын көрсетеді.</i>"
+msgstr "<i>«enchant-2», «aspell», «ispell» немесе ispell командасымен үйлесімді басқа емле тексеру бағдарламасын қолдануға болады.\nТаңбаша енгізілген команданың бар-жоғын көрсетеді.</i>"
 
 #: lib/prefs.c:734
 #, c-format
@@ -572,11 +562,7 @@ msgid ""
 "HTTPS is not supported.\n"
 "Services like ChatGPT or Gemini are not supported, and there are no plans to add support.\n"
 "The prompt must include a %s placeholder where the search term will be inserted."
-msgstr ""
-"Бұл мүмкіндік Ollama немесе оның HTTP API интерфейсін іске асыратын кез келген қызметпен жұмыс істейді.\n"
-"HTTPS хаттамасына қолдау көрсетілмейді.\n"
-"ChatGPT немесе Gemini сияқты қызметтерге қолдау көрсетілмейді және мұндай қолдау жоспарланбаған.\n"
-"Сұрау мәтінінде ізделетін терминнің орнын көрсететін %s толтырғышы болуы керек."
+msgstr "Бұл мүмкіндік Ollama немесе оның HTTP API интерфейсін іске асыратын кез келген қызметпен жұмыс істейді.\nHTTPS хаттамасына қолдау көрсетілмейді.\nChatGPT немесе Gemini сияқты қызметтерге қолдау көрсетілмейді және мұндай қолдау жоспарланбаған.\nСұрау мәтінінде ізделетін терминнің орнын көрсететін %s толтырғышы болуы керек."
 
 #. model
 #: lib/prefs.c:763

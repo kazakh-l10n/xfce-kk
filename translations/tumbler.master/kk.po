@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Tumbler\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2023-05-30 00:47+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-02 20:39+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010,2017,2022\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/tumbler/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -20,8 +20,7 @@ msgstr ""
 
 #: tumblerd/tumbler-specialized-thumbnailer.c:433
 msgid "Failed to call the specialized thumbnailer: timeout"
-msgstr ""
-"Арнайы нобай жасау қызметін шақыру сәтсіз аяқталды: күту уақыты аяқталды"
+msgstr "Арнайы нобай жасау қызметін шақыру сәтсіз аяқталды: күту уақыты аяқталды"
 
 #: tumblerd/tumbler-specialized-thumbnailer.c:443
 #, c-format
@@ -90,8 +89,7 @@ msgstr "«%s» ішінен метадеректерді жүктеу сәтсі
 msgid ""
 "Invalid API key, you must be granted a valid key. The Movie DB backend will "
 "be disabled."
-msgstr ""
-"API кілті жарамсыз. Жарамды кілт алу қажет. Movie DB бэкенді сөндіріледі."
+msgstr "API кілті жарамсыз. Жарамды кілт алу қажет. Movie DB бэкенді сөндіріледі."
 
 #: plugins/cover-thumbnailer/cover-thumbnailer.c:586
 msgid "No poster key found in metadata"

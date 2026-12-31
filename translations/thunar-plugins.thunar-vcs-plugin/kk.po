@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Thunar Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-07-25 00:52+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:12+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/thunar-plugins/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -274,9 +274,7 @@ msgstr "Шешілді деп белгілеу"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:368
 msgid "Remove \"conflicted\" state on working copy files or directories"
-msgstr ""
-"Жұмыс көшірмесіндегі файлдар мен бумалардың «Қайшылық бар» қалып-күйін алып "
-"тастау"
+msgstr "Жұмыс көшірмесіндегі файлдар мен бумалардың «Қайшылық бар» қалып-күйін алып тастау"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:378 tvp-svn-helper/main.c:321
 #: tvp-svn-helper/tsh-revert.c:124 tvp-svn-helper/tsh-revert.c:137

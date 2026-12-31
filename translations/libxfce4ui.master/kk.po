@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Libxfce4ui\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-12-16 12:46+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"POT-Creation-Date: 2026-12-24 00:46+0100\n"
+"PO-Revision-Date: 2013-07-02 20:33+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2015-2017,2019-2022,2024,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/libxfce4ui/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -102,9 +102,7 @@ msgstr "Жүйе"
 msgid ""
 "Xfce is a collection of programs that together provide a full-featured desktop environment.\n"
 "The following programs are part of the Xfce core:"
-msgstr ""
-"Xfce — толыққанды жұмыс үстелі ортасын құрайтын бағдарламалар жинағы.\n"
-"Xfce өзегіне мына бағдарламалар кіреді:"
+msgstr "Xfce — толыққанды жұмыс үстелі ортасын құрайтын бағдарламалар жинағы.\nXfce өзегіне мына бағдарламалар кіреді:"
 
 #: libxfce4ui/resources/xfce4-about-dialog.glade:804
 msgid ""
@@ -115,14 +113,7 @@ msgid ""
 "Thank you for your interest in Xfce.\n"
 "\n"
 "\t- The Xfce Development Team"
-msgstr ""
-"Xfce — қолданба әзірлеуге арналған платформа да. Ол бағдарламашыларға жұмыс үстелі ортасымен үйлесетін қолданбалар жасауға көмектесетін бірнеше кітапхана ұсынады.\n"
-"\n"
-"Xfce құрамдастары еркін немесе ашық бастапқы код лицензияларымен таратылады. Қолданбаларға GPL немесе BSDL, ал кітапханаларға LGPL немесе BSDL лицензиясы қолданылады. Қосымша ақпаратты құжаттамадан, бастапқы кодтан немесе Xfce веб-сайтынан (<a href=\"https://www.xfce.org\">https://www.xfce.org</a>) қараңыз.\n"
-"\n"
-"Xfce жобасына қызығушылық танытқаныңызға рақмет.\n"
-"\n"
-"\t- Xfce әзірлеушілер тобы"
+msgstr "Xfce — қолданба әзірлеуге арналған платформа да. Ол бағдарламашыларға жұмыс үстелі ортасымен үйлесетін қолданбалар жасауға көмектесетін бірнеше кітапхана ұсынады.\n\nXfce құрамдастары еркін немесе ашық бастапқы код лицензияларымен таратылады. Қолданбаларға GPL немесе BSDL, ал кітапханаларға LGPL немесе BSDL лицензиясы қолданылады. Қосымша ақпаратты құжаттамадан, бастапқы кодтан немесе Xfce веб-сайтынан (<a href=\"https://www.xfce.org\">https://www.xfce.org</a>) қараңыз.\n\nXfce жобасына қызығушылық танытқаныңызға рақмет.\n\n\t- Xfce әзірлеушілер тобы"
 
 #: libxfce4ui/resources/xfce4-about-dialog.glade:834
 msgid "About"
@@ -243,17 +234,14 @@ msgstr "Бірнеше беті бар терезені жабу керек пе
 msgid ""
 "This window has multiple tabs open. Closing this window will also close all "
 "its tabs."
-msgstr ""
-"Бұл терезеде бірнеше бет ашық. Терезені жапсаңыз, ондағы барлық бет те "
-"жабылады."
+msgstr "Бұл терезеде бірнеше бет ашық. Терезені жапсаңыз, ондағы барлық бет те жабылады."
 
 #: libxfce4ui/xfce-dialogs.c:515
 #, c-format
 msgid ""
 "This window has %d tabs open. Closing this window will also close all its "
 "tabs."
-msgstr ""
-"Бұл терезеде %d бет ашық. Терезені жапсаңыз, ондағы барлық бет те жабылады."
+msgstr "Бұл терезеде %d бет ашық. Терезені жапсаңыз, ондағы барлық бет те жабылады."
 
 #: libxfce4ui/xfce-dialogs.c:522
 msgid "Warning"
@@ -284,9 +272,7 @@ msgstr "«%s» файлын оқу сәтсіз аяқталды: %s"
 #: libxfce4ui/xfce-gdk-pixbuf-extensions.c:906
 #, c-format
 msgid "Failed to load image \"%s\": Unknown reason, probably a corrupt image file"
-msgstr ""
-"«%s» суретін жүктеу сәтсіз аяқталды. Себебі белгісіз. Сурет файлы "
-"зақымдалған болуы мүмкін"
+msgstr "«%s» суретін жүктеу сәтсіз аяқталды. Себебі белгісіз. Сурет файлы зақымдалған болуы мүмкін"
 
 #: libxfce4ui/xfce-gtk-extensions.c:1321
 #, c-format
@@ -391,14 +377,41 @@ msgstr "_Таңбашаны іздеу:"
 msgid "Clear search field"
 msgstr "Іздеу өрісін тазарту"
 
-#: libxfce4ui/xfce-shortcuts-portal.c:343
+#: libxfce4ui/xfce-shortcuts-portal.c:291
+msgid ""
+"Shortcut uses unsupported modifier(s); only Alt, Control, Shift, Super, and "
+"Num are supported"
+msgstr ""
+
+#: libxfce4ui/xfce-shortcuts-portal.c:306
+msgid "Invalid or unsupported trigger"
+msgstr ""
+
+#: libxfce4ui/xfce-shortcuts-portal.c:410
+msgid "Portal refused shortcut binding"
+msgstr ""
+
+#: libxfce4ui/xfce-shortcuts-portal.c:652
+msgid "The portal did not return a session handle"
+msgstr ""
+
+#: libxfce4ui/xfce-shortcuts-portal.c:831
+#: libxfce4ui/xfce-shortcuts-portal.c:1246
+msgid "The desktop portal is not running"
+msgstr "Жұмыс үстелі порталы іске қосылмаған"
+
+#: libxfce4ui/xfce-shortcuts-portal.c:1155
+msgid "The portal request was cancelled"
+msgstr ""
+
+#: libxfce4ui/xfce-shortcuts-portal.c:1161
 #, c-format
 msgid "The portal refused the request (response %u)"
 msgstr "Портал сұрауды қабылдамады (жауап коды: %u)"
 
-#: libxfce4ui/xfce-shortcuts-portal.c:452
-msgid "The desktop portal is not running"
-msgstr "Жұмыс үстелі порталы іске қосылмаған"
+#: libxfce4ui/xfce-shortcuts-portal.c:1270
+msgid "Failed to create portal request"
+msgstr ""
 
 #: libxfce4ui/xfce-sm-client.c:1513
 msgid "Session management client ID"
@@ -511,9 +524,7 @@ msgstr "Барлық элементтердің бастапқы баптаул�
 msgid ""
 "This shortcut is already being used for the action '%s'. Which action do you"
 " want to use?"
-msgstr ""
-"Бұл пернелер тіркесімі «%s» әрекетіне тағайындалған. Қай әрекетті қолдану "
-"керек?"
+msgstr "Бұл пернелер тіркесімі «%s» әрекетіне тағайындалған. Қай әрекетті қолдану керек?"
 
 #: libxfce4kbd-private/xfce-shortcuts.c:45
 #: libxfce4kbd-private/xfce-shortcuts.c:48
@@ -537,18 +548,14 @@ msgstr "«%s» қалдыру"
 msgid ""
 "This shortcut is already being used for the command '%s'. Which action do "
 "you want to use?"
-msgstr ""
-"Бұл пернелер тіркесімі «%s» командасына тағайындалған. Қай әрекетті қолдану "
-"керек?"
+msgstr "Бұл пернелер тіркесімі «%s» командасына тағайындалған. Қай әрекетті қолдану керек?"
 
 #: libxfce4kbd-private/xfce-shortcuts.c:53
 #, c-format
 msgid ""
 "This shortcut is already being used by the action '%s'. Which action do you "
 "want to use?"
-msgstr ""
-"Бұл пернелер тіркесімі «%s» әрекетіне тағайындалған. Қай әрекетті қолдану "
-"керек?"
+msgstr "Бұл пернелер тіркесімі «%s» әрекетіне тағайындалған. Қай әрекетті қолдану керек?"
 
 #: libxfce4kbd-private/xfce-shortcuts.c:105
 msgid "Please use another key combination."
@@ -977,9 +984,7 @@ msgstr "Панель"
 
 #: xfce4-about/main.c:195
 msgid "Provides a home for window buttons, launchers, app menu and more."
-msgstr ""
-"Панельге терезе батырмаларын, іске қосқыштарды, қолданбалар мәзірін және "
-"басқа элементтерді орналастыруға болады."
+msgstr "Панельге терезе батырмаларын, іске қосқыштарды, қолданбалар мәзірін және басқа элементтерді орналастыруға болады."
 
 #: xfce4-about/main.c:198
 msgid "Desktop Manager"
@@ -987,9 +992,7 @@ msgstr "Жұмыс үстелі басқарушысы"
 
 #: xfce4-about/main.c:199
 msgid "Sets desktop backgrounds, handles icons and more."
-msgstr ""
-"Жұмыс үстелінің фонын орнатады, таңбашаларды басқарады және басқа да "
-"әрекеттерді орындайды."
+msgstr "Жұмыс үстелінің фонын орнатады, таңбашаларды басқарады және басқа да әрекеттерді орындайды."
 
 #: xfce4-about/main.c:202
 msgid "File Manager"
@@ -1014,9 +1017,7 @@ msgstr "Сеанс басқарушысы"
 #: xfce4-about/main.c:211
 msgid ""
 "Saves and restores your session, handles startup, autostart and shutdown."
-msgstr ""
-"Сеансты сақтайды және қалпына келтіреді, жүйенің іске қосылуы мен "
-"сөндірілуін және қолданбалардың автоматты түрде іске қосылуын басқарады."
+msgstr "Сеансты сақтайды және қалпына келтіреді, жүйенің іске қосылуы мен сөндірілуін және қолданбалардың автоматты түрде іске қосылуын басқарады."
 
 #: xfce4-about/main.c:214
 msgid "Settings Manager"
@@ -1048,9 +1049,7 @@ msgstr "Мәзір кітапханасы"
 
 #: xfce4-about/main.c:227
 msgid "Implements a freedesktop.org compliant menu based on GLib and GIO."
-msgstr ""
-"GLib және GIO негізінде freedesktop.org стандартына сай мәзірді іске "
-"асырады."
+msgstr "GLib және GIO негізінде freedesktop.org стандартына сай мәзірді іске асырады."
 
 #: xfce4-about/main.c:230
 msgid "Thumbnails Service"
@@ -1068,23 +1067,17 @@ msgstr "<https://www.xfce.org/about/credits> бетін қараңыз"
 msgid ""
 "If you know of anyone missing from this list; don't hesitate and file a bug "
 "on <https://gitlab.xfce.org/xfce/libxfce4ui/-/issues> ."
-msgstr ""
-"Тізімге біреу кірмей қалса, бұл туралы "
-"<https://gitlab.xfce.org/xfce/libxfce4ui/-/issues> бетінде хабарлаңыз."
+msgstr "Тізімге біреу кірмей қалса, бұл туралы <https://gitlab.xfce.org/xfce/libxfce4ui/-/issues> бетінде хабарлаңыз."
 
 #: xfce4-about/main.c:343
 msgid "Thanks to all who helped making this software available!"
-msgstr ""
-"Осы бағдарламалық қамтаманы көпшілікке қолжетімді етуге көмектескендердің "
-"бәріне рақмет!"
+msgstr "Осы бағдарламалық қамтаманы көпшілікке қолжетімді етуге көмектескендердің бәріне рақмет!"
 
 #: xfce4-about/main.c:360
 msgid ""
 "Xfce 4 is copyright Olivier Fourdan (fourdan@xfce.org). The different "
 "components are copyrighted by their respective authors."
-msgstr ""
-"Xfce 4 авторлық құқығы Olivier Fourdan (fourdan@xfce.org) иелігінде. Әр "
-"құрамдастың авторлық құқығы оның авторларына тиесілі."
+msgstr "Xfce 4 авторлық құқығы Olivier Fourdan (fourdan@xfce.org) иелігінде. Әр құрамдастың авторлық құқығы оның авторларына тиесілі."
 
 #: xfce4-about/main.c:366
 msgid ""
@@ -1092,11 +1085,7 @@ msgid ""
 "the GNU Library General Public License as published by the Free Software "
 "Foundation; either version 2 of the License, or (at your option) any later "
 "version."
-msgstr ""
-"libxfce4ui және libxfce4util дестелері Free Software Foundation жариялаған "
-"GNU Library General Public License лицензиясының 2-нұсқасының немесе "
-"қалауыңыз бойынша кез келген кейінгі нұсқасының шарттарына сәйкес "
-"таратылады."
+msgstr "libxfce4ui және libxfce4util дестелері Free Software Foundation жариялаған GNU Library General Public License лицензиясының 2-нұсқасының немесе қалауыңыз бойынша кез келген кейінгі нұсқасының шарттарына сәйкес таратылады."
 
 #: xfce4-about/main.c:374
 msgid ""
@@ -1105,11 +1094,7 @@ msgid ""
 "of the GNU General Public License as published by the Free Software "
 "Foundation; either version 2 of the License, or (at your option) any later "
 "version."
-msgstr ""
-"thunar, xfce4-appfinder, xfce4-panel, xfce4-session, xfce4-settings, xfconf,"
-" xfdesktop және xfwm4 дестелері Free Software Foundation жариялаған GNU "
-"General Public License лицензиясының 2-нұсқасының немесе қалауыңыз бойынша "
-"кез келген кейінгі нұсқасының шарттарына сәйкес таратылады."
+msgstr "thunar, xfce4-appfinder, xfce4-panel, xfce4-session, xfce4-settings, xfconf, xfdesktop және xfwm4 дестелері Free Software Foundation жариялаған GNU General Public License лицензиясының 2-нұсқасының немесе қалауыңыз бойынша кез келген кейінгі нұсқасының шарттарына сәйкес таратылады."
 
 #: xfce4-about/main.c:521
 #, c-format
@@ -1272,8 +1257,7 @@ msgstr ".desktop файлын жасағанда алдын ала орнаты�
 
 #: xfce-desktop-item-edit/main.c:91
 msgid "Print the final saved URI after creating or editing the file"
-msgstr ""
-"Файлды жасағаннан немесе түзеткеннен кейін сақталған соңғы URI мәнін шығару"
+msgstr "Файлды жасағаннан немесе түзеткеннен кейін сақталған соңғы URI мәнін шығару"
 
 #: xfce-desktop-item-edit/main.c:92
 msgid "Print version information and exit"
@@ -1300,12 +1284,7 @@ msgid ""
 "the GNU Lesser General Public License which can be found in the\n"
 "%s source package.\n"
 "\n"
-msgstr ""
-"%s ЕШҚАНДАЙ КЕПІЛДІКСІЗ таратылады.\n"
-"%s көшірмелерін GNU Lesser General Public License\n"
-"шарттарына сәйкес қайта таратуға болады. Лицензия мәтіні\n"
-"%s бастапқы код дестесінде берілген.\n"
-"\n"
+msgstr "%s ЕШҚАНДАЙ КЕПІЛДІКСІЗ таратылады.\n%s көшірмелерін GNU Lesser General Public License\nшарттарына сәйкес қайта таратуға болады. Лицензия мәтіні\n%s бастапқы код дестесінде берілген.\n\n"
 
 #. add the "Create"/"Save" button (as default)
 #: xfce-desktop-item-edit/main.c:355
@@ -1424,10 +1403,7 @@ msgid ""
 "Select this option to enable startup notification when the command is run "
 "from the file manager or the menu. Not every application supports startup "
 "notification."
-msgstr ""
-"Команда файл басқарушысынан немесе мәзірден орындалғанда іске қосу туралы "
-"хабарландыруды көрсету үшін осы опцияны таңдаңыз. Мұндай хабарландыруды "
-"барлық қолданба қолдай бермейді."
+msgstr "Команда файл басқарушысынан немесе мәзірден орындалғанда іске қосу туралы хабарландыруды көрсету үшін осы опцияны таңдаңыз. Мұндай хабарландыруды барлық қолданба қолдай бермейді."
 
 #. TRANSLATORS: Check button label in "Create Launcher" dialog, make sure to
 #. avoid mnemonic conflicts
@@ -1474,33 +1450,25 @@ msgstr "       xfce-open --launch ТҮРІ [ПАРАМЕТРЛЕР...]"
 
 #: xfce-open/main.c:219
 msgid "  -?, --help                          Print this help message and exit"
-msgstr ""
-"  -?, --help                          Осы анықтаманы шығарып, жұмысты аяқтау"
+msgstr "  -?, --help                          Осы анықтаманы шығарып, жұмысты аяқтау"
 
 #: xfce-open/main.c:220
 msgid ""
 "  -V, --version                       Print version information and exit"
-msgstr ""
-"  -V, --version                       Нұсқа туралы ақпаратты шығарып, "
-"жұмысты аяқтау"
+msgstr "  -V, --version                       Нұсқа туралы ақпаратты шығарып, жұмысты аяқтау"
 
 #: xfce-open/main.c:222
 msgid ""
 "  --launch TYPE [PARAMETERs...]       Launch the preferred application of\n"
 "                                      TYPE with the optional PARAMETERs, where\n"
 "                                      TYPE is one of the following values."
-msgstr ""
-"  --launch ТҮР [ПАРАМЕТРЛЕР...]       Көрсетілген ТҮР үшін таңдаулы қолданбаны\n"
-"                                      қосымша ПАРАМЕТРЛЕРМЕН іске қосу. ТҮР\n"
-"                                      төмендегі мәндердің бірін қабылдайды."
+msgstr "  --launch ТҮР [ПАРАМЕТРЛЕР...]       Көрсетілген ТҮР үшін таңдаулы қолданбаны\n                                      қосымша ПАРАМЕТРЛЕРМЕН іске қосу. ТҮР\n                                      төмендегі мәндердің бірін қабылдайды."
 
 #: xfce-open/main.c:226
 msgid ""
 "  --working-directory DIRECTORY       Default working directory for applications\n"
 "                                      when using the --launch option."
-msgstr ""
-"  --working-directory БУМА            --launch опциясын қолданғанда қолданбаларға\n"
-"                                      арналған бастапқы жұмыс бумасы."
+msgstr "  --working-directory БУМА            --launch опциясын қолданғанда қолданбаларға\n                                      арналған бастапқы жұмыс бумасы."
 
 #: xfce-open/main.c:229
 msgid "The following TYPEs are supported for the --launch command:"
@@ -1519,15 +1487,7 @@ msgid ""
 "  ImageViewer      - The preferred Image Viewer.\n"
 "  AudioPlayer      - The preferred Audio Player.\n"
 "  VideoPlayer      - The preferred Video Player."
-msgstr ""
-"  WebBrowser       - Таңдаулы веб-браузер.\n"
-"  MailReader       - Таңдаулы пошта қолданбасы.\n"
-"  FileManager      - Таңдаулы файл басқарушысы.\n"
-"  TerminalEmulator - Таңдаулы терминал эмуляторы.\n"
-"  TextEditor       - Таңдаулы мәтін өңдегіші.\n"
-"  ImageViewer      - Таңдаулы суреттерді қарау құралы.\n"
-"  AudioPlayer      - Таңдаулы аудио плеер.\n"
-"  VideoPlayer      - Таңдаулы видео плеер."
+msgstr "  WebBrowser       - Таңдаулы веб-браузер.\n  MailReader       - Таңдаулы пошта қолданбасы.\n  FileManager      - Таңдаулы файл басқарушысы.\n  TerminalEmulator - Таңдаулы терминал эмуляторы.\n  TextEditor       - Таңдаулы мәтін өңдегіші.\n  ImageViewer      - Таңдаулы суреттерді қарау құралы.\n  AudioPlayer      - Таңдаулы аудио плеер.\n  VideoPlayer      - Таңдаулы видео плеер."
 
 #: xfce-open/main.c:245
 msgid ""
@@ -1536,12 +1496,7 @@ msgid ""
 "option, you can select which preferred application you want to run, and\n"
 "pass additional parameters to the application (i.e. for TerminalEmulator\n"
 "you can pass the command line that should be run in the terminal)."
-msgstr ""
-"--launch опциясын көрсетпесеңіз, xfce-open барлық көрсетілген URL\n"
-"адрестерін таңдаулы URL өңдегіштерімен ашады. Ал --launch опциясын\n"
-"көрсетсеңіз, іске қосылатын таңдаулы қолданбаны таңдап, оған қосымша\n"
-"параметрлер бере аласыз. Мысалы, TerminalEmulator үшін терминалда\n"
-"орындалатын командалық жолды беруге болады."
+msgstr "--launch опциясын көрсетпесеңіз, xfce-open барлық көрсетілген URL\nадрестерін таңдаулы URL өңдегіштерімен ашады. Ал --launch опциясын\nкөрсетсеңіз, іске қосылатын таңдаулы қолданбаны таңдап, оған қосымша\nпараметрлер бере аласыз. Мысалы, TerminalEmulator үшін терминалда\nорындалатын командалық жолды беруге болады."
 
 #: xfce-open/main.c:420
 #, c-format

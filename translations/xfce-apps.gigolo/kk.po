@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-07-18 11:00+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:23+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010,2022,2024\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-apps/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -20,8 +20,7 @@ msgstr ""
 
 #: src/main.c:50
 msgid "Connect all bookmarks marked as 'auto connect' and exit"
-msgstr ""
-"Автоматты түрде қосылу белгісі қойылған барлық бетбелгіге қосылу және шығу"
+msgstr "Автоматты түрде қосылу белгісі қойылған барлық бетбелгіге қосылу және шығу"
 
 #: src/main.c:51
 msgid "Ignore running instances, enforce opening a new instance"
@@ -99,9 +98,7 @@ msgstr "«%s» адресіне қосылуда"
 #: src/window.c:428
 msgid ""
 "A simple frontend to easily connect/mount to local and remote filesystems"
-msgstr ""
-"Жергілікті және қашықтағы файлдық жүйелерге оңай қосылуға және оларды "
-"тіркеуге арналған қарапайым интерфейс"
+msgstr "Жергілікті және қашықтағы файлдық жүйелерге оңай қосылуға және оларды тіркеуге арналған қарапайым интерфейс"
 
 #: src/window.c:432
 msgid "translator-credits"
@@ -183,9 +180,7 @@ msgstr "Gigolo іске қосылмас бұрын ескі баптаулар 
 msgid ""
 "Your old configuration directory \"%s\" could not be moved to \"%s\" (%s). "
 "Please move manually the directory to the new location."
-msgstr ""
-"Ескі «%s» баптаулар бумасын «%s» орнына жылжыту мүмкін болмады (%s). Буманы "
-"жаңа орынға қолмен жылжытыңыз."
+msgstr "Ескі «%s» баптаулар бумасын «%s» орнына жылжыту мүмкін болмады (%s). Буманы жаңа орынға қолмен жылжытыңыз."
 
 #: src/settings.c:700
 msgid "Warning"
@@ -364,9 +359,7 @@ msgstr "Бу_ма:"
 msgid ""
 "This is not used for the actual mount, only necessary for opening the mount "
 "point in a file browser"
-msgstr ""
-"Бұл параметр тіркеу кезінде қолданылмайды. Ол тіркеу нүктесін файл "
-"браузерінде ашу үшін ғана қажет"
+msgstr "Бұл параметр тіркеу кезінде қолданылмайды. Ол тіркеу нүктесін файл браузерінде ашу үшін ғана қажет"
 
 #: src/bookmarkeditdialog.c:1087
 msgid "_Domain:"
@@ -439,9 +432,7 @@ msgstr "Бетбелгілерге автоматты түрде қосылу _�
 msgid ""
 "How often to try auto connecting bookmarks, in seconds. Zero disables "
 "checking."
-msgstr ""
-"Бетбелгілерге автоматты түрде қосылу әрекеттерінің аралығы (секундпен). 0 "
-"мәні тексеруді сөндіреді."
+msgstr "Бетбелгілерге автоматты түрде қосылу әрекеттерінің аралығы (секундпен). 0 мәні тексеруді сөндіреді."
 
 #: src/preferencesdialog.c:387
 msgid "Interface"
@@ -471,9 +462,7 @@ msgstr "Бүйірлік панельді көрсету"
 msgid ""
 "Whether to show a side panel for browsing the local network for available "
 "Samba/Windows shares and a bookmark list"
-msgstr ""
-"Жергілікті желідегі қолжетімді Samba/Windows ресурстары мен бетбелгілерді "
-"шолуға арналған бүйірлік панельді көрсету"
+msgstr "Жергілікті желідегі қолжетімді Samba/Windows ресурстары мен бетбелгілерді шолуға арналған бүйірлік панельді көрсету"
 
 #: src/preferencesdialog.c:405
 msgid "Show auto-connect error messages"
@@ -483,9 +472,7 @@ msgstr "Автоматты түрде қосылу қателері туралы
 msgid ""
 "Whether to show error message dialogs when auto-connecting of bookmarks "
 "fails"
-msgstr ""
-"Бетбелгілерге автоматты түрде қосылу сәтсіз аяқталғанда қате туралы сұхбат "
-"терезелерін көрсету"
+msgstr "Бетбелгілерге автоматты түрде қосылу сәтсіз аяқталғанда қате туралы сұхбат терезелерін көрсету"
 
 #: src/preferencesdialog.c:409
 msgid "_Connection List Mode"
@@ -676,8 +663,7 @@ msgstr "Таңдалған ресурсты ажырату"
 
 #: src/gigolo.ui:312
 msgid "Open the bookmark manager to add, edit or delete bookmarks"
-msgstr ""
-"Бетбелгілерді қосу, түзету немесе өшіру үшін бетбелгілер басқарушысын ашу"
+msgstr "Бетбелгілерді қосу, түзету немесе өшіру үшін бетбелгілер басқарушысын ашу"
 
 #: src/gigolo.ui:336
 msgid "Open the selected resource with a file manager"
@@ -709,6 +695,4 @@ msgstr "Қашықтағы файлдық жүйелерге оңай қосыл
 
 #: gigolo.desktop.in:13
 msgid "remote;filesystem;connect;network;GIO;GVfs;file;manager;"
-msgstr ""
-"remote;filesystem;connect;network;GIO;GVfs;file;manager;қашықтағы;файлдық "
-"жүйе;қосылу;желі;файл;басқарушы;"
+msgstr "remote;filesystem;connect;network;GIO;GVfs;file;manager;қашықтағы;файлдық жүйе;қосылу;желі;файл;басқарушы;"

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-04-03 12:57+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:39+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010,2013,2016-2020,2022-2024,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-apps/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -182,8 +182,7 @@ msgstr "Wayland композиторы қажетті wlr-layer-shell хатта
 
 #: xfce4-notifyd/main.c:69
 msgid "xfce4-notifyd was built without support for your windowing system."
-msgstr ""
-"xfce4-notifyd қолданыстағы терезелер жүйесін қолдамайтын етіп құрастырылған."
+msgstr "xfce4-notifyd қолданыстағы терезелер жүйесін қолдамайтын етіп құрастырылған."
 
 #: xfce4-notifyd/main.c:88 xfce4-notifyd/main.c:99 xfce4-notifyd/main.c:111
 #: xfce4-notifyd-config/main.c:1272
@@ -303,9 +302,7 @@ msgstr "Анықталмаған қолданбалар"
 msgid ""
 "<b>Currently only urgent notifications are shown.</b>\n"
 "Notification logging is %s."
-msgstr ""
-"<b>Қазір тек шұғыл хабарландырулар көрсетіледі.</b>\n"
-"Хабарландыруларды журналға жазу %s."
+msgstr "<b>Қазір тек шұғыл хабарландырулар көрсетіледі.</b>\nХабарландыруларды журналға жазу %s."
 
 #: xfce4-notifyd-config/main.c:937
 msgid "enabled"
@@ -320,10 +317,7 @@ msgid ""
 "<big><b>Currently there are no known applications.</b></big>\n"
 "As soon as an application sends a notification\n"
 "it will appear in this list."
-msgstr ""
-"<big><b>Әзірге белгілі қолданбалар жоқ.</b></big>\n"
-"Қолданба хабарландыру жібергенде,\n"
-"ол осы тізімде пайда болады."
+msgstr "<big><b>Әзірге белгілі қолданбалар жоқ.</b></big>\nҚолданба хабарландыру жібергенде,\nол осы тізімде пайда болады."
 
 #: xfce4-notifyd-config/main.c:1242
 msgid "Released under the terms of the GNU General Public License, version 2\n"
@@ -354,9 +348,7 @@ msgstr "SOCKET_ID"
 msgid ""
 "<big><b>Empty log</b></big>\n"
 "No notifications have been logged yet."
-msgstr ""
-"<big><b>Журнал бос</b></big>\n"
-"Журналға әлі хабарландыру жазылмаған."
+msgstr "<big><b>Журнал бос</b></big>\nЖурналға әлі хабарландыру жазылмаған."
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:195
 msgid "Refresh"
@@ -421,8 +413,7 @@ msgstr "Көбірек журнал жазбаларын жүктеу..."
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:144
 msgid ""
 "The notification service is not running. No notifications will be shown."
-msgstr ""
-"Хабарландырулар қызметі іске қосылмаған. Хабарландырулар көрсетілмейді."
+msgstr "Хабарландырулар қызметі іске қосылмаған. Хабарландырулар көрсетілмейді."
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:223
 msgid "<b>Currently only urgent notifications are shown.</b>"
@@ -452,9 +443,7 @@ msgstr "<b>Анимациялар</b>"
 msgid ""
 "By default the notification bubbles will be shown on the display on which "
 "the mouse pointer is located."
-msgstr ""
-"Бастапқыда хабарландыру баннерлері тышқан курсоры тұрған экранда "
-"көрсетіледі."
+msgstr "Бастапқыда хабарландыру баннерлері тышқан курсоры тұрған экранда көрсетіледі."
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:401
 msgid "Show notifications on"
@@ -464,9 +453,7 @@ msgstr "Хабарландыруларды көрсету"
 msgid ""
 "The \"Enable event sounds\" setting in the Appearance Settings dialog must "
 "be checked to hear notification sounds"
-msgstr ""
-"Хабарландыру дыбыстарын есту үшін «Сыртқы көрініс» сұхбат терезесінде «Оқиға"
-" дыбыстарын іске қосу» құсбелгісін орнатыңыз"
+msgstr "Хабарландыру дыбыстарын есту үшін «Сыртқы көрініс» сұхбат терезесінде «Оқиға дыбыстарын іске қосу» құсбелгісін орнатыңыз"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:416
 msgid "_Mute sounds"
@@ -509,10 +496,7 @@ msgid ""
 "Prevent redundant notifications. If a message with the same summary and body"
 " is already visible on screen, new identical alerts will be suppressed. "
 "Useful for multi-instance applications like chat clients."
-msgstr ""
-"Қайталанатын хабарландыруларды көрсетпеу. Экранда қысқаша мазмұны мен мәтіні"
-" бірдей хабарландыру тұрса, жаңасы көрсетілмейді. Бұл чат клиенттері сияқты "
-"бірнеше данасы қатар жұмыс істейтін қолданбалар үшін пайдалы."
+msgstr "Қайталанатын хабарландыруларды көрсетпеу. Экранда қысқаша мазмұны мен мәтіні бірдей хабарландыру тұрса, жаңасы көрсетілмейді. Бұл чат клиенттері сияқты бірнеше данасы қатар жұмыс істейтін қолданбалар үшін пайдалы."
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:514
 msgid "_Suppress duplicate notifications"
@@ -571,9 +555,7 @@ msgstr "_Тема"
 msgid ""
 "Show the notification summary and body when the notification is a percent "
 "value, such as audio volume or screen brightness"
-msgstr ""
-"Дыбыс деңгейі немесе экран жарықтығы сияқты пайыздық мәндер үшін "
-"хабарландырудың қысқаша мазмұны мен негізгі мәтінін көрсету"
+msgstr "Дыбыс деңгейі немесе экран жарықтығы сияқты пайыздық мәндер үшін хабарландырудың қысқаша мазмұны мен негізгі мәтінін көрсету"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:702
 msgid "Show text with percent _values"
@@ -636,8 +618,7 @@ msgstr "Хабарландыруларды журналға жазу"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:981
 msgid "only during \"Do not disturb\", or when notification bodies are not shown"
-msgstr ""
-"тек «Мазаламаңыз» кезінде немесе хабарландыру мәтіндері көрсетілмегенде"
+msgstr "тек «Мазаламаңыз» кезінде немесе хабарландыру мәтіндері көрсетілмегенде"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:982
 msgid "always"

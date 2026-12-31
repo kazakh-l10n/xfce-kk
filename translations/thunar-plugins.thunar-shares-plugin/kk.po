@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Thunar Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2024-12-26 00:46+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:10+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010,2018,2024,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/thunar-plugins/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -27,9 +27,7 @@ msgstr "Атауын жазыңыз."
 msgid ""
 "Share name too long. Some old clients may have problems to access it, "
 "continue anyway?"
-msgstr ""
-"Ортақ бума атауы тым ұзын. Кейбір ескі клиенттер оған қол жеткізе алмауы "
-"мүмкін. Сонда да жалғастыру керек пе?"
+msgstr "Ортақ бума атауы тым ұзын. Кейбір ескі клиенттер оған қол жеткізе алмауы мүмкін. Сонда да жалғастыру керек пе?"
 
 #: libshares/libshares-util.c:187
 #, c-format
@@ -48,9 +46,7 @@ msgstr "Ортақ буманы түзету мүмкін емес:"
 msgid ""
 "Thunar needs to add some permissions to your folder in order to share it. Do"
 " you agree?"
-msgstr ""
-"Буманы ортақ пайдалану үшін Thunar оған қосымша рұқсаттар беруі керек. "
-"Рұқсаттарды қосу керек пе?"
+msgstr "Буманы ортақ пайдалану үшін Thunar оған қосымша рұқсаттар беруі керек. Рұқсаттарды қосу керек пе?"
 
 #: libshares/libshares-util.c:392
 msgid "Error when changing folder permissions."
@@ -78,9 +74,7 @@ msgstr "«net usershare» командасы %d қате кодын қайтар
 
 #: libshares/shares.c:231
 msgid "the output of 'net usershare' is not in valid UTF-8 encoding"
-msgstr ""
-"«net usershare» командасының шығыс деректері UTF-8 пішімінде дұрыс "
-"кодталмаған"
+msgstr "«net usershare» командасының шығыс деректері UTF-8 пішімінде дұрыс кодталмаған"
 
 #: libshares/shares.c:490 libshares/shares.c:702
 msgid "Failed"
@@ -89,14 +83,11 @@ msgstr "Сәтсіз аяқталды"
 #: libshares/shares.c:592
 #, c-format
 msgid "Samba's testparm returned with signal %d"
-msgstr ""
-"Samba құрамындағы testparm бағдарламасының жұмысы %d сигналымен аяқталды"
+msgstr "Samba құрамындағы testparm бағдарламасының жұмысы %d сигналымен аяқталды"
 
 #: libshares/shares.c:598
 msgid "Samba's testparm failed for an unknown reason"
-msgstr ""
-"Samba құрамындағы testparm бағдарламасының жұмысы белгісіз себеппен сәтсіз "
-"аяқталды"
+msgstr "Samba құрамындағы testparm бағдарламасының жұмысы белгісіз себеппен сәтсіз аяқталды"
 
 #: libshares/shares.c:613
 #, c-format
@@ -111,17 +102,13 @@ msgstr "Samba құрамындағы testparm бағдарламасы %d қат
 #: libshares/shares.c:784
 #, c-format
 msgid "Cannot remove the share for path %s: that path is not shared"
-msgstr ""
-"%s жолын ортақ пайдаланудан шығару мүмкін емес. Бұл жол ортақ пайдалануға "
-"берілмеген"
+msgstr "%s жолын ортақ пайдаланудан шығару мүмкін емес. Бұл жол ортақ пайдалануға берілмеген"
 
 #: libshares/shares.c:837
 msgid ""
 "Cannot change the path of an existing share; please remove the old share "
 "first and add a new one"
-msgstr ""
-"Ортақ буманың жолын өзгерту мүмкін емес. Алдымен ескі буманы ортақ "
-"пайдаланудан шығарып, жаңасын қосыңыз"
+msgstr "Ортақ буманың жолын өзгерту мүмкін емес. Алдымен ескі буманы ортақ пайдаланудан шығарып, жаңасын қосыңыз"
 
 #: thunar-plugin/tsp-page.c:150
 msgid "<b>Folder Sharing</b>"
@@ -169,9 +156,7 @@ msgstr "Бұл бумаға иелік етпейсіз."
 msgid ""
 "You may need to install Samba, check your user permissions (usershares group) and re-login.\n"
 "<b>More info:</b> <u>https://docs.xfce.org/xfce/thunar/thunar-shares-plugin</u>"
-msgstr ""
-"Samba орнатып, пайдаланушы рұқсаттарын (usershares тобы) тексеріп, жүйеге қайта кіру қажет болуы мүмкін.\n"
-"<b>Толығырақ:</b> <u>https://docs.xfce.org/xfce/thunar/thunar-shares-plugin</u>"
+msgstr "Samba орнатып, пайдаланушы рұқсаттарын (usershares тобы) тексеріп, жүйеге қайта кіру қажет болуы мүмкін.\n<b>Толығырақ:</b> <u>https://docs.xfce.org/xfce/thunar/thunar-shares-plugin</u>"
 
 #: thunar-plugin/tsp-provider.c:169
 msgid "Folder _Sharing"

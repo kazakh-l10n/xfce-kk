@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfwm4\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-07-18 11:12+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-02 20:22+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2013-2016,2018-2020,2022\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfwm4/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -22,9 +22,7 @@ msgstr ""
 msgid ""
 "This window might be busy and is not responding.\n"
 "Do you want to terminate the application?"
-msgstr ""
-"Бұл терезе жауап бермейді. Қолданба бос емес болуы мүмкін.\n"
-"Қолданбаның жұмысын мәжбүрлеп тоқтату керек пе?"
+msgstr "Бұл терезе жауап бермейді. Қолданба бос емес болуы мүмкін.\nҚолданбаның жұмысын мәжбүрлеп тоқтату керек пе?"
 
 #: helper-dialog/helper-dialog.c:87
 msgid "Warning"
@@ -63,9 +61,7 @@ msgstr "."
 msgid ""
 "%s: %s\n"
 "Try %s --help to see a full list of available command line options.\n"
-msgstr ""
-"%s: %s\n"
-"Қолжетімді командалық жол опцияларының толық тізімін көру үшін %s --help командасын орындаңыз.\n"
+msgstr "%s: %s\nҚолжетімді командалық жол опцияларының толық тізімін көру үшін %s --help командасын орындаңыз.\n"
 
 #: settings-dialogs/workspace-settings.c:91
 #: settings-dialogs/workspace-settings.c:106
@@ -97,11 +93,7 @@ msgid ""
 "bar;font;buttons;menu;minimize;maximize;shade;roll up;layout;keyboard "
 "shortcuts;focus;snapping;screen;workspaces;edges;corner;hide "
 "content;move;resize;moving;resizing;double click;"
-msgstr ""
-"терезелер;басқару;баптаулар;темалар;стильдер;безендіру;атау "
-"жолағы;қаріп;батырмалар;мәзір;қайыру;жайып ашу;атау жолағына "
-"жинау;жайма;пернелер тіркесімдері;фокус;жабыстыру;экран;жұмыс "
-"орындары;жиектер;бұрыш;мазмұнды жасыру;жылжыту;өлшемін өзгерту;қос шерту;"
+msgstr "терезелер;басқару;баптаулар;темалар;стильдер;безендіру;атау жолағы;қаріп;батырмалар;мәзір;қайыру;жайып ашу;атау жолағына жинау;жайма;пернелер тіркесімдері;фокус;жабыстыру;экран;жұмыс орындары;жиектер;бұрыш;мазмұнды жасыру;жылжыту;өлшемін өзгерту;қос шерту;"
 
 #: settings-dialogs/xfce-wmtweaks-settings.desktop.in:4
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:54
@@ -117,13 +109,7 @@ msgid ""
 "windows;behavior;settings;preferences;cycling;cycle;switching;focus;raises;accessibility;key;dragging;move;moving;hide;frame;title"
 " bar;maximized;tile;screen;edge;hot corner;snapping;mouse wheel;roll "
 "up;workspaces;placement;compositor;compositing;enable;disable;shadows;decorations;opacity;resize;inactive;preview;compiz;transitions;"
-msgstr ""
-"терезелер;әрекет;баптаулар;ауыстырып өту;ауысу;фокус;көтеру;арнайы "
-"мүмкіндіктер;перне;сүйреу;жылжыту;жасыру;жақтау;атау жолағы;жайып "
-"ашу;тайл;экран;жиек;белсенді бұрыш;жабыстыру;тышқан дөңгелегі;атау жолағына "
-"жинау;жұмыс орындары;орналастыру;композитор;композитинг;іске "
-"қосу;сөндіру;көлеңкелер;безендіру;мөлдір еместік;өлшемін өзгерту;белсенді "
-"емес;алдын ала қарау;compiz;ауысулар;"
+msgstr "терезелер;әрекет;баптаулар;ауыстырып өту;ауысу;фокус;көтеру;арнайы мүмкіндіктер;перне;сүйреу;жылжыту;жасыру;жақтау;атау жолағы;жайып ашу;тайл;экран;жиек;белсенді бұрыш;жабыстыру;тышқан дөңгелегі;атау жолағына жинау;жұмыс орындары;орналастыру;композитор;композитинг;іске қосу;сөндіру;көлеңкелер;безендіру;мөлдір еместік;өлшемін өзгерту;белсенді емес;алдын ала қарау;compiz;ауысулар;"
 
 #: settings-dialogs/xfce-workspaces-settings.desktop.in:4
 #: settings-dialogs/xfwm4-workspace-dialog.glade:44
@@ -138,9 +124,7 @@ msgstr "Жайманы, атауларды және шет өрістерін б
 msgid ""
 "workspaces;settings;preferences;virtual "
 "desktops;number;windows;screen;margins;"
-msgstr ""
-"жұмыс орындары;баптаулар;виртуалды жұмыс үстелдері;сан;терезелер;экран;шет "
-"өрістері;"
+msgstr "жұмыс орындары;баптаулар;виртуалды жұмыс үстелдері;сан;терезелер;экран;шет өрістері;"
 
 #: settings-dialogs/xfwm4-dialog.glade:77
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:71
@@ -221,8 +205,7 @@ msgstr "_Стиль"
 
 #: settings-dialogs/xfwm4-dialog.glade:553
 msgid "Define shortcuts to perform _window manager actions:"
-msgstr ""
-"Т_ерезелер басқарушысының әрекеттеріне пернелер тіркесімдерін тағайындаңыз:"
+msgstr "Т_ерезелер басқарушысының әрекеттеріне пернелер тіркесімдерін тағайындаңыз:"
 
 #: settings-dialogs/xfwm4-dialog.glade:613
 msgid "_Edit"
@@ -446,9 +429,7 @@ msgstr "Бастапқы күйге келтіру"
 msgid ""
 "S_kip windows that have \"skip pager\"\n"
 "or \"skip taskbar\" properties set"
-msgstr ""
-"«Жұмыс орындарын ауыстырғышта көрсетпеу» немесе «Тапсырмалар панелінде көрсетпеу»\n"
-"қасиеті орнатылған терезелерді _аттап кету"
+msgstr "«Жұмыс орындарын ауыстырғышта көрсетпеу» немесе «Тапсырмалар панелінде көрсетпеу»\nқасиеті орнатылған терезелерді _аттап кету"
 
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:141
 msgid "Cycle _through minimized windows in most recently used order"
@@ -520,8 +501,7 @@ msgstr "Жайып ашылған терезелердің атау жолағы
 
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:500
 msgid "Automatically _tile windows when moving toward the screen edge"
-msgstr ""
-"Терезелерді экран жиегіне жылжытқанда автоматты түрде қа_тар орналастыру"
+msgstr "Терезелерді экран жиегіне жылжытқанда автоматты түрде қа_тар орналастыру"
 
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:516
 msgid "Use _edge resistance instead of window snapping"
@@ -545,16 +525,13 @@ msgstr "А_рнайы мүмкіндіктер"
 
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:604
 msgid "Use the _mouse wheel on the desktop to switch workspaces"
-msgstr ""
-"Жұмыс орындарын ауыстыру үшін жұмыс үстелінде ты_шқан дөңгелегін қолдану"
+msgstr "Жұмыс орындарын ауыстыру үшін жұмыс үстелінде ты_шқан дөңгелегін қолдану"
 
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:620
 msgid ""
 "_Remember and recall previous workspace\n"
 "when switching via keyboard shortcuts"
-msgstr ""
-"_Пернелер тіркесімдері арқылы ауысқанда алдыңғы жұмыс орнын\n"
-"есте сақтау және оған қайту"
+msgstr "_Пернелер тіркесімдері арқылы ауысқанда алдыңғы жұмыс орнын\nесте сақтау және оған қайту"
 
 #: settings-dialogs/xfwm4-tweaks-dialog.glade:637
 msgid "Wrap workspaces depending on the actual desktop _layout"
@@ -684,8 +661,7 @@ msgstr "Жал_пы"
 #: settings-dialogs/xfwm4-workspace-dialog.glade:232
 msgid ""
 "Margins are areas on the edges of the screen where no window will be placed"
-msgstr ""
-"Шет өрістері — экран жиектеріндегі терезелер орналастырылмайтын аймақтар"
+msgstr "Шет өрістері — экран жиектеріндегі терезелер орналастырылмайтын аймақтар"
 
 #: settings-dialogs/xfwm4-workspace-dialog.glade:393
 msgid "_Margins"

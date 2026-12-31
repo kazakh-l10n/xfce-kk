@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Thunar-volman\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-05-15 12:48+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-02 20:37+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2010,2013,2017-2018,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/thunar-volman/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -52,8 +52,7 @@ msgstr "sysfs жолы \"%s\" болатын құрылғы жоқ"
 
 #: thunar-volman/main.c:186
 msgid "Must specify the sysfs path of new devices with --device-added"
-msgstr ""
-"Жаңа құрылғылардың sysfs жолын --device-added параметрі арқылы көрсету керек"
+msgstr "Жаңа құрылғылардың sysfs жолын --device-added параметрі арқылы көрсету керек"
 
 #. ...so we need to prompt what to do
 #: thunar-volman/tvm-block-device.c:200
@@ -400,9 +399,7 @@ msgstr "Алынбалы тасымалдағыштарды салғанда ш�
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:211
 msgid "_Auto-run programs on new drives and media"
-msgstr ""
-"Жаңа дискілер мен тасымалдағыштардағы бағдарламаларды _автоматты түрде іске "
-"қосу"
+msgstr "Жаңа дискілер мен тасымалдағыштардағы бағдарламаларды _автоматты түрде іске қосу"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:217
 msgid "Auto-open files on new drives and media"

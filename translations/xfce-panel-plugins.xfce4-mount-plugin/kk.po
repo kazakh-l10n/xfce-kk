@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-11-11 00:59+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 19:06+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-panel-plugins/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -112,9 +112,7 @@ msgstr "Қате орын алды. Құрылғыны шығаруға болм
 msgid ""
 "Your /etc/fstab could not be read. This will severely degrade the plugin's "
 "abilities."
-msgstr ""
-"/etc/fstab файлын оқу мүмкін болмады. Бұл плагиннің мүмкіндіктерін едәуір "
-"шектейді."
+msgstr "/etc/fstab файлын оқу мүмкін болмады. Бұл плагиннің мүмкіндіктерін едәуір шектейді."
 
 #: panel-plugin/mount-plugin.c:194
 msgid " -> "
@@ -155,9 +153,7 @@ msgstr "Қасиеттері"
 msgid ""
 "This is only useful and recommended if you specify \"sync\" as part of the "
 "\"unmount\" command string."
-msgstr ""
-"Бұл опция \"unmount\" командасының құрамында \"sync\" көрсетілген жағдайда "
-"ғана пайдалы әрі ұсынылады."
+msgstr "Бұл опция \"unmount\" командасының құрамында \"sync\" көрсетілген жағдайда ғана пайдалы әрі ұсынылады."
 
 #: panel-plugin/mount-plugin.c:792
 msgid "Show _message after unmount"
@@ -269,12 +265,7 @@ msgid ""
 "It is up to you to specify correct devices or mount points.\n"
 "An asterisk (*) can be used as a placeholder at the end of\n"
 "a path, e.g., \"/mnt/*\" to exclude any mountpoints below \"/mnt\".\n"
-msgstr ""
-"Мәзірден келесі файлдық жүйелерді алып тастау.\n"
-"Тізім бос орындармен ажыратылады.\n"
-"Дұрыс құрылғыларды немесе тіркеу нүктелерін көрсету өз еркіңізде.\n"
-"Жолдың соңында жұлдызша (*) белгісін орын толтырғыш ретінде қолдануға болады,\n"
-"мысалы, «/mnt/*» астындағы кез келген тіркеу нүктелерін алып тастау үшін «/mnt/*» қолданыңыз.\n"
+msgstr "Мәзірден келесі файлдық жүйелерді алып тастау.\nТізім бос орындармен ажыратылады.\nДұрыс құрылғыларды немесе тіркеу нүктелерін көрсету өз еркіңізде.\nЖолдың соңында жұлдызша (*) белгісін орын толтырғыш ретінде қолдануға болады,\nмысалы, «/mnt/*» астындағы кез келген тіркеу нүктелерін алып тастау үшін «/mnt/*» қолданыңыз.\n"
 
 #: panel-plugin/mount-plugin.c:1043
 msgid "E_xclude specified file systems"
@@ -286,9 +277,7 @@ msgstr "_Файлдық жүйелер"
 
 #: panel-plugin/mount-plugin.c:1086
 msgid "Show partitions/devices and allow to mount/unmount them"
-msgstr ""
-"Бөлімдер мен құрылғыларды көрсету, оларды тіркеуге және тіркеуден шығаруға "
-"мүмкіндік беру"
+msgstr "Бөлімдер мен құрылғыларды көрсету, оларды тіркеуге және тіркеуден шығаруға мүмкіндік беру"
 
 #: panel-plugin/mount-plugin.c:1089
 msgid "translator-credits"
@@ -300,6 +289,4 @@ msgstr "Құрылғыларды тіркеу"
 
 #: panel-plugin/xfce4-mount-plugin.desktop.in:6
 msgid "Shows all mountable devices and (un)mounts them on request."
-msgstr ""
-"Тіркеуге болатын барлық құрылғыны көрсетеді. Сұрау бойынша оларды тіркейді "
-"немесе тіркеуден шығарады."
+msgstr "Тіркеуге болатын барлық құрылғыны көрсетеді. Сұрау бойынша оларды тіркейді немесе тіркеуден шығарады."

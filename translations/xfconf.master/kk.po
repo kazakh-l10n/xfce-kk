@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfconf\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-06-02 13:02+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-02 20:48+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2014,2017,2021\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfconf/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -94,10 +94,7 @@ msgid ""
 "Property names can only include the ASCII characters A-Z, a-z, 0-9, '_', "
 "'-', ':', '.', ',', '[', ']', '{', '}', '<' and '>', as well as '/' as a "
 "separator"
-msgstr ""
-"Қасиет атауында тек мына ASCII таңбаларын қолдануға болады: A-Z, a-z, 0-9, "
-"'_', '-', ':', '.', ',', '[', ']', '{', '}', '<' және '>'. Ажыратқыш ретінде"
-" '/' қолданылады"
+msgstr "Қасиет атауында тек мына ASCII таңбаларын қолдануға болады: A-Z, a-z, 0-9, '_', '-', ':', '.', ',', '[', ']', '{', '}', '<' және '>'. Ажыратқыш ретінде '/' қолданылады"
 
 #: xfconfd/xfconf-backend.c:126
 msgid "Property names cannot have two or more consecutive '/' characters"
@@ -115,17 +112,13 @@ msgstr "Арна атауы бос жол бола алмайды"
 msgid ""
 "Channel names can only include the ASCII characters A-Z, a-z, 0-9, '{', '}',"
 " '|', ']', '[', ':', ',', '.', '_', and '-'"
-msgstr ""
-"Арна атауында тек мына ASCII таңбаларын қолдануға болады: A-Z, a-z, 0-9, "
-"'{', '}', '|', ']', '[', ':', ',', '.', '_' және '-'"
+msgstr "Арна атауында тек мына ASCII таңбаларын қолдануға болады: A-Z, a-z, 0-9, '{', '}', '|', ']', '[', ':', ',', '.', '_' және '-'"
 
 #: xfconfd/xfconf-backend.c:402
 msgid ""
 "The property name can only be empty or \"/\" if a recursive reset was "
 "specified"
-msgstr ""
-"Қасиет атауы тек рекурсивті түрде бастапқы күйге келтіру таңдалғанда ғана "
-"бос немесе \"/\" бола алады"
+msgstr "Қасиет атауы тек рекурсивті түрде бастапқы күйге келтіру таңдалғанда ғана бос немесе \"/\" бола алады"
 
 #: xfconfd/main.c:148
 msgid "Prints the xfconfd version."
@@ -135,9 +128,7 @@ msgstr "Экранға xfconfd нұсқасын шығарады."
 msgid ""
 "Configuration backends to use.  The first backend specified is opened "
 "read/write; the others, read-only."
-msgstr ""
-"Қолданылатын конфигурация бэкендтері. Бірінші көрсетілген бэкенд оқу және "
-"жазу үшін, қалғандары тек оқу үшін ашылады."
+msgstr "Қолданылатын конфигурация бэкендтері. Бірінші көрсетілген бэкенд оқу және жазу үшін, қалғандары тек оқу үшін ашылады."
 
 #: xfconfd/main.c:154
 msgid "Fork into background after starting; only useful for testing purposes"
@@ -242,9 +233,7 @@ msgstr "Қасиеттерді тізіп шығу (-c көрсетілмесе,
 msgid ""
 "Print also the value in combination with -l or -m (use twice to print also "
 "the type)"
-msgstr ""
-"-l немесе -m опциясымен бірге мәнін де шығару (түрін де шығару үшін екі рет "
-"қолданыңыз)"
+msgstr "-l немесе -m опциясымен бірге мәнін де шығару (түрін де шығару үшін екі рет қолданыңыз)"
 
 #: xfconf-query/main.c:546
 msgid "Specify the property value type (multiple uses for an array)"
@@ -278,17 +267,13 @@ msgstr "--type опциясы арқылы көрсетуге болатын т�
 msgid ""
 "Export all or part of the settings to an optional file or standard output, "
 "in a format suitable for the --import option"
-msgstr ""
-"Баптауларды толық немесе ішінара --import опциясына сай пішімде көрсетілген "
-"файлға немесе стандартты шығысқа экспорттау"
+msgstr "Баптауларды толық немесе ішінара --import опциясына сай пішімде көрсетілген файлға немесе стандартты шығысқа экспорттау"
 
 #: xfconf-query/main.c:570
 msgid ""
 "Import settings exported using the --export option from an optional file or "
 "standard input"
-msgstr ""
-"--export опциясымен экспортталған баптауларды көрсетілген файлдан немесе "
-"стандартты кірістен импорттау"
+msgstr "--export опциясымен экспортталған баптауларды көрсетілген файлдан немесе стандартты кірістен импорттау"
 
 #: xfconf-query/main.c:574
 msgid "Create a new property if it does not already exist"

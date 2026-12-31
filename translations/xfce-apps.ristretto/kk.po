@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-11-01 00:57+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:30+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2013,2015-2017,2019-2022,2024,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-apps/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -41,11 +41,7 @@ msgid ""
 "\n"
 "Try %s --help to see a full list of\n"
 "available command line options.\n"
-msgstr ""
-"%s: %s\n"
-"\n"
-"Қолжетімді командалық жол опцияларының толық тізімін көру үшін\n"
-"%s --help командасын орындаңыз.\n"
+msgstr "%s: %s\n\nҚолжетімді командалық жол опцияларының толық тізімін көру үшін\n%s --help командасын орындаңыз.\n"
 
 #: src/main_window.c:44 org.xfce.ristretto.desktop.in:6
 msgid "Image Viewer"
@@ -57,9 +53,7 @@ msgstr "Файлды сақтау мүмкін емес"
 
 #: src/main_window.c:48
 msgid "Some files could not be opened: see the text logs for details"
-msgstr ""
-"Кейбір файлдарды ашу мүмкін болмады. Толық ақпаратты мәтіндік журналдардан "
-"қараңыз"
+msgstr "Кейбір файлдарды ашу мүмкін болмады. Толық ақпаратты мәтіндік журналдардан қараңыз"
 
 #: src/main_window.c:49
 #, c-format
@@ -589,8 +583,7 @@ msgstr "GNOME"
 
 #: src/main_window.c:3058 org.xfce.ristretto.appdata.xml.in:11
 msgid "Ristretto is an image viewer for the Xfce desktop environment."
-msgstr ""
-"Ristretto — Xfce жұмыс үстелі ортасына арналған суреттерді қарау құралы."
+msgstr "Ristretto — Xfce жұмыс үстелі ортасына арналған суреттерді қарау құралы."
 
 #: src/main_window.c:3063
 msgid "translator-credits"
@@ -721,9 +714,7 @@ msgstr "Сапасы"
 msgid ""
 "With this option enabled, the maximum image-quality will be limited to the "
 "screen-size."
-msgstr ""
-"Осы опция іске қосылса, суреттердің ең жоғары сапасы экран өлшемімен "
-"шектеледі."
+msgstr "Осы опция іске қосылса, суреттердің ең жоғары сапасы экран өлшемімен шектеледі."
 
 #: src/preferences_dialog.c:309
 msgid "Limit rendering quality"
@@ -778,9 +769,7 @@ msgstr "Тышқан курсоры"
 msgid ""
 "The mouse cursor can be automatically hidden after a certain period of "
 "inactivity when the window is fullscreen."
-msgstr ""
-"Толық экран режимінде тышқан көрсетілген уақыт бойы қозғалмаса, курсорды "
-"автоматты түрде жасыруға болады."
+msgstr "Толық экран режимінде тышқан көрсетілген уақыт бойы қозғалмаса, курсорды автоматты түрде жасыруға болады."
 
 #: src/preferences_dialog.c:380
 msgid "Period of inactivity (seconds):"
@@ -920,13 +909,7 @@ msgid ""
 "\n"
 "Install <b>Tumbler</b> or another <i>thumbnailing daemon</i>\n"
 "to resolve this issue."
-msgstr ""
-"Нобай жасау қызметі қолжетімсіз.\n"
-"Сондықтан нобайларды жасау\n"
-"мүмкін емес.\n"
-"\n"
-"Мәселені шешу үшін <b>Tumbler</b> немесе басқа\n"
-"<i>нобай жасау қызметін</i> орнатыңыз."
+msgstr "Нобай жасау қызметі қолжетімсіз.\nСондықтан нобайларды жасау\nмүмкін емес.\n\nМәселені шешу үшін <b>Tumbler</b> немесе басқа\n<i>нобай жасау қызметін</i> орнатыңыз."
 
 #: src/thumbnailer.c:374
 msgid "Do _not show this message again"
@@ -995,10 +978,7 @@ msgid ""
 "scroll through images, run a slideshow of images, open images with other "
 "applications like an image-editor or configure an image as the desktop "
 "wallpaper."
-msgstr ""
-"Ristretto қолданбасымен суреттерді қарап, шолуға, оларды слайдшоу түрінде "
-"көрсетуге, басқа қолданбада, мысалы, сурет өңдегішінде ашуға немесе жұмыс "
-"үстелінің фоны ретінде орнатуға болады."
+msgstr "Ristretto қолданбасымен суреттерді қарап, шолуға, оларды слайдшоу түрінде көрсетуге, басқа қолданбада, мысалы, сурет өңдегішінде ашуға немесе жұмыс үстелінің фоны ретінде орнатуға болады."
 
 #: org.xfce.ristretto.appdata.xml.in:35
 msgid "Xfce Developers"

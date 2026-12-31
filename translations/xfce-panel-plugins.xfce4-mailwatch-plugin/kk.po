@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-07-18 11:07+0200\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 19:03+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-panel-plugins/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -97,9 +97,7 @@ msgstr "Қауіпсіз IMAP қолжетімді емес және IMAP сер
 #: libmailwatch-core/mailwatch-mailbox-pop3.c:280
 msgid ""
 "Authentication failed.  Perhaps your username or password is incorrect?"
-msgstr ""
-"Аутентификация сәтсіз аяқталды. Пайдаланушы аты немесе пароль қате болуы "
-"мүмкін."
+msgstr "Аутентификация сәтсіз аяқталды. Пайдаланушы аты немесе пароль қате болуы мүмкін."
 
 #: libmailwatch-core/mailwatch-mailbox-imap.c:425
 msgid "STARTTLS security was requested, but this server does not support it."
@@ -212,9 +210,7 @@ msgstr "Қашықтағы IMAP пошта жәшігі"
 msgid ""
 "The IMAP plugin can connect to a remote mail server that supports the IMAP "
 "protocol, optionally using SSL for link protection."
-msgstr ""
-"IMAP плагині IMAP хаттамасын қолдайтын қашықтағы пошта серверіне қосыла "
-"алады, қажет болса байланысты қорғау үшін SSL пайдаланады."
+msgstr "IMAP плагині IMAP хаттамасын қолдайтын қашықтағы пошта серверіне қосыла алады, қажет болса байланысты қорғау үшін SSL пайдаланады."
 
 #: libmailwatch-core/mailwatch-mailbox-maildir.c:89
 #: libmailwatch-core/mailwatch-mailbox-mbox.c:91
@@ -278,9 +274,7 @@ msgstr "%2$s ішіндегі қате пішімделген %1$s жолы ел
 msgid ""
 "The configuration of this plugin is read from\n"
 "the default mh maildir profile file ~/.mh_profile"
-msgstr ""
-"Бұл плагиннің конфигурациясы\n"
-"бастапқы MH профилінің ~/.mh_profile файлынан оқылады"
+msgstr "Бұл плагиннің конфигурациясы\nбастапқы MH профилінің ~/.mh_profile файлынан оқылады"
 
 #: libmailwatch-core/mailwatch-mailbox-mh.c:679
 msgid "Local MH mail folder"
@@ -314,9 +308,7 @@ msgstr "Қашықтағы POP3 пошта жәшігі"
 msgid ""
 "The POP3 plugin can connect to a remote mail server that supports the POP3 "
 "protocol, optionally using SSL for link protection."
-msgstr ""
-"POP3 плагині POP3 хаттамасын қолдайтын қашықтағы пошта серверіне қосыла "
-"алады, қосылымды қорғау үшін SSL қолдану опциясы бар."
+msgstr "POP3 плагині POP3 хаттамасын қолдайтын қашықтағы пошта серверіне қосыла алады, қосылымды қорғау үшін SSL қолдану опциясы бар."
 
 #: libmailwatch-core/mailwatch-net-conn.c:140
 #: libmailwatch-core/mailwatch-net-conn.c:185
@@ -443,9 +435,7 @@ msgstr "Пошта жәшігін тізімнен алып тастау кер�
 
 #: libmailwatch-core/mailwatch.c:888
 msgid "Removing a mailbox will discard all settings, and cannot be undone."
-msgstr ""
-"Пошта жәшігін тізімнен алып тастасаңыз, оның барлық баптауы жойылады. Бұл "
-"әрекетті болдырмау мүмкін емес."
+msgstr "Пошта жәшігін тізімнен алып тастасаңыз, оның барлық баптауы жойылады. Бұл әрекетті болдырмау мүмкін емес."
 
 #: libmailwatch-core/mailwatch.c:890
 msgid "Cancel"

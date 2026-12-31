@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Exo\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2024-10-31 00:45+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-02 20:30+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2015-2021,2024\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/exo/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -63,9 +63,7 @@ msgstr "«%s» файлын оқу сәтсіз аяқталды: %s"
 #: exo/exo-gdk-pixbuf-extensions.c:896
 #, c-format
 msgid "Failed to load image \"%s\": Unknown reason, probably a corrupt image file"
-msgstr ""
-"«%s» суретін жүктеу сәтсіз аяқталды. Себебі белгісіз. Сурет файлы "
-"зақымдалған болуы мүмкін"
+msgstr "«%s» суретін жүктеу сәтсіз аяқталды. Себебі белгісіз. Сурет файлы зақымдалған болуы мүмкін"
 
 #: exo/exo-gtk-extensions.c:236
 #, c-format
@@ -299,9 +297,7 @@ msgstr "Бір рет шерту режиміндегі күту уақыты"
 msgid ""
 "The amount of time after which the item under the mouse cursor will be "
 "selected automatically in single click mode"
-msgstr ""
-"Бір рет шерту режимінде тышқан курсорының астындағы элемент автоматты түрде "
-"таңдалғанға дейінгі уақыт"
+msgstr "Бір рет шерту режимінде тышқан курсорының астындағы элемент автоматты түрде таңдалғанға дейінгі уақыт"
 
 #: exo/exo-icon-view.c:981
 msgid "Spacing"
@@ -454,10 +450,7 @@ msgid ""
 "Select this option to enable startup notification when the command is run "
 "from the file manager or the menu. Not every application supports startup "
 "notification."
-msgstr ""
-"Команда файл басқарушысынан немесе мәзірден орындалғанда іске қосу туралы "
-"хабарландыруды көрсету үшін осы опцияны таңдаңыз. Мұндай хабарландыруды "
-"барлық қолданба қолдай бермейді."
+msgstr "Команда файл басқарушысынан немесе мәзірден орындалғанда іске қосу туралы хабарландыруды көрсету үшін осы опцияны таңдаңыз. Мұндай хабарландыруды барлық қолданба қолдай бермейді."
 
 #. TRANSLATORS: Check button label in "Create Launcher" dialog, make sure to
 #. avoid mnemonic conflicts
@@ -545,8 +538,7 @@ msgstr ".desktop файлын жасағанда алдын ала орнаты�
 
 #: exo-desktop-item-edit/main.c:91
 msgid "Print the final saved URI after creating or editing the file"
-msgstr ""
-"Файлды жасағаннан немесе түзеткеннен кейін сақталған соңғы URI мәнін шығару"
+msgstr "Файлды жасағаннан немесе түзеткеннен кейін сақталған соңғы URI мәнін шығару"
 
 #: exo-desktop-item-edit/main.c:92
 msgid "Print version information and exit"
@@ -582,12 +574,7 @@ msgid ""
 "the GNU Lesser General Public License which can be found in the\n"
 "%s source package.\n"
 "\n"
-msgstr ""
-"%s ЕШҚАНДАЙ КЕПІЛДІКСІЗ таратылады.\n"
-"%s көшірмелерін GNU Lesser General Public License\n"
-"шарттарына сәйкес қайта таратуға болады. Лицензия мәтіні\n"
-"%s бастапқы код дестесінде берілген.\n"
-"\n"
+msgstr "%s ЕШҚАНДАЙ КЕПІЛДІКСІЗ таратылады.\n%s көшірмелерін GNU Lesser General Public License\nшарттарына сәйкес қайта таратуға болады. Лицензия мәтіні\n%s бастапқы код дестесінде берілген.\n\n"
 
 #: exo-desktop-item-edit/main.c:209 exo-open/main.c:781
 #, c-format
@@ -665,33 +652,25 @@ msgstr "       exo-open --launch ТҮРІ [ПАРАМЕТРЛЕР...]"
 
 #: exo-open/main.c:216
 msgid "  -?, --help                          Print this help message and exit"
-msgstr ""
-"  -?, --help                          Осы анықтаманы шығарып, жұмысты аяқтау"
+msgstr "  -?, --help                          Осы анықтаманы шығарып, жұмысты аяқтау"
 
 #: exo-open/main.c:217
 msgid ""
 "  -V, --version                       Print version information and exit"
-msgstr ""
-"  -V, --version                       Нұсқа туралы ақпаратты шығарып, "
-"жұмысты аяқтау"
+msgstr "  -V, --version                       Нұсқа туралы ақпаратты шығарып, жұмысты аяқтау"
 
 #: exo-open/main.c:219
 msgid ""
 "  --launch TYPE [PARAMETERs...]       Launch the preferred application of\n"
 "                                      TYPE with the optional PARAMETERs, where\n"
 "                                      TYPE is one of the following values."
-msgstr ""
-"  --launch ТҮР [ПАРАМЕТРЛЕР...]       Көрсетілген ТҮР үшін таңдаулы қолданбаны\n"
-"                                      қосымша ПАРАМЕТРЛЕРМЕН іске қосу. ТҮР\n"
-"                                      төмендегі мәндердің бірін қабылдайды."
+msgstr "  --launch ТҮР [ПАРАМЕТРЛЕР...]       Көрсетілген ТҮР үшін таңдаулы қолданбаны\n                                      қосымша ПАРАМЕТРЛЕРМЕН іске қосу. ТҮР\n                                      төмендегі мәндердің бірін қабылдайды."
 
 #: exo-open/main.c:223
 msgid ""
 "  --working-directory DIRECTORY       Default working directory for applications\n"
 "                                      when using the --launch option."
-msgstr ""
-"  --working-directory БУМА            --launch опциясын қолданғанда қолданбаларға\n"
-"                                      арналған бастапқы жұмыс бумасы."
+msgstr "  --working-directory БУМА            --launch опциясын қолданғанда қолданбаларға\n                                      арналған бастапқы жұмыс бумасы."
 
 #: exo-open/main.c:226
 msgid "The following TYPEs are supported for the --launch command:"
@@ -706,11 +685,7 @@ msgid ""
 "  MailReader       - The preferred Mail Reader.\n"
 "  FileManager      - The preferred File Manager.\n"
 "  TerminalEmulator - The preferred Terminal Emulator."
-msgstr ""
-"  WebBrowser       - Таңдаулы веб-браузер.\n"
-"  MailReader       - Таңдаулы пошта қолданбасы.\n"
-"  FileManager      - Таңдаулы файл басқарушысы.\n"
-"  TerminalEmulator - Таңдаулы терминал эмуляторы."
+msgstr "  WebBrowser       - Таңдаулы веб-браузер.\n  MailReader       - Таңдаулы пошта қолданбасы.\n  FileManager      - Таңдаулы файл басқарушысы.\n  TerminalEmulator - Таңдаулы терминал эмуляторы."
 
 #: exo-open/main.c:237
 msgid ""
@@ -719,21 +694,14 @@ msgid ""
 "option, you can select which preferred application you want to run, and\n"
 "pass additional parameters to the application (i.e. for TerminalEmulator\n"
 "you can pass the command line that should be run in the terminal)."
-msgstr ""
-"--launch опциясын көрсетпесеңіз, exo-open барлық көрсетілген URL\n"
-"адрестерін таңдаулы URL өңдегіштерімен ашады. Ал --launch опциясын\n"
-"көрсетсеңіз, іске қосылатын таңдаулы қолданбаны таңдап, оған қосымша\n"
-"параметрлер бере аласыз. Мысалы, TerminalEmulator үшін терминалда\n"
-"орындалатын командалық жолды беруге болады."
+msgstr "--launch опциясын көрсетпесеңіз, exo-open барлық көрсетілген URL\nадрестерін таңдаулы URL өңдегіштерімен ашады. Ал --launch опциясын\nкөрсетсеңіз, іске қосылатын таңдаулы қолданбаны таңдап, оған қосымша\nпараметрлер бере аласыз. Мысалы, TerminalEmulator үшін терминалда\nорындалатын командалық жолды беруге болады."
 
 #: exo-open/main.c:349
 #, c-format
 msgid ""
 "Launching desktop files is not supported when %s is compiled without GIO-"
 "Unix features."
-msgstr ""
-"%s GIO-Unix мүмкіндіктерінсіз құрастырылса, .desktop файлдарын іске қосуға "
-"қолдау көрсетілмейді."
+msgstr "%s GIO-Unix мүмкіндіктерінсіз құрастырылса, .desktop файлдарын іске қосуға қолдау көрсетілмейді."
 
 #: exo-open/main.c:423
 #, c-format

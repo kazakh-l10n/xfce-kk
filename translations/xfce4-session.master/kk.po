@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce4-session\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-11-30 12:57+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-02 20:44+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2016-2017,2019-2020,2024\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce4-session/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -28,9 +28,7 @@ msgstr "Xfce ортасын жұмыс үстелі ретінде іске қо
 
 #: xfce.desktop.in:10
 msgid "xfce;session;desktop;environment;window manager;gui;"
-msgstr ""
-"xfce;session;desktop;environment;window manager;gui;сеанс;жұмыс үстелі;жұмыс"
-" үстелі ортасы;терезелер басқарушысы;графикалық интерфейс;"
+msgstr "xfce;session;desktop;environment;window manager;gui;сеанс;жұмыс үстелі;жұмыс үстелі ортасы;терезелер басқарушысы;графикалық интерфейс;"
 
 #: libxfce4session-client/xfce-session-client-dbus.c:746
 msgid "(unknown)"
@@ -45,9 +43,7 @@ msgstr "«%s» қолданбасы жүйеден шығуды болдырма
 msgid ""
 "Your compositor does not support the xdg-session-management-v1 protocol; "
 "attempting to fall back to the DBus interface"
-msgstr ""
-"Композитор xdg-session-management-v1 хаттамасын қолдамайды. DBus "
-"интерфейсіне ауысу әрекеті жасалуда"
+msgstr "Композитор xdg-session-management-v1 хаттамасын қолдамайды. DBus интерфейсіне ауысу әрекеті жасалуда"
 
 #: libxfce4session-client/xfce-session-client-wl-xdg.c:285
 msgid "Compositor failed to respond to registration attempt in time"
@@ -132,9 +128,7 @@ msgstr "Баптаулар серверімен байланыс орнату м
 
 #: settings/main.c:156
 msgid "Unable to create user interface from embedded definition data"
-msgstr ""
-"Кірістірілген сипаттама деректерінен пайдаланушы интерфейсін жасау мүмкін "
-"емес"
+msgstr "Кірістірілген сипаттама деректерінен пайдаланушы интерфейсін жасау мүмкін емес"
 
 #: settings/main.c:170
 msgid "App_lication Autostart"
@@ -177,9 +171,7 @@ msgstr "_Жабу"
 msgid ""
 "The saved states of your applications will not be restored during your next "
 "login."
-msgstr ""
-"Жүйеге келесі жолы кіргенде қолданбалардың сақталған қалып-күйі қалпына "
-"келтірілмейді."
+msgstr "Жүйеге келесі жолы кіргенде қолданбалардың сақталған қалып-күйі қалпына келтірілмейді."
 
 #: settings/session-editor.c:196
 msgid "Clear sessions"
@@ -217,9 +209,7 @@ msgstr "«%s» бағдарламасының жұмысын мәжбүрлеп 
 msgid ""
 "The application will lose any unsaved state and will not be restarted in "
 "your next session."
-msgstr ""
-"Қолданбаның сақталмаған қалып-күйі жоғалады. Келесі сеанста қолданба қайта "
-"іске қосылмайды."
+msgstr "Қолданбаның сақталмаған қалып-күйі жоғалады. Келесі сеанста қолданба қайта іске қосылмайды."
 
 #: settings/session-editor.c:289 settings/session-editor.c:316
 msgid "Terminate Program"
@@ -413,9 +403,7 @@ msgstr "Сеанс басқарушысы"
 msgid ""
 "Choose the session you want to restore. You can simply double-click the "
 "session name to restore it."
-msgstr ""
-"Қалпына келтіргіңіз келетін сеансты таңдаңыз. Ол үшін сеанс атауын екі рет "
-"шерту жеткілікті."
+msgstr "Қалпына келтіргіңіз келетін сеансты таңдаңыз. Ол үшін сеанс атауын екі рет шерту жеткілікті."
 
 #: xfce4-session/xfsm-chooser.c:191
 msgid "Create a new session."
@@ -455,11 +443,7 @@ msgid ""
 "This will prevent Xfce from operating correctly.\n"
 "It may be possible to correct the problem by adding\n"
 "%s to the file /etc/hosts on your system."
-msgstr ""
-"%s үшін интернет адресін анықтау мүмкін болмады.\n"
-"Бұл Xfce жұмысына кедергі келтіреді.\n"
-"Мәселені шешу үшін жүйедегі /etc/hosts файлына\n"
-"%s жазбасын қосып көріңіз."
+msgstr "%s үшін интернет адресін анықтау мүмкін болмады.\nБұл Xfce жұмысына кедергі келтіреді.\nМәселені шешу үшін жүйедегі /etc/hosts файлына\n%s жазбасын қосып көріңіз."
 
 #: xfce4-session/xfsm-dns.c:152
 msgid "Continue anyway"
@@ -476,11 +460,7 @@ msgid ""
 "running (D-Bus setup problem); environment variable $XDG_CONFIG_DIRS is set "
 "incorrectly (must include \"%s\"), or xfce4-session is installed "
 "incorrectly."
-msgstr ""
-"Қауіпсіз сеанстың атауын анықтау мүмкін емес. xfconfd іске қосылмаған болуы "
-"мүмкін (D-Bus баптау мәселесі). Сондай-ақ $XDG_CONFIG_DIRS орта "
-"айнымалысының мәні қате болуы (оның құрамында «%s» болуы керек) немесе "
-"xfce4-session дұрыс орнатылмауы мүмкін."
+msgstr "Қауіпсіз сеанстың атауын анықтау мүмкін емес. xfconfd іске қосылмаған болуы мүмкін (D-Bus баптау мәселесі). Сондай-ақ $XDG_CONFIG_DIRS орта айнымалысының мәні қате болуы (оның құрамында «%s» болуы керек) немесе xfce4-session дұрыс орнатылмауы мүмкін."
 
 #: xfce4-session/xfsm-manager.c:618
 #, c-format
@@ -533,14 +513,11 @@ msgstr "Пайдаланушыны ауыстыру сәтсіз аяқталд�
 
 #: xfce4-session/xfsm-manager.c:1700
 msgid "Can only terminate clients when in the idle state"
-msgstr ""
-"Клиенттердің жұмысын сеанс басқарушысы іссіз күйде болғанда ғана тоқтатуға "
-"болады"
+msgstr "Клиенттердің жұмысын сеанс басқарушысы іссіз күйде болғанда ғана тоқтатуға болады"
 
 #: xfce4-session/xfsm-manager.c:2450
 msgid "Session manager must be in idle state when requesting a checkpoint"
-msgstr ""
-"Бақылау нүктесін сұрау кезінде сеанс басқарушысы іссіз күйде болуы керек"
+msgstr "Бақылау нүктесін сұрау кезінде сеанс басқарушысы іссіз күйде болуы керек"
 
 #: xfce4-session/xfsm-manager.c:2523 xfce4-session/xfsm-manager.c:2543
 msgid "Session manager must be in idle state when requesting a shutdown"
@@ -548,20 +525,16 @@ msgstr "Сөндіруді сұрау кезінде сеанс басқаруш
 
 #: xfce4-session/xfsm-manager.c:2580
 msgid "Session manager must be in idle state when requesting a restart"
-msgstr ""
-"Қайта іске қосуды сұрау кезінде сеанс басқарушысы іссіз күйде болуы керек"
+msgstr "Қайта іске қосуды сұрау кезінде сеанс басқарушысы іссіз күйде болуы керек"
 
 #: xfce4-session/xfsm-manager.c:2616 xfce4-session/xfsm-manager.c:2655
 #: xfce4-session/xfsm-manager.c:2693
 msgid "Session manager must be in idle state when requesting a sleep"
-msgstr ""
-"Ұйқы режиміне өтуді сұрағанда сеанс басқарушысы іссіз күйде болуы керек"
+msgstr "Ұйқы режиміне өтуді сұрағанда сеанс басқарушысы іссіз күйде болуы керек"
 
 #: xfce4-session/xfsm-manager.c:2820
 msgid "Session manager must be in idle state when requesting a user switch"
-msgstr ""
-"Пайдаланушыны ауыстыруды сұрау кезінде сеанс басқарушысы іссіз күйде болуы "
-"керек"
+msgstr "Пайдаланушыны ауыстыруды сұрау кезінде сеанс басқарушысы іссіз күйде болуы керек"
 
 #: xfce4-session/xfsm-logout-dialog.c:190
 #, c-format
@@ -639,8 +612,7 @@ msgstr "Жүйеден шығу сұхбат терезесін көрсетпе
 
 #: xfce4-session-logout/main.c:71
 msgid "Hybrid Sleep without displaying the logout dialog"
-msgstr ""
-"Жүйеден шығу сұхбат терезесін көрсетпей гибридті ұйқы режиміне ауыстыру"
+msgstr "Жүйеден шығу сұхбат терезесін көрсетпей гибридті ұйқы режиміне ауыстыру"
 
 #: xfce4-session-logout/main.c:74
 msgid "Switch user without displaying the logout dialog"
@@ -685,9 +657,7 @@ msgstr "Жүйені сөндіру, қайта іске қосу, кідірт�
 msgid ""
 "Authentication is required to shutdown, restart, suspend, or hibernate the "
 "system."
-msgstr ""
-"Жүйені сөндіру, қайта іске қосу, кідірту немесе гибернациялау үшін "
-"аутентификация қажет."
+msgstr "Жүйені сөндіру, қайта іске қосу, кідірту немесе гибернациялау үшін аутентификация қажет."
 
 #: settings/xfce4-session-settings.desktop.in:3
 #: settings/xfce4-session-settings.ui:61
@@ -702,19 +672,14 @@ msgstr "Жұмыс үстелінің іске қосылуын баптау"
 msgid ""
 "session;settings;preferences;manager;startup;login;logout;shutdown;lock "
 "screen;application;autostart;launch;services;daemon;agent;"
-msgstr ""
-"сеанс;баптаулар;басқарушы;іске қосу;жүйеге кіру;жүйеден шығу;сөндіру;экранды"
-" құлыптау;қолданба;автоматты түрде іске қосу;қызметтер;агент;"
+msgstr "сеанс;баптаулар;басқарушы;іске қосу;жүйеге кіру;жүйеден шығу;сөндіру;экранды құлыптау;қолданба;автоматты түрде іске қосу;қызметтер;агент;"
 
 #: settings/xfce4-session-settings.ui:51
 msgid ""
 "These applications are a part of the currently-running session,\n"
 "and can be saved now or when you log out.\n"
 "Changes below will only take effect when the session is saved."
-msgstr ""
-"Бұл қолданбалар ағымдағы сеансқа кіреді.\n"
-"Оларды қазір немесе жүйеден шыққанда сақтауға болады.\n"
-"Төмендегі өзгерістер сеансты сақтағаннан кейін ғана күшіне енеді."
+msgstr "Бұл қолданбалар ағымдағы сеансқа кіреді.\nОларды қазір немесе жүйеден шыққанда сақтауға болады.\nТөмендегі өзгерістер сеансты сақтағаннан кейін ғана күшіне енеді."
 
 #: settings/xfce4-session-settings.ui:79
 msgid "_Help"

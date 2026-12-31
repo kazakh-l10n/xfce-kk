@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-11-11 00:57+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:42+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2013-2014,2016-2019,2021-2024,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-apps/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -146,9 +146,7 @@ msgstr "класс"
 #: terminal/main.c:169
 #, c-format
 msgid "See the %s man page for full explanation of the options above."
-msgstr ""
-"Төмендегі опциялар туралы толық ақпаратты %s нұсқаулығының man бетінен "
-"қараңыз."
+msgstr "Төмендегі опциялар туралы толық ақпаратты %s нұсқаулығының man бетінен қараңыз."
 
 #: terminal/main.c:212 xfce4-terminal.desktop.in:4
 msgid "Xfce Terminal"
@@ -286,26 +284,19 @@ msgstr "Дисплей сәйкес емес"
 msgid ""
 "Option \"--default-display\" requires specifying the default X display as "
 "its parameter"
-msgstr ""
-"«--default-display» опциясына параметр ретінде бастапқы X дисплейін көрсету "
-"керек"
+msgstr "«--default-display» опциясына параметр ретінде бастапқы X дисплейін көрсету керек"
 
 #: terminal/terminal-options.c:263
 msgid ""
 "Option \"--default-working-directory\" requires specifying the default "
 "working directory as its parameter"
-msgstr ""
-"«--default-working-directory» опциясына параметр ретінде бастапқы жұмыс "
-"бумасын көрсету керек"
+msgstr "«--default-working-directory» опциясына параметр ретінде бастапқы жұмыс бумасын көрсету керек"
 
 #: terminal/terminal-options.c:280
 msgid ""
 "Option \"--execute/-x\" requires specifying the command to run on the rest "
 "of the command line separated from \"--execute/-x\""
-msgstr ""
-"«--execute/-x» опциясынан кейін бос орын қалдырып, командалық жолдың қалған "
-"бөлігіне орындалатын команданы жазыңыз. Команданы «--execute/-x» опциясынан "
-"бөлек көрсету керек"
+msgstr "«--execute/-x» опциясынан кейін бос орын қалдырып, командалық жолдың қалған бөлігіне орындалатын команданы жазыңыз. Команданы «--execute/-x» опциясынан бөлек көрсету керек"
 
 #: terminal/terminal-options.c:298
 msgid ""
@@ -317,8 +308,7 @@ msgstr "«--command/-e» опциясына параметр ретінде ко
 msgid ""
 "Option \"--working-directory\" requires specifying the working directory as "
 "its parameter"
-msgstr ""
-"«--working-directory» опциясына параметр ретінде жұмыс бумасын көрсету керек"
+msgstr "«--working-directory» опциясына параметр ретінде жұмыс бумасын көрсету керек"
 
 #: terminal/terminal-options.c:329
 msgid "Option \"--title/-T\" requires specifying the title as its parameter"
@@ -328,9 +318,7 @@ msgstr "«--title/-T» опциясына параметр ретінде ата
 msgid ""
 "Option \"--dynamic-title-mode\" requires specifying the dynamic title mode "
 "as its parameter"
-msgstr ""
-"«--dynamic-title-mode» опциясына параметр ретінде динамикалық атау режимін "
-"көрсету керек"
+msgstr "«--dynamic-title-mode» опциясына параметр ретінде динамикалық атау режимін көрсету керек"
 
 #: terminal/terminal-options.c:359
 #, c-format
@@ -341,8 +329,7 @@ msgstr "«--dynamic-title-mode» опциясы үшін жарамсыз арг
 msgid ""
 "Option \"--initial-title\" requires specifying the initial title as its "
 "parameter"
-msgstr ""
-"«--initial-title» опциясына параметр ретінде бастапқы атауды көрсету керек"
+msgstr "«--initial-title» опциясына параметр ретінде бастапқы атауды көрсету керек"
 
 #: terminal/terminal-options.c:393 terminal/terminal-options.c:412
 #, c-format
@@ -362,8 +349,7 @@ msgstr "«--display» опциясына параметр ретінде X ди�
 msgid ""
 "Option \"--geometry\" requires specifying the window geometry as its "
 "parameter"
-msgstr ""
-"«--geometry» опциясына параметр ретінде терезе өлшемдерін көрсету керек"
+msgstr "«--geometry» опциясына параметр ретінде терезе өлшемдерін көрсету керек"
 
 #: terminal/terminal-options.c:460
 msgid "Option \"--role\" requires specifying the window role as its parameter"
@@ -373,31 +359,24 @@ msgstr "«--role» опциясына параметр ретінде терез
 msgid ""
 "Option \"--workspace\" requires specifying the workspace number as its "
 "parameter"
-msgstr ""
-"«--workspace» опциясына параметр ретінде жұмыс орнының нөмірін көрсету керек"
+msgstr "«--workspace» опциясына параметр ретінде жұмыс орнының нөмірін көрсету керек"
 
 #: terminal/terminal-options.c:489
 msgid ""
 "Option \"--sm-client-id\" requires specifying the unique session id as its "
 "parameter"
-msgstr ""
-"«--sm-client-id» опциясына параметр ретінде сеанс идентификаторын көрсету "
-"керек"
+msgstr "«--sm-client-id» опциясына параметр ретінде сеанс идентификаторын көрсету керек"
 
 #: terminal/terminal-options.c:504
 msgid ""
 "Option \"--startup-id\" requires specifying the startup id as its parameter"
-msgstr ""
-"«--startup-id» опциясына параметр ретінде іске қосу идентификаторын көрсету "
-"керек"
+msgstr "«--startup-id» опциясына параметр ретінде іске қосу идентификаторын көрсету керек"
 
 #: terminal/terminal-options.c:520
 msgid ""
 "Option \"--icon/-I\" requires specifying an icon name or filename as its "
 "parameter"
-msgstr ""
-"«--icon/-I» опциясына параметр ретінде таңбаша немесе файл атауын көрсету "
-"керек"
+msgstr "«--icon/-I» опциясына параметр ретінде таңбаша немесе файл атауын көрсету керек"
 
 #: terminal/terminal-options.c:602
 msgid "Option \"--font\" requires specifying the font name as its parameter"
@@ -406,8 +385,7 @@ msgstr "«--font» опциясына параметр ретінде қаріп
 #: terminal/terminal-options.c:620
 #, c-format
 msgid "Option \"--zoom\" requires specifying the zoom (%d .. %d) as its parameter"
-msgstr ""
-"«--zoom» опциясына параметр ретінде масштабты (%d .. %d) көрсету керек"
+msgstr "«--zoom» опциясына параметр ретінде масштабты (%d .. %d) көрсету керек"
 
 #: terminal/terminal-options.c:636
 msgid "Option \"--class\" requires specifying the class name as its parameter"
@@ -489,10 +467,7 @@ msgid ""
 " you open new terminals. See the documentation of your shell for details "
 "about differences between running it as interactive shell and running it as "
 "login shell."
-msgstr ""
-"Терминалда ашылатын әр қоршамды жүйеге кіру қоршамы ретінде іске қосу үшін "
-"осы опцияны таңдаңыз. Интерактивті қоршам мен жүйеге кіру қоршамының "
-"айырмашылығын қоршам құжаттамасынан қараңыз."
+msgstr "Терминалда ашылатын әр қоршамды жүйеге кіру қоршамы ретінде іске қосу үшін осы опцияны таңдаңыз. Интерактивті қоршам мен жүйеге кіру қоршамының айырмашылығын қоршам құжаттамасынан қараңыз."
 
 #: terminal/terminal-preferences-dialog.c:322
 msgid "_Run a custom command instead of my shell"
@@ -502,9 +477,7 @@ msgstr "Қоршамның орнына пайдаланушылық коман�
 msgid ""
 "Select this option to force Terminal to run a custom command instead of your"
 " shell when you open new terminals"
-msgstr ""
-"Жаңа терминал ашылғанда қоршамның орнына пайдаланушылық команданы орындау "
-"үшін осы опцияны таңдаңыз."
+msgstr "Жаңа терминал ашылғанда қоршамның орнына пайдаланушылық команданы орындау үшін осы опцияны таңдаңыз."
 
 #: terminal/terminal-preferences-dialog.c:334
 msgid "Custom command:"
@@ -518,10 +491,7 @@ msgstr "_Жұмыс бумасы:"
 msgid ""
 "Select this option to make new terminals (tabs or windows) use custom "
 "working directory. Otherwise, current working directory will be used."
-msgstr ""
-"Жаңа терминал беттері мен терезелерінде өзіңіз көрсеткен жұмыс бумасын "
-"қолдану үшін осы опцияны таңдаңыз. Әйтпесе ағымдағы жұмыс бумасы "
-"қолданылады."
+msgstr "Жаңа терминал беттері мен терезелерінде өзіңіз көрсеткен жұмыс бумасын қолдану үшін осы опцияны таңдаңыз. Әйтпесе ағымдағы жұмыс бумасы қолданылады."
 
 #. section: Scrolling
 #: terminal/terminal-preferences-dialog.c:384
@@ -537,9 +507,7 @@ msgid ""
 "This option controls whether the terminal will scroll down automatically "
 "whenever new output is generated by the commands running inside the "
 "terminal."
-msgstr ""
-"Терминалда орындалып жатқан команда жаңа мәтін шығарғанда мәтінді автоматты "
-"түрде айналдыруды басқарады."
+msgstr "Терминалда орындалып жатқан команда жаңа мәтін шығарғанда мәтінді автоматты түрде айналдыруды басқарады."
 
 #: terminal/terminal-preferences-dialog.c:396
 msgid "_Scroll on keystroke"
@@ -549,9 +517,7 @@ msgstr "Пернені басқанда айна_лдыру"
 msgid ""
 "Enables you to press any key on the keyboard to scroll down the terminal to "
 "the command prompt."
-msgstr ""
-"Бұл опция іске қосылса, терминалда кез келген пернені басқанда мәтін соңына "
-"дейін айналдырылады."
+msgstr "Бұл опция іске қосылса, терминалда кез келген пернені басқанда мәтін соңына дейін айналдырылады."
 
 #: terminal/terminal-preferences-dialog.c:410
 msgid "_Enable kinetic scrolling"
@@ -561,9 +527,7 @@ msgstr "Кинетикалық айналдыруды іск_е қосу"
 msgid ""
 "This controls whether scrolling \"coasts\" to a stop when releasing a "
 "touchpad or touchscreen."
-msgstr ""
-"Сенсорлық панельден немесе экраннан саусақты алғаннан кейін айналдырудың "
-"инерциямен жалғасуын басқарады."
+msgstr "Сенсорлық панельден немесе экраннан саусақты алғаннан кейін айналдырудың инерциямен жалғасуын басқарады."
 
 #: terminal/terminal-preferences-dialog.c:423
 msgid "Scrollbar is:"
@@ -600,9 +564,7 @@ msgstr "Қабаттасатын айналдыру жолағын іск_е қ�
 #: terminal/terminal-preferences-dialog.c:475
 msgid ""
 "This controls whether scrollbar is drawn as an overlay (auto-hide) or not."
-msgstr ""
-"Айналдыру жолағын мәтіннің үстінде автоматты түрде жасырылатын қабат ретінде"
-" көрсетуді басқарады."
+msgstr "Айналдыру жолағын мәтіннің үстінде автоматты түрде жасырылатын қабат ретінде көрсетуді басқарады."
 
 #. section: Cursor
 #: terminal/terminal-preferences-dialog.c:482
@@ -650,9 +612,7 @@ msgstr "Қауіпті мәтінді кірістіру туралы сұхба
 msgid ""
 "Show a dialog that allows one to edit text that is considered unsafe for "
 "pasting"
-msgstr ""
-"Кірістіру қауіпті деп танылған мәтінді түзетуге мүмкіндік беретін сұхбат "
-"терезесін көрсету"
+msgstr "Кірістіру қауіпті деп танылған мәтінді түзетуге мүмкіндік беретін сұхбат терезесін көрсету"
 
 #. * Drop-down
 #: terminal/terminal-preferences-dialog.c:535
@@ -677,10 +637,7 @@ msgid ""
 "If enabled, the app shortcut for 'xfce4-terminal --drop-down', which "
 "normally opens and closes the window, will give it focus if the option to "
 "keep the window open is checked."
-msgstr ""
-"«xfce4-terminal --drop-down» командасының пернелер тіркесімі әдетте терезені"
-" ашып, жабады. Осы опция мен терезені ашық қалдыру опциясы іске қосылса, "
-"тіркесім терезеге фокус береді."
+msgstr "«xfce4-terminal --drop-down» командасының пернелер тіркесімі әдетте терезені ашып, жабады. Осы опция мен терезені ашық қалдыру опциясы іске қосылса, тіркесім терезеге фокус береді."
 
 #: terminal/terminal-preferences-dialog.c:571
 msgid "_Always keep window above"
@@ -776,9 +733,7 @@ msgstr "Жуан мәтінге рұқса_т беру"
 msgid ""
 "Enable this to allow applications running inside the terminal windows to use"
 " bold font."
-msgstr ""
-"Терминалдағы қолданбаларға жуан қаріпті қолдануға рұқсат беру үшін осы "
-"опцияны іске қосыңыз."
+msgstr "Терминалдағы қолданбаларға жуан қаріпті қолдануға рұқсат беру үшін осы опцияны іске қосыңыз."
 
 #: terminal/terminal-preferences-dialog.c:814
 msgid "Text blinks:"
@@ -788,9 +743,7 @@ msgstr "Мәтін жыпылықтайды:"
 msgid ""
 "Controls whether text in the terminal is allowed to blink when '\\e[5m' "
 "escape codes are used."
-msgstr ""
-"Терминалдағы мәтінге «\\e[5m» басқару коды қолданылғанда оның жыпылықтауына "
-"рұқсат беруді басқарады."
+msgstr "Терминалдағы мәтінге «\\e[5m» басқару коды қолданылғанда оның жыпылықтауына рұқсат беруді басқарады."
 
 #: terminal/terminal-preferences-dialog.c:822
 msgid "Never"
@@ -893,9 +846,7 @@ msgstr "Жаңа терезелерде мәзір жолағын _көрсет�
 
 #: terminal/terminal-preferences-dialog.c:1027
 msgid "Enable this option to show menubars in newly created terminal windows."
-msgstr ""
-"Жаңа терминал терезелерінде мәзір жолағын көрсету үшін осы опцияны іске "
-"қосыңыз."
+msgstr "Жаңа терминал терезелерінде мәзір жолағын көрсету үшін осы опцияны іске қосыңыз."
 
 #: terminal/terminal-preferences-dialog.c:1034
 msgid "_Display toolbar in new windows"
@@ -903,9 +854,7 @@ msgstr "Жаңа терезелерде _саймандар панелін кө�
 
 #: terminal/terminal-preferences-dialog.c:1038
 msgid "Enable this option to show toolbar in newly created terminal windows."
-msgstr ""
-"Жаңа терминал терезелерінде саймандар панелін көрсету үшін осы опцияны іске "
-"қосыңыз."
+msgstr "Жаңа терминал терезелерінде саймандар панелін көрсету үшін осы опцияны іске қосыңыз."
 
 #: terminal/terminal-preferences-dialog.c:1045
 msgid "_Display borders around new windows"
@@ -915,9 +864,7 @@ msgstr "Жаңа терезелердің _безендіру элементте
 msgid ""
 "Enable this option to show window decorations around newly created terminal "
 "windows."
-msgstr ""
-"Жаңа терминал терезелерінің безендіру элементтерін көрсету үшін осы опцияны "
-"іске қосыңыз."
+msgstr "Жаңа терминал терезелерінің безендіру элементтерін көрсету үшін осы опцияны іске қосыңыз."
 
 #: terminal/terminal-preferences-dialog.c:1056
 msgid "_Maximize new windows"
@@ -985,8 +932,7 @@ msgstr "Әр бетке әртүрлі кездейсоқ ф_он түсін б�
 msgid ""
 "The random color is based on the selected background color, keeping the same"
 " brightness."
-msgstr ""
-"Кездейсоқ түс таңдалған фон түсінің негізінде алынады. Жарықтығы өзгермейді."
+msgstr "Кездейсоқ түс таңдалған фон түсінің негізінде алынады. Жарықтығы өзгермейді."
 
 #: terminal/terminal-preferences-dialog.c:1232
 msgid "_Enable sixel graphics"
@@ -1006,9 +952,7 @@ msgstr "_Курсор түсі:"
 msgid ""
 "Enable this option to set custom text and background colors for cursor. If "
 "disabled the background and text colors will be reversed."
-msgstr ""
-"Курсордың фоны мен алдыңғы планының түстерін өзіңіз таңдау үшін осы опцияны "
-"іске қосыңыз. Опция сөндірілсе, фон мен мәтін түстерінің орны ауысады."
+msgstr "Курсордың фоны мен алдыңғы планының түстерін өзіңіз таңдау үшін осы опцияны іске қосыңыз. Опция сөндірілсе, фон мен мәтін түстерінің орны ауысады."
 
 #: terminal/terminal-preferences-dialog.c:1278
 msgid "_Text selection color:"
@@ -1022,9 +966,7 @@ msgstr "Ж_уан мәтіннің түсі:"
 msgid ""
 "Enable this option to set a custom bold color. If disabled the text color "
 "will be used."
-msgstr ""
-"Жуан мәтінге жеке түс беру үшін осы опцияны іске қосыңыз. Опция сөндірілсе, "
-"мәтіннің негізгі түсі қолданылады."
+msgstr "Жуан мәтінге жеке түс беру үшін осы опцияны іске қосыңыз. Опция сөндірілсе, мәтіннің негізгі түсі қолданылады."
 
 #. section: Palette
 #: terminal/terminal-preferences-dialog.c:1333
@@ -1040,10 +982,7 @@ msgid ""
 "Enable this option to allow escape sequences such as '\\e[1;35m' to switch "
 "text bright colors in addition to bold. If disabled, text color will remain "
 "intact."
-msgstr ""
-"«\\e[1;35m» сияқты басқару тізбегі қолданылғанда мәтін жуан қаріппен әрі "
-"ашық түспен көрсетілуі үшін осы опцияны іске қосыңыз. Опция сөндірілсе, "
-"мәтін түсі өзгермейді."
+msgstr "«\\e[1;35m» сияқты басқару тізбегі қолданылғанда мәтін жуан қаріппен әрі ашық түспен көрсетілуі үшін осы опцияны іске қосыңыз. Опция сөндірілсе, мәтін түсі өзгермейді."
 
 #. section: Presets
 #: terminal/terminal-preferences-dialog.c:1366
@@ -1305,18 +1244,13 @@ msgstr "Ескерту: мәтінді кірістіру қауіпті бол�
 msgid ""
 "Pasting this text to the terminal may be dangerous as it looks like some "
 "commands may be executed, potentially involving root access ('sudo')."
-msgstr ""
-"Бұл мәтінді терминалға кірістірсеңіз, кейбір командалар автоматты түрде "
-"орындалуы мүмкін. Олардың кейбірі әкімші құқықтарымен («sudo») орындалуы "
-"ықтимал."
+msgstr "Бұл мәтінді терминалға кірістірсеңіз, кейбір командалар автоматты түрде орындалуы мүмкін. Олардың кейбірі әкімші құқықтарымен («sudo») орындалуы ықтимал."
 
 #: terminal/terminal-screen.c:1916
 msgid ""
 "Pasting this text to the terminal may be dangerous as it looks like some "
 "commands may be executed."
-msgstr ""
-"Бұл мәтінді терминалға кірістіру қауіпті болуы мүмкін, себебі кейбір "
-"командалар автоматты түрде орындалуы ықтимал."
+msgstr "Бұл мәтінді терминалға кірістіру қауіпті болуы мүмкін, себебі кейбір командалар автоматты түрде орындалуы ықтимал."
 
 #: terminal/terminal-screen.c:1928 terminal/terminal-window.c:1467
 #: terminal/terminal-window.c:3018
@@ -1767,9 +1701,7 @@ msgstr "Ескерту"
 msgid ""
 "There are still processes running in some tabs.\n"
 "Closing this window will kill all of them."
-msgstr ""
-"Кейбір беттерде процестер әлі орындалып жатыр.\n"
-"Терезені жапсаңыз, олардың барлығы тоқтатылады."
+msgstr "Кейбір беттерде процестер әлі орындалып жатыр.\nТерезені жапсаңыз, олардың барлығы тоқтатылады."
 
 #. and no process running
 #: terminal/terminal-window.c:1482
@@ -1777,9 +1709,7 @@ msgstr ""
 msgid ""
 "This window has %d tabs open. Closing this window\n"
 "will also close all its tabs."
-msgstr ""
-"Бұл терезеде %d бет ашық. Терезені жапсаңыз,\n"
-"ондағы барлық бет жабылады."
+msgstr "Бұл терезеде %d бет ашық. Терезені жапсаңыз,\nондағы барлық бет жабылады."
 
 #: terminal/terminal-window.c:1487
 msgid "Close all tabs?"
@@ -1790,9 +1720,7 @@ msgstr "Барлық беттерді жабу керек пе?"
 msgid ""
 "There is still a process running.\n"
 "Closing this tab will kill it."
-msgstr ""
-"Процесс әлі орындалып жатыр.\n"
-"Бетті жапсаңыз, ол тоқтатылады."
+msgstr "Процесс әлі орындалып жатыр.\nБетті жапсаңыз, ол тоқтатылады."
 
 #: terminal/terminal-window.c:1496
 msgid "Close tab?"
@@ -1803,9 +1731,7 @@ msgstr "Бетті жабу керек пе?"
 msgid ""
 "There is still a process running.\n"
 "Closing this window will kill it."
-msgstr ""
-"Процесс әлі орындалып жатыр.\n"
-"Терезені жапсаңыз, ол тоқтатылады."
+msgstr "Процесс әлі орындалып жатыр.\nТерезені жапсаңыз, ол тоқтатылады."
 
 #: terminal/terminal-window.c:1503
 msgid "Close window?"

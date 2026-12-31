@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-11-18 13:03+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 19:24+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-panel-plugins/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -43,9 +43,7 @@ msgstr " (Кідіртілді)"
 msgid ""
 "Beeep! :) \n"
 "Time is up for the alarm %s."
-msgstr ""
-"Бип! :) \n"
-"«%s» дабылының уақыты аяқталды."
+msgstr "Бип! :) \n«%s» дабылының уақыты аяқталды."
 
 #: panel-plugin/xfcetimer.c:222
 #, c-format
@@ -175,9 +173,7 @@ msgstr "Таймер атауы"
 msgid ""
 "Countdown period /\n"
 "Alarm time"
-msgstr ""
-"Кері санау ұзақтығы /\n"
-"Дабыл уақыты"
+msgstr "Кері санау ұзақтығы /\nДабыл уақыты"
 
 #: panel-plugin/xfcetimer.c:1661
 msgid "Alarm command"
@@ -235,9 +231,7 @@ msgstr "Таймер плагині туралы"
 
 #: panel-plugin/xfcetimer.c:1850
 msgid "A plugin to define countdown timers or alarms at given times."
-msgstr ""
-"Кері санау таймерлерін немесе белгіленген уақытқа дабыл орнатуға арналған "
-"плагин."
+msgstr "Кері санау таймерлерін немесе белгіленген уақытқа дабыл орнатуға арналған плагин."
 
 #: panel-plugin/xfce4-timer-plugin.desktop.in:5
 msgid "Xfce4 Timer"

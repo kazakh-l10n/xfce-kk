@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2025-12-23 00:56+0100\n"
-"PO-Revision-Date: 2026-12-17 14:01+0000\n"
+"PO-Revision-Date: 2013-07-03 18:24+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2013,2015,2018-2022,2024,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-apps/language/kk/)\n"
 "MIME-Version: 1.0\n"
@@ -22,9 +22,7 @@ msgstr ""
 msgid ""
 "Encoding to be used to open files (leave empty to open files in the encoding"
 " dialog)"
-msgstr ""
-"Файлдарды ашуға арналған кодтау (файлдарды кодтау сұхбат терезесінде ашу "
-"үшін бос қалдырыңыз)"
+msgstr "Файлдарды ашуға арналған кодтау (файлдарды кодтау сұхбат терезесінде ашу үшін бос қалдырыңыз)"
 
 #: mousepad/mousepad-application.c:159
 msgid "ENCODING"
@@ -64,8 +62,7 @@ msgstr "D-BUS сеансының хабарламалар шинасында т�
 
 #: mousepad/mousepad-application.c:185
 msgid "Quit a running Mousepad primary instance"
-msgstr ""
-"Mousepad бағдарламасының іске қосылған негізгі данасының жұмысын аяқтау"
+msgstr "Mousepad бағдарламасының іске қосылған негізгі данасының жұмысын аяқтау"
 
 #: mousepad/mousepad-application.c:189
 msgid "Print version information and exit"
@@ -83,8 +80,7 @@ msgstr "[ФАЙЛДАР...]"
 #: mousepad/mousepad-application.c:407
 #, c-format
 msgid "File opening mode: \"%s\", \"%s\" or \"%s\" (open tabs in a new window)"
-msgstr ""
-"Файлды ашу режимі: «%s», «%s» немесе «%s» (беттерді жаңа терезеде ашады)"
+msgstr "Файлды ашу режимі: «%s», «%s» немесе «%s» (беттерді жаңа терезеде ашады)"
 
 #: mousepad/mousepad-application.c:410
 msgid "MODE"
@@ -106,8 +102,7 @@ msgstr "%s | Авторлар: %s | Файл атауы: %s"
 
 #: mousepad/mousepad-dialogs.c:69 org.xfce.mousepad.appdata.xml.in:8
 msgid "Mousepad is a simple text editor for the Xfce desktop environment"
-msgstr ""
-"Mousepad — Xfce жұмыс үстелі ортасына арналған қарапайым мәтін өңдегіші"
+msgstr "Mousepad — Xfce жұмыс үстелі ортасына арналған қарапайым мәтін өңдегіші"
 
 #: mousepad/mousepad-dialogs.c:76
 msgid "translator-credits"
@@ -200,14 +195,11 @@ msgstr "Құжатты сақтасаңыз, барлық сыртқы өзге�
 msgid ""
 "The document has been externally modified. Do you want to reload it from "
 "disk?"
-msgstr ""
-"Құжат басқа бағдарламада өзгертілген. Оны дискіден қайта жүктеу керек пе?"
+msgstr "Құжат басқа бағдарламада өзгертілген. Оны дискіден қайта жүктеу керек пе?"
 
 #: mousepad/mousepad-dialogs.c:469
 msgid "You have unsaved changes. If you revert the file, they will be lost."
-msgstr ""
-"Сақталмаған өзгерістер бар. Файлдың сақталған нұсқасына оралсаңыз, олар "
-"жоғалады."
+msgstr "Сақталмаған өзгерістер бар. Файлдың сақталған нұсқасына оралсаңыз, олар жоғалады."
 
 #. setup CSD titlebar
 #: mousepad/mousepad-dialogs.c:487
@@ -227,9 +219,7 @@ msgstr "Файлды қалпына келтірсеңіз, барлық сақ�
 msgid ""
 "The file seems to be encoded in %s, but you have chosen %s encoding. Do you "
 "confirm this choice?"
-msgstr ""
-"Файл %s кодтауында сияқты, бірақ %s кодтауын таңдадыңыз. Осы таңдауды растау"
-" керек пе?"
+msgstr "Файл %s кодтауында сияқты, бірақ %s кодтауын таңдадыңыз. Осы таңдауды растау керек пе?"
 
 #: mousepad/mousepad-dialogs.c:586
 msgid "If not, the guessed encoding will be used."
@@ -239,9 +229,7 @@ msgstr "Растамасаңыз, анықталған кодтау қолдан
 msgid ""
 "It seems that the previous session did not end normally. Do you want to "
 "restore the available data?"
-msgstr ""
-"Алдыңғы сеанс қалыпты аяқталмаған сияқты. Қолжетімді деректерді қалпына "
-"келтіру керек пе?"
+msgstr "Алдыңғы сеанс қалыпты аяқталмаған сияқты. Қолжетімді деректерді қалпына келтіру керек пе?"
 
 #: mousepad/mousepad-dialogs.c:660
 msgid "If not, all this data will be lost."
@@ -572,9 +560,7 @@ msgid ""
 "The interval at which to print line numbers. For example a value of 1 will "
 "print a line number on each line, a value of 2 will print a line number on "
 "every other line, and so on."
-msgstr ""
-"Жол нөмірлерін басып шығару аралығы. Мысалы, 1 болса, әр жол, 2 болса, әр "
-"екінші жол нөмірленеді."
+msgstr "Жол нөмірлерін басып шығару аралығы. Мысалы, 1 болса, әр жол, 2 болса, әр екінші жол нөмірленеді."
 
 #: mousepad/mousepad-print.c:626
 msgid "Enable text _wrapping"
@@ -736,8 +722,7 @@ msgstr "Файл түрі: %s"
 #. add the label with the root warning
 #: mousepad/mousepad-window.c:1162
 msgid "Warning: you are using the root account. You may harm your system."
-msgstr ""
-"Ескерту! root тіркелгісін қолданып отырсыз. Жүйеге зақым келтіруіңіз мүмкін."
+msgstr "Ескерту! root тіркелгісін қолданып отырсыз. Жүйеге зақым келтіруіңіз мүмкін."
 
 #: mousepad/mousepad-window.c:2492
 msgid "Read Only"
@@ -757,18 +742,14 @@ msgstr "«%s» үлгі ретінде қолдану"
 msgid ""
 "No template files found in\n"
 "'%s'"
-msgstr ""
-"Келесі бумадан үлгілер табылмады:\n"
-"«%s»"
+msgstr "Келесі бумадан үлгілер табылмады:\n«%s»"
 
 #: mousepad/mousepad-window.c:3646
 #, c-format
 msgid ""
 "Missing Templates directory\n"
 "'%s'"
-msgstr ""
-"Үлгілер бумасы жоқ:\n"
-"«%s»"
+msgstr "Үлгілер бумасы жоқ:\n«%s»"
 
 #. create suitable text label for the "Other" menu
 #: mousepad/mousepad-window.c:3698
@@ -1396,9 +1377,7 @@ msgstr "Жо_л басындағы бос орындарды табуляция�
 #: mousepad/resources/gtk/menus-common.ui:295
 msgid ""
 "Convert all the leading spaces to tabs in the selected line(s) or document"
-msgstr ""
-"Ағымдағы жолдардағы немесе құжаттағы жол басындағы бос орындарды "
-"табуляциямен алмастыру"
+msgstr "Ағымдағы жолдардағы немесе құжаттағы жол басындағы бос орындарды табуляциямен алмастыру"
 
 #: mousepad/resources/gtk/menus-common.ui:301
 msgid "St_rip Trailing Spaces"
@@ -1406,8 +1385,7 @@ msgstr "Ар_тық бос орынтарды өшіру"
 
 #: mousepad/resources/gtk/menus-common.ui:302
 msgid "Remove all the trailing spaces from the selected line(s) or document"
-msgstr ""
-"Ағымдағы жолдардағы немесе құжаттағы жол соңындағы бос орындарды өшіру"
+msgstr "Ағымдағы жолдардағы немесе құжаттағы жол соңындағы бос орындарды өшіру"
 
 #: mousepad/resources/gtk/menus-common.ui:308
 msgid "_Transpose"
@@ -1642,13 +1620,11 @@ msgstr "<b>Шегініс</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:634
 msgid "Tab: Indent selection (Shift+Tab: Unindent)"
-msgstr ""
-"Tab: таңдалған мәтіннің шегінісін үлкейту (Shift+Tab: шегіністі кішірейту)"
+msgstr "Tab: таңдалған мәтіннің шегінісін үлкейту (Shift+Tab: шегіністі кішірейту)"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:637
 msgid "Indent/unindent the currently selected text or the current line"
-msgstr ""
-"Таңдалған мәтіннің немесе ағымдағы жолдың шегінісін үлкейту немесе кішірейту"
+msgstr "Таңдалған мәтіннің немесе ағымдағы жолдың шегінісін үлкейту немесе кішірейту"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:656
 msgid "Backspace: Delete indent spaces as tabs"
@@ -1755,9 +1731,7 @@ msgstr "Сеансты қалпына келтіру:"
 msgid ""
 "When \"unsaved documents\" or \"always\" is selected, Mousepad won't ask for"
 " saving modified documents when quitting"
-msgstr ""
-"«Сақталмаған құжаттар» немесе «Әрқашан» таңдалса, Mousepad жұмысын "
-"аяқтағанда өзгертілген құжаттарды сақтау туралы сұрамайды"
+msgstr "«Сақталмаған құжаттар» немесе «Әрқашан» таңдалса, Mousepad жұмысын аяқтағанда өзгертілген құжаттарды сақтау туралы сұрамайды"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1233
 msgid "Recent file menu length:"
@@ -1808,10 +1782,7 @@ msgid ""
 "The default language for new documents is set here. It can then be changed "
 "per document via the context menu, where there are also spelling correction "
 "suggestions for underlined words."
-msgstr ""
-"Жаңа құжаттардың бастапқы тілі осында орнатылады. Оны әр құжат үшін "
-"контекстік мәзірден өзгертуге болады. Осы мәзірде асты сызылған сөздердің "
-"емлесін түзетуге арналған ұсыныстар да бар."
+msgstr "Жаңа құжаттардың бастапқы тілі осында орнатылады. Оны әр құжат үшін контекстік мәзірден өзгертуге болады. Осы мәзірде асты сызылған сөздердің емлесін түзетуге арналған ұсыныстар да бар."
 
 #. combo box label
 #: plugins/gspell-plugin/gspell-plugin.c:164
@@ -1826,9 +1797,7 @@ msgstr "Пернелер тіркесімдерін өңдегіш"
 msgid ""
 "The shortcuts editor is available here as a popover or as a dialog below the"
 " preferences in the menu bar."
-msgstr ""
-"Пернелер тіркесімдерін өңдегіш осында қалқымалы терезе түрінде немесе "
-"баптауларды мәзір жолағынан ашсаңыз, сұхбат терезесі түрінде қолжетімді"
+msgstr "Пернелер тіркесімдерін өңдегіш осында қалқымалы терезе түрінде немесе баптауларды мәзір жолағынан ашсаңыз, сұхбат терезесі түрінде қолжетімді"
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:49
 msgid "Application"
@@ -1886,18 +1855,14 @@ msgstr "Mousepad мәтін өңдегішін баптау"
 
 #: org.xfce.mousepad-settings.desktop.in:11
 msgid "Text;Editor;Mousepad;Preferences;Settings;Configure;"
-msgstr ""
-"Text;Editor;Mousepad;Preferences;Settings;Configure;Мәтін;Өңдегіш;Баптаулар;Баптау;"
+msgstr "Text;Editor;Mousepad;Preferences;Settings;Configure;Мәтін;Өңдегіш;Баптаулар;Баптау;"
 
 #: org.xfce.mousepad.appdata.xml.in:11
 msgid ""
 "Mousepad aims to be an easy-to-use and fast editor. Our target is an editor "
 "for quickly editing text files, not a development environment or an editor "
 "with a huge bunch of plugins."
-msgstr ""
-"Mousepad қарапайым әрі жылдам өңдегіш болуға ұмтылады. Мақсатымыз — әзірлеу "
-"ортасын немесе плагині көп өңдегішті емес, мәтіндік файлдарды жылдам өңдеуге"
-" арналған бағдарламаны жасау."
+msgstr "Mousepad қарапайым әрі жылдам өңдегіш болуға ұмтылады. Мақсатымыз — әзірлеу ортасын немесе плагині көп өңдегішті емес, мәтіндік файлдарды жылдам өңдеуге арналған бағдарламаны жасау."
 
 #: org.xfce.mousepad.appdata.xml.in:15
 msgid ""
@@ -1905,10 +1870,7 @@ msgid ""
 "means that if GTK adds something new in a major release that is useful for "
 "the editor, we will likely bump the GTK dependency and integrate this new "
 "feature in Mousepad."
-msgstr ""
-"GTK кітапханасының соңғы мүмкіндіктерін қолдануға тырысамыз. GTK негізгі "
-"шығарылымына өңдегішке пайдалы жаңа мүмкіндік қосылса, оны Mousepad құрамына"
-" енгізіп, GTK нұсқасына қойылатын талапты көтеруіміз мүмкін."
+msgstr "GTK кітапханасының соңғы мүмкіндіктерін қолдануға тырысамыз. GTK негізгі шығарылымына өңдегішке пайдалы жаңа мүмкіндік қосылса, оны Mousepad құрамына енгізіп, GTK нұсқасына қойылатын талапты көтеруіміз мүмкін."
 
 #: org.xfce.mousepad.appdata.xml.in:36
 msgid "The Mousepad developers"
@@ -1924,5 +1886,4 @@ msgstr "Mousepad бағдарламасын root атынан іске қосу"
 
 #: org.xfce.mousepad.policy.in.in:25
 msgid "Authentication is required to run Mousepad as root."
-msgstr ""
-"Mousepad бағдарламасын root атынан іске қосу үшін аутентификация қажет."
+msgstr "Mousepad бағдарламасын root атынан іске қосу үшін аутентификация қажет."
